@@ -14,7 +14,6 @@ object ApiErrors {
             409 -> "CONFLICT" to "Операция конфликтует с текущим состоянием"
             415 -> "UNSUPPORTED_MEDIA_TYPE" to "Неподдерживаемый тип содержимого"
             429 -> "LOGIN_RATE_LIMIT_EXCEEDED" to "Слишком много попыток входа"
-            501 -> "NOT_IMPLEMENTED" to "Операция пока не реализована"
             else -> "INTERNAL_ERROR" to "Внутренняя ошибка сервера"
         }
         return ApiError(code, message, fields.distinct().sorted().ifEmpty { null })

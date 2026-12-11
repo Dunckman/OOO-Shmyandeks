@@ -10,6 +10,7 @@ import org.shmyandeks.staff.repository.ItemRepository
 import org.shmyandeks.staff.repository.LoanRepository
 import org.shmyandeks.staff.security.SessionUser
 import org.springframework.stereotype.Service
+import org.springframework.transaction.annotation.Isolation
 import org.springframework.transaction.annotation.Transactional
 import java.util.UUID
 
@@ -57,7 +58,7 @@ class DefaultItemService(
         return response(item, occupied = false)
     }
 
-    @Transactional
+    @Transactional(isolation = Isolation.READ_COMMITTED)
     override fun update(user: SessionUser, itemId: UUID, request: UpdateItemRequest): ItemResponse {
         requireStaff(user)
         validateItem(request.name, request.conditionDescription)

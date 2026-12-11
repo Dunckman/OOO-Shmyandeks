@@ -20,7 +20,6 @@ paths:
         '415': {$ref: common.yaml#/responses/UnsupportedMediaType}
         '429': {$ref: common.yaml#/responses/TooManyRequests}
         '500': {$ref: common.yaml#/responses/InternalError}
-        '501': {$ref: common.yaml#/responses/NotImplemented}
       security:
       - CsrfProtection: []
       requestBody:
@@ -43,7 +42,6 @@ paths:
         '403': {$ref: common.yaml#/responses/Forbidden}
         '406': {$ref: common.yaml#/responses/NotAcceptable}
         '500': {$ref: common.yaml#/responses/InternalError}
-        '501': {$ref: common.yaml#/responses/NotImplemented}
       security:
       - SessionAuth: []
         CsrfProtection: []
@@ -60,7 +58,6 @@ paths:
         '401': {$ref: common.yaml#/responses/Unauthorized}
         '406': {$ref: common.yaml#/responses/NotAcceptable}
         '500': {$ref: common.yaml#/responses/InternalError}
-        '501': {$ref: common.yaml#/responses/NotImplemented}
   csrf:
     get:
       tags: [Auth]

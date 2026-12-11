@@ -4,7 +4,6 @@ import org.hibernate.exception.ConstraintViolationException
 import org.shmyandeks.staff.api.model.ApiError
 import org.shmyandeks.staff.api.model.UpdateItemRequest
 import org.shmyandeks.staff.service.BusinessException
-import org.shmyandeks.staff.service.FeatureNotImplementedException
 import org.springframework.http.HttpHeaders
 import org.springframework.http.MediaType
 import org.springframework.http.ResponseEntity
@@ -32,7 +31,6 @@ class ApiExceptionHandler {
         val status = when {
             businessError != null -> businessError.status
             immutableNumber -> 409
-            ex is FeatureNotImplementedException -> 501
             ex is AuthenticationException -> 401
             ex is AccessDeniedException -> 403
             ex is HttpMessageNotReadableException || ex is MethodArgumentTypeMismatchException -> 400
