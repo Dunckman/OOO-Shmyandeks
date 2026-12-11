@@ -78,11 +78,6 @@ responses:
     content:
       application/json:
         schema: {$ref: openapi.yaml#/components/schemas/ApiError}
-  NotImplemented:
-    description: Заглушка
-    content:
-      application/json:
-        schema: {$ref: openapi.yaml#/components/schemas/ApiError}
   UnsupportedMediaType:
     description: Нужен application/json
     content:

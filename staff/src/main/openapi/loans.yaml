@@ -15,7 +15,6 @@ paths:
         '401': {$ref: common.yaml#/responses/Unauthorized}
         '406': {$ref: common.yaml#/responses/NotAcceptable}
         '500': {$ref: common.yaml#/responses/InternalError}
-        '501': {$ref: common.yaml#/responses/NotImplemented}
       parameters:
       - {$ref: common.yaml#/parameters/Page}
       - {$ref: common.yaml#/parameters/Size}
@@ -39,7 +38,6 @@ paths:
         '409': {$ref: common.yaml#/responses/Conflict}
         '415': {$ref: common.yaml#/responses/UnsupportedMediaType}
         '500': {$ref: common.yaml#/responses/InternalError}
-        '501': {$ref: common.yaml#/responses/NotImplemented}
       security:
       - SessionAuth: []
         CsrfProtection: []
@@ -65,7 +63,6 @@ paths:
         '404': {$ref: common.yaml#/responses/NotFound}
         '406': {$ref: common.yaml#/responses/NotAcceptable}
         '500': {$ref: common.yaml#/responses/InternalError}
-        '501': {$ref: common.yaml#/responses/NotImplemented}
       parameters:
       - {$ref: common.yaml#/parameters/LoanId}
   return:
@@ -88,7 +85,6 @@ paths:
         '409': {$ref: common.yaml#/responses/Conflict}
         '415': {$ref: common.yaml#/responses/UnsupportedMediaType}
         '500': {$ref: common.yaml#/responses/InternalError}
-        '501': {$ref: common.yaml#/responses/NotImplemented}
       security:
       - SessionAuth: []
         CsrfProtection: []
