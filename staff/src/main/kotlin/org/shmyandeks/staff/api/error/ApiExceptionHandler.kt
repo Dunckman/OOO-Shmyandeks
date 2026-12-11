@@ -1,7 +1,9 @@
 package org.shmyandeks.staff.api.error
 
+import org.hibernate.exception.ConstraintViolationException
 import org.shmyandeks.staff.api.model.ApiError
 import org.shmyandeks.staff.api.model.UpdateItemRequest
+import org.shmyandeks.staff.service.BusinessException
 import org.shmyandeks.staff.service.FeatureNotImplementedException
 import org.springframework.http.HttpHeaders
 import org.springframework.http.MediaType
@@ -25,8 +27,10 @@ class ApiExceptionHandler {
         val jsonError = (ex as? HttpMessageNotReadableException)?.cause as? JacksonException
         val immutableNumber = jsonError is UnrecognizedPropertyException &&
             jsonError.referringClass == UpdateItemRequest::class.java && jsonError.propertyName == "inventoryNumber"
+        val businessError = ex as? BusinessException ?: knownUniqueConflict(ex)
 
         val status = when {
+            businessError != null -> businessError.status
             immutableNumber -> 409
             ex is FeatureNotImplementedException -> 501
             ex is AuthenticationException -> 401
@@ -45,12 +49,35 @@ class ApiExceptionHandler {
             is MethodArgumentTypeMismatchException -> listOf(ex.name)
             else -> emptyList()
         }
-        val body = if (immutableNumber) {
-            ApiError("IMMUTABLE_INVENTORY_NUMBER", "Инвентарный номер нельзя изменять", listOf("inventoryNumber"))
-        } else {
-            ApiErrors.body(status, fields)
+        val body = when {
+            businessError != null -> ApiError(
+                businessError.code,
+                businessError.message,
+                businessError.fields.distinct().sorted().ifEmpty { null },
+            )
+            immutableNumber -> ApiError(
+                "IMMUTABLE_INVENTORY_NUMBER", "Инвентарный номер нельзя изменять", listOf("inventoryNumber"),
+            )
+            else -> ApiErrors.body(status, fields)
         }
-        val headers = if (ex is ErrorResponse) ex.headers else HttpHeaders.EMPTY
+        val headers = HttpHeaders()
+        if (ex is ErrorResponse) headers.addAll(ex.headers)
+        businessError?.retryAfterSeconds?.let { headers.set(HttpHeaders.RETRY_AFTER, it.toString()) }
         return ResponseEntity.status(status).headers(headers).contentType(MediaType.APPLICATION_JSON).body(body)
+    }
+
+    private fun knownUniqueConflict(ex: Throwable): BusinessException? {
+        val violation = generateSequence(ex) { it.cause }
+            .filterIsInstance<ConstraintViolationException>()
+            .firstOrNull { it.sqlState == "23505" }
+        return when (violation?.constraintName) {
+            "uq_item_inventory_number" -> BusinessException(
+                409, "DUPLICATE_INVENTORY_NUMBER", "Инвентарный номер уже используется", listOf("inventoryNumber"),
+            )
+            "uq_active_loan_per_item" -> BusinessException(
+                409, "ITEM_ALREADY_ON_LOAN", "Предмет уже выдан", listOf("itemId"),
+            )
+            else -> null
+        }
     }
 }

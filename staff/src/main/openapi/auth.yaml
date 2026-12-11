@@ -86,8 +86,8 @@ schemas:
     additionalProperties: false
     required: [login, password]
     properties:
-      login: {type: string}
-      password: {type: string, format: password, writeOnly: true}
+      login: {type: string, minLength: 1, maxLength: 100, pattern: '[\s\S]*\S[\s\S]*'}
+      password: {type: string, format: password, writeOnly: true, minLength: 1, maxLength: 1024}
   UserResponse:
     type: object
     required: [id, login, role]
