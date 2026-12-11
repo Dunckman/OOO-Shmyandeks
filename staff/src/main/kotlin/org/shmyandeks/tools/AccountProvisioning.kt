@@ -50,15 +50,6 @@ object AccountProvisioning {
             System.err.println("Login must contain 1 to 100 characters, without surrounding whitespace or control characters.")
             return 2
         }
-        val role = when (console.readLine("Role (USER or STAFF): ")) {
-            "USER" -> UserRole.USER
-            "STAFF" -> UserRole.STAFF
-            else -> {
-                System.err.println("Role must be USER or STAFF.")
-                return 2
-            }
-        }
-
         // Highest-priority local settings prevent SQL/bind logging of the stored password hash.
         val environment = StandardEnvironment().apply {
             propertySources.addFirst(
@@ -98,6 +89,15 @@ object AccountProvisioning {
                     if (users.findByLogin(login) != null) {
                         System.err.println("Account already exists. No account was changed.")
                         return 2
+                    }
+
+                    val role = when (console.readLine("Role (USER or STAFF): ")) {
+                        "USER" -> UserRole.USER
+                        "STAFF" -> UserRole.STAFF
+                        else -> {
+                            System.err.println("Role must be USER or STAFF.")
+                            return 2
+                        }
                     }
 
                     val password = console.readPassword("Password: ") ?: return 2

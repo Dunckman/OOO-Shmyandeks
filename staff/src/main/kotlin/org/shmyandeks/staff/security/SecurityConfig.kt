@@ -67,7 +67,7 @@ class SecurityConfig {
         http
             .authorizeHttpRequests { rules ->
                 rules.dispatcherTypeMatchers(DispatcherType.ERROR).permitAll()
-                    .requestMatchers(HttpMethod.GET, "/health", "/api/v1/auth/csrf", "/openapi/**").permitAll()
+                    .requestMatchers(HttpMethod.GET, "/health", "/api/v1/auth/csrf", "/openapi/**", "/swagger-ui/**", "/webjars/swagger-ui/**").permitAll()
                     .requestMatchers(HttpMethod.POST, "/api/v1/auth/login").permitAll()
                     .requestMatchers(HttpMethod.GET, "/api/v1/students").hasRole("STAFF")
                     .requestMatchers(HttpMethod.POST, "/api/v1/items", "/api/v1/loans", "/api/v1/loans/*/return").hasRole("STAFF")
