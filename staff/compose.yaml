@@ -2,7 +2,7 @@ name: staff
 
 services:
   db:
-    image: postgres:latest
+    image: postgres:18
     environment:
       POSTGRES_DB: staff
       POSTGRES_USER: staff
@@ -12,11 +12,45 @@ services:
     volumes:
       - postgres_data:/var/lib/postgresql
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U staff -d staff"]
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "staff", "-d", "staff"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_URL: jdbc:postgresql://db:5432/staff
+      DB_PASSWORD: ${DB_PASSWORD}
+      SERVER_ADDRESS: 0.0.0.0
+      SPRING_LIQUIBASE_CHANGE_LOG: classpath:db/changelog/db.changelog-compose.yaml
+    ports:
+      - "127.0.0.1:8080:8080"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8080/health"]
+      start_period: 30s
       interval: 5s
       timeout: 3s
-      retries: 10
+      retries: 12
+
+  create-account:
+    build: .
+    profiles: [tools]
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_URL: jdbc:postgresql://db:5432/staff
+      DB_PASSWORD: ${DB_PASSWORD}
+    command:
+      - java
+      - -Dloader.main=org.shmyandeks.tools.AccountProvisioning
+      - -cp
+      - staff.jar
+      - org.springframework.boot.loader.launch.PropertiesLauncher
 
 volumes:
   postgres_data:
-

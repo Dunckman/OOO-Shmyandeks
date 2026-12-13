@@ -88,7 +88,6 @@ class DefaultLoanService(
                 409, "ITEM_NOT_ALLOWED", "Предмет не допущен к выдаче", listOf("itemId"),
             )
         }
-        // Keep this a plain read: taking a Loan lock while holding Item would invert the return lock order.
         if (repository.existsByItemIdAndReturnedAtIsNull(request.itemId)) {
             throw BusinessException(
                 409, "ITEM_ALREADY_ON_LOAN", "Предмет уже выдан", listOf("itemId"),
@@ -102,10 +101,9 @@ class DefaultLoanService(
             )
         }
 
-        // Match PostgreSQL timestamp precision and take the time only after waiting for locks.
         val issuedAt = clock.instant().truncatedTo(ChronoUnit.MICROS)
         val dueAt = request.dueAt.toInstant().truncatedTo(ChronoUnit.MICROS)
-        if (!dueAt.isAfter(issuedAt)) {
+        if (dueAt <= issuedAt) {
             throw BusinessException(
                 400, "INVALID_REQUEST", "Срок возврата должен быть позже времени выдачи", listOf("dueAt"),
             )
@@ -130,12 +128,9 @@ class DefaultLoanService(
 
         val item = items.findByIdForUpdate(requireNotNull(loan.item.id))
             ?: throw BusinessException(404, "NOT_FOUND", "Объект не найден")
-        // The association may have initialized Item before its lock was acquired.
-        // Refresh under the lock before changing anything, preserving concurrent catalog edits.
         entityManager.refresh(item, LockModeType.PESSIMISTIC_WRITE)
-        val returnedAt = clock.instant().truncatedTo(ChronoUnit.MICROS)
 
-        loan.returnedAt = returnedAt
+        loan.returnedAt = clock.instant().truncatedTo(ChronoUnit.MICROS)
         loan.returnedBy = employee
         loan.returnedCondition = request.returnedCondition
         item.conditionDescription = request.returnedCondition

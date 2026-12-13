@@ -43,7 +43,7 @@ class StaffApplicationTests @Autowired constructor(
     }
 
     @Test
-    fun `Liquibase applies all migrations and Hibernate validates the schema`() {
+    fun migrationsRunInOrder() {
         assertEquals(3, jdbc.queryForObject("SELECT count(*) FROM databasechangelog", Int::class.java))
         assertEquals(
             listOf("001-create-users-and-items", "002-create-loans", "003-create-login-rate-limit"),
@@ -52,7 +52,7 @@ class StaffApplicationTests @Autowired constructor(
     }
 
     @Test
-    fun `all entities and return fields can be persisted and read through JPA`() {
+    fun saveAndReturnLoan() {
         transaction.executeWithoutResult {
             val student = AppUser("student", "test-fixture-hash", UserRole.USER)
             val employee = AppUser("employee", "test-fixture-hash", UserRole.STAFF)
@@ -93,7 +93,7 @@ class StaffApplicationTests @Autowired constructor(
     }
 
     @Test
-    fun `only one active loan is allowed but completed history does not block a new loan`() {
+    fun oneActiveLoanPerItem() {
         val fixture = createFixture()
         val first = insertLoan(fixture)
         assertConstraint("uq_active_loan_per_item") { insertLoan(fixture) }
@@ -106,7 +106,7 @@ class StaffApplicationTests @Autowired constructor(
     }
 
     @Test
-    fun `return fields must be filled together and return cannot precede issue`() {
+    fun returnFieldsAndDate() {
         val fixture = createFixture()
         val loanId = insertLoan(fixture)
         val invalidAssignments = listOf(
@@ -129,7 +129,7 @@ class StaffApplicationTests @Autowired constructor(
     }
 
     @Test
-    fun `deadline must be after issue and referenced users and items must exist`() {
+    fun loanDeadlineAndReferences() {
         val fixture = createFixture()
         assertConstraint("ck_loan_due_at") { insertLoan(fixture, dueAt = "2026-10-04T09:00:00Z") }
         assertConstraint("ck_loan_due_at") { insertLoan(fixture, dueAt = "2026-10-03T09:00:00Z") }
@@ -138,7 +138,7 @@ class StaffApplicationTests @Autowired constructor(
     }
 
     @Test
-    fun `deleting users or items cannot remove completed loan history`() {
+    fun cannotDeleteBorrowerOrItemWithLoans() {
         val fixture = createFixture()
         val loanId = insertLoan(fixture)
         completeLoan(loanId, fixture.employeeId)
@@ -149,7 +149,7 @@ class StaffApplicationTests @Autowired constructor(
     }
 
     @Test
-    fun `logins and inventory numbers are unique and roles are limited`() {
+    fun userAndItemConstraints() {
         val fixture = createFixture()
         assertConstraint("uq_app_user_login") {
             jdbc.update("INSERT INTO app_user (login, password_hash, role) VALUES ('student', 'test-fixture-hash', 'USER')")
@@ -167,7 +167,7 @@ class StaffApplicationTests @Autowired constructor(
     }
 
     @Test
-    fun `demo script creates three items without accounts or loans and preserves existing changes`() {
+    fun reloadDemoDataKeepsEdits() {
         runDemoScript()
         val originalIds = jdbc.queryForList("SELECT id FROM item ORDER BY inventory_number", UUID::class.java)
         assertEquals(3, originalIds.size)
@@ -231,9 +231,7 @@ class StaffApplicationTests @Autowired constructor(
     companion object {
         @Container
         @JvmStatic
-        val postgres = PostgreSQLContainer(
-            "postgres:latest",
-        )
+        val postgres = PostgreSQLContainer("postgres:18")
 
         @DynamicPropertySource
         @JvmStatic

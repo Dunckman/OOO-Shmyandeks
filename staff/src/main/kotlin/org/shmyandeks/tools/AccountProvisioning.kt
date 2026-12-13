@@ -18,13 +18,10 @@ import org.springframework.data.jpa.repository.config.EnableJpaRepositories
 import org.springframework.security.crypto.password.PasswordEncoder
 import org.springframework.transaction.PlatformTransactionManager
 import org.springframework.transaction.support.TransactionTemplate
+import java.io.Console
 import java.nio.CharBuffer
 import kotlin.system.exitProcess
 
-/**
- * Interactive local account creation. Run from the application JAR with PropertiesLauncher.
- * This configuration deliberately does not scan the HTTP application or scheduled jobs.
- */
 object AccountProvisioning {
     @JvmStatic
     fun main(args: Array<String>) {
@@ -50,7 +47,7 @@ object AccountProvisioning {
             System.err.println("Login must contain 1 to 100 characters, without surrounding whitespace or control characters.")
             return 2
         }
-        // Highest-priority local settings prevent SQL/bind logging of the stored password hash.
+
         val environment = StandardEnvironment().apply {
             propertySources.addFirst(
                 MapPropertySource(
@@ -100,36 +97,17 @@ object AccountProvisioning {
                         }
                     }
 
-                    val password = console.readPassword("Password: ") ?: return 2
-                    try {
-                        if (password.isEmpty() || password.size > 1024) {
-                            System.err.println("Password must contain 1 to 1024 characters.")
-                            return 2
+                    val encoder = context.getBean(PasswordEncoder::class.java)
+                    val passwordHash = readPasswordHash(console, encoder) ?: return 2
+
+                    val transaction = TransactionTemplate(context.getBean(PlatformTransactionManager::class.java))
+                    transaction.executeWithoutResult {
+                        if (users.findByLogin(login) != null) {
+                            throw AccountAlreadyExistsException()
                         }
-                        val confirmation = console.readPassword("Confirm password: ") ?: return 2
-                        try {
-                            if (!password.contentEquals(confirmation)) {
-                                System.err.println("Passwords do not match. No account was created.")
-                                return 2
-                            }
-                            val passwordHash = checkNotNull(
-                                context.getBean(PasswordEncoder::class.java).encode(CharBuffer.wrap(password)),
-                            )
-                            val transaction = TransactionTemplate(context.getBean(PlatformTransactionManager::class.java))
-                            transaction.executeWithoutResult {
-                                // Recheck inside the insertion transaction; the unique constraint also handles races.
-                                if (users.findByLogin(login) != null) {
-                                    throw AccountAlreadyExistsException()
-                                }
-                                users.save(AppUser(login, passwordHash, role))
-                            }
-                            console.printf("Created %s account.%n", role.name)
-                        } finally {
-                            confirmation.fill('\u0000')
-                        }
-                    } finally {
-                        password.fill('\u0000')
+                        users.save(AppUser(login, passwordHash, role))
                     }
+                    console.printf("Created %s account.%n", role.name)
                 }
         } catch (_: AccountAlreadyExistsException) {
             System.err.println("Account already exists. No account was changed.")
@@ -142,6 +120,26 @@ object AccountProvisioning {
             return 1
         }
         return 0
+    }
+
+    private fun readPasswordHash(console: Console, encoder: PasswordEncoder): String? {
+        val password = console.readPassword("Password: ") ?: return null
+        var confirmation: CharArray? = null
+        try {
+            if (password.isEmpty() || password.size > 1024) {
+                System.err.println("Password must contain 1 to 1024 characters.")
+                return null
+            }
+            confirmation = console.readPassword("Confirm password: ") ?: return null
+            if (!password.contentEquals(confirmation)) {
+                System.err.println("Passwords do not match. No account was created.")
+                return null
+            }
+            return checkNotNull(encoder.encode(CharBuffer.wrap(password)))
+        } finally {
+            password.fill('\u0000')
+            confirmation?.fill('\u0000')
+        }
     }
 
     private class AccountAlreadyExistsException : RuntimeException()

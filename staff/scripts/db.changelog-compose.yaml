@@ -1,0 +1,11 @@
+databaseChangeLog:
+  - include:
+      file: db.changelog-master.yaml
+      relativeToChangelogFile: true
+  - changeSet:
+      id: compose-demo-items
+      author: staff
+      changes:
+        - sqlFile:
+            path: demo-data.sql
+            relativeToChangelogFile: true

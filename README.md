@@ -22,16 +22,18 @@ Hibernate, PostgreSQL, Liquibase и OpenAPI Generator.
 
 ## Локальный запуск
 
-Нужны JDK 21 и запущенный Docker.
+Нужен Docker Compose. Если файла `staff/.env` ещё нет, создайте его
+по образцу `staff/.env.example` и задайте пароль в `DB_PASSWORD`.
 
-[Команды сборки, создания аккаунтов и запуска](PROJECT.md#10-локальный-запуск)
-приведены в паспорте проекта.
+Запустите Docker и откройте терминал в корне репозитория.
 
-После запуска:
+```sh
+cd staff
+docker compose up --build --wait
+```
 
-- API: http://127.0.0.1:8080
-- Swagger UI: http://127.0.0.1:8080/swagger-ui/index.html
-- проверка работы: http://127.0.0.1:8080/health
+[Swagger UI](http://127.0.0.1:8080/swagger-ui/index.html) и
+[проверка работы API](http://127.0.0.1:8080/health) доступны после запуска.
 
 ## Документы
 

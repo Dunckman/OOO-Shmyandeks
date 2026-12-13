@@ -21,7 +21,6 @@ class LoginRateLimiter(
         isolationLevel = TransactionDefinition.ISOLATION_READ_COMMITTED
     }
 
-    /** Commits the admitted attempt before password verification or a later authentication failure. */
     fun acquire(login: String) {
         val retryAfter = transaction.execute { acquireInTransaction(login) }
         if (retryAfter != null) {
@@ -34,7 +33,6 @@ class LoginRateLimiter(
         }
     }
 
-    /** Candidate discovery is only an optimization; deletion is rechecked while holding the row lock. */
     fun cleanup() {
         val candidates = jdbc.queryForList(
             """
@@ -68,17 +66,13 @@ class LoginRateLimiter(
     }
 
     private fun acquireInTransaction(login: String): Long? {
-        // Cleanup may delete the row after ON CONFLICT but before SELECT FOR UPDATE.
-        // READ COMMITTED and the retry make that deletion safe for the next request.
-        while (true) {
+        do {
             jdbc.update(
                 "INSERT INTO login_rate_limit (login) VALUES (?) ON CONFLICT (login) DO NOTHING",
                 login,
             )
-            if (lock(login)) break
-        }
+        } while (!lock(login))
 
-        // Read time after waiting for the lock, so the window is evaluated at admission.
         val now = clock.instant()
         val cutoff = now.minusSeconds(WINDOW_SECONDS)
         val activeAttempts = jdbc.query(
