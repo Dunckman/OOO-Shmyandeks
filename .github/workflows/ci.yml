@@ -1,0 +1,31 @@
+name: CI
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+
+      - run: ./mvnw clean verify
+        working-directory: staff
+
+      - run: docker build -q -t staff:${{ github.sha }} staff
+
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: ci-results-${{ github.sha }}
+          path: staff/target/surefire-reports/
+          if-no-files-found: error
