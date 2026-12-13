@@ -43,8 +43,8 @@ docker compose up --build --wait
 ./mvnw clean verify
 ```
 
-PostgreSQL сам запуститься для тестов. Поднимать Compose и создавать
-`.env` для этого не нужно. При успешной сборке Maven выведет `BUILD SUCCESS`.
+Для тестов PostgreSQL запускается автоматически без отдельного запуска Compose
+и файла `.env`, а при успешной сборке Maven выводит `BUILD SUCCESS`
 
 ## CI
 
@@ -64,3 +64,4 @@ PostgreSQL сам запуститься для тестов. Поднимать
 - [docs/security-requirements.md](docs/security-requirements.md) — требования безопасности и критерии приёмки
 - [docs/threat-model.md](docs/threat-model.md) — модель угроз
 - [docs/design-decisions.md](docs/design-decisions.md) — проектные решения безопасности и критерии проверок
+- [docs/security-tests.md](docs/security-tests.md) — сценарии и результаты интеграционных тестов безопасности
