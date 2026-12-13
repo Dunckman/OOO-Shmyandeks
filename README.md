@@ -48,10 +48,10 @@ PostgreSQL сам запуститься для тестов. Поднимать
 
 ## CI
 
-При каждом push и при открытии или обновлении pull request
 [GitHub Actions](https://github.com/Dunckman/OOO-Shmyandeks/actions) запускает
-[сборку и тесты](.github/workflows/ci.yml). Если они прошли, Docker собирает
-образ `staff:<хеш коммита>` и выводит его ID в журнале шага `docker build`
+[сборку и тесты](.github/workflows/ci.yml) при открытии и обновлении pull request,
+а также при каждом push в `main`, включая слияние. Если тесты прошли, Docker собирает
+образ `staff:<хеш коммита>` и выводит его ID в журнале шага `docker build`.
 
 Отчеты тестов можно скачать в разделе **Artifacts** из архива
 `ci-results-<хеш коммита>`, в том числе при падении тестов
