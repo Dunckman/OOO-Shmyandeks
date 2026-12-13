@@ -35,6 +35,27 @@ docker compose up --build --wait
 [Swagger UI](http://127.0.0.1:8080/swagger-ui/index.html) и
 [проверка работы API](http://127.0.0.1:8080/health) доступны после запуска.
 
+## Сборка и тесты
+
+Для тестов нужны JDK 21 и запущенный Docker. Запустите сборку из папки `staff`
+
+```sh
+./mvnw clean verify
+```
+
+PostgreSQL сам запуститься для тестов. Поднимать Compose и создавать
+`.env` для этого не нужно. При успешной сборке Maven выведет `BUILD SUCCESS`.
+
+## CI
+
+При каждом push и при открытии или обновлении pull request
+[GitHub Actions](https://github.com/Dunckman/OOO-Shmyandeks/actions) запускает
+[сборку и тесты](.github/workflows/ci.yml). Если они прошли, Docker собирает
+образ `staff:<хеш коммита>` и выводит его ID в журнале шага `docker build`
+
+Отчеты тестов можно скачать в разделе **Artifacts** из архива
+`ci-results-<хеш коммита>`, в том числе при падении тестов
+
 ## Документы
 
 - [PROJECT.md](PROJECT.md) — паспорт проекта, текущая реализация и локальный запуск
