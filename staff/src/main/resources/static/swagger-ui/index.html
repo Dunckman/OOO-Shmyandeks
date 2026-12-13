@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Стафф — Swagger UI</title>
+  <link rel="stylesheet" href="../webjars/swagger-ui/5.36.0/swagger-ui.css">
+  <style>
+    body { margin: 0; background: #fafafa; }
+    .staff-help { max-width: 1460px; margin: 0 auto; padding: 18px 20px 0; font: 15px/1.5 sans-serif; color: #3b4151; }
+    .staff-help p { margin: 0 0 8px; }
+  </style>
+</head>
+<body>
+  <div class="staff-help">
+    <p><strong>Стафф API</strong></p>
+    <p>Для начала выполните вход в разделе Auth: POST /api/v1/auth/login.
+      Сессия сохраняется в браузере, CSRF для изменяющих запросов подставляется автоматически.</p>
+    <p>Лимит входа: пять попыток за 60 секунд для одного логина, включая успешные.
+      При ответе 429 дождитесь времени, указанного в Retry-After.</p>
+  </div>
+  <div id="swagger-ui"></div>
+  <script src="../webjars/swagger-ui/5.36.0/swagger-ui-bundle.js"></script>
+  <script src="../webjars/swagger-ui/5.36.0/swagger-ui-standalone-preset.js"></script>
+  <script src="./swagger-initializer.js"></script>
+</body>
+</html>

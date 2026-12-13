@@ -1,12 +1,21 @@
 package org.shmyandeks.staff.repository
 
+import jakarta.persistence.LockModeType
 import org.shmyandeks.staff.domain.Item
+import org.springframework.data.jpa.repository.Lock
 import org.springframework.data.jpa.repository.Query
 import org.springframework.data.repository.Repository
 import org.springframework.data.repository.query.Param
 import java.util.UUID
 
 interface ItemRepository : Repository<Item, UUID> {
+    fun findById(id: UUID): Item?
+    fun save(item: Item): Item
+
+    @Lock(LockModeType.PESSIMISTIC_WRITE)
+    @Query("select i from Item i where i.id = :id")
+    fun findByIdForUpdate(@Param("id") id: UUID): Item?
+
     @Query(
         value = """
             SELECT i.id, i.inventory_number AS "inventoryNumber", i.name,

@@ -16,7 +16,6 @@ paths:
         '403': {$ref: common.yaml#/responses/Forbidden}
         '406': {$ref: common.yaml#/responses/NotAcceptable}
         '500': {$ref: common.yaml#/responses/InternalError}
-        '501': {$ref: common.yaml#/responses/NotImplemented}
       parameters:
       - {$ref: common.yaml#/parameters/Page}
       - {$ref: common.yaml#/parameters/Size}

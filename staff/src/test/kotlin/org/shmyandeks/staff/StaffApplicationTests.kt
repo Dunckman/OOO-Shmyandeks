@@ -43,10 +43,10 @@ class StaffApplicationTests @Autowired constructor(
     }
 
     @Test
-    fun `Liquibase applies both migrations and Hibernate validates the schema`() {
-        assertEquals(2, jdbc.queryForObject("SELECT count(*) FROM databasechangelog", Int::class.java))
+    fun `Liquibase applies all migrations and Hibernate validates the schema`() {
+        assertEquals(3, jdbc.queryForObject("SELECT count(*) FROM databasechangelog", Int::class.java))
         assertEquals(
-            listOf("001-create-users-and-items", "002-create-loans"),
+            listOf("001-create-users-and-items", "002-create-loans", "003-create-login-rate-limit"),
             jdbc.queryForList("SELECT id FROM databasechangelog ORDER BY orderexecuted", String::class.java),
         )
     }
