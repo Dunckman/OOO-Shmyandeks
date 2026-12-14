@@ -1,0 +1,79 @@
+{
+  "gitCommit": "53b4ab40e3d460cf5cb5a515a3aaa3b95f0395dd",
+  "startedUtc": "2026-12-14T19:17:46.8457559Z",
+  "finishedUtc": "2026-12-14T19:19:25.9218969Z",
+  "completed": true,
+  "metadataNote": "Condensed recorded metadata; alert, HTTP, assertion and browser report bytes are unchanged (gzip only for HTTP/assertions). This is not a new scan.",
+  "project": "staff-s12-20261214t191746-5dc91a",
+  "target": "http://app:8080",
+  "stand": "fresh isolated internal network and disposable PostgreSQL volume; no host ports published",
+  "mode": "ZAP safe mode; controlled HTTP requests and passive analysis; no active scan, spider or fuzzing",
+  "app": {
+    "imageReference": "staff-s12:53b4ab40e3d4-20261214t191746-5dc91a",
+    "imageId": "sha256:b940bb160a7cdf23d8eea5c4c031c6409c071bd6eadc195fded59e55f3d7a70a",
+    "platform": "linux/amd64"
+  },
+  "zap": {
+    "version": "2.17.1",
+    "imageReference": "ghcr.io/zaproxy/zaproxy@sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c",
+    "imageId": "sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c"
+  },
+  "dockerVersion": "29.7.2",
+  "composeVersion": "5.3.1",
+  "configuration": {
+    "mode": "safe",
+    "includeRegexs": [
+      "http://app:8080/(?:health|api/v1/.*|openapi/.*|swagger-ui/.*)"
+    ],
+    "inScope": "true",
+    "passiveOnlyInScope": "true",
+    "authentication": "Real HTTP login/session/CSRF in controlled driver; independent USER A, USER B, STAFF cookies. No active scan or spider."
+  },
+  "network": {
+    "name": "staff-s12-20261214t191746-5dc91a_dast",
+    "internal": true
+  },
+  "sourceUnchangedAtEnd": true,
+  "steps": [
+    {
+      "step": "build",
+      "exitCode": 0
+    },
+    {
+      "step": "start",
+      "exitCode": 0
+    },
+    {
+      "step": "seed",
+      "exitCode": 0
+    },
+    {
+      "step": "start-zap",
+      "exitCode": 0
+    },
+    {
+      "step": "driver",
+      "exitCode": 0
+    },
+    {
+      "step": "browser",
+      "exitCode": 0
+    },
+    {
+      "step": "confirm-swagger-headers",
+      "exitCode": 0
+    },
+    {
+      "step": "cleanup",
+      "exitCode": 0
+    }
+  ],
+  "reproduce": "pwsh -File ./staff/dast/run.ps1 -EvidenceDirectory <new temporary directory>",
+  "sources": "staff/dast/ at gitCommit; see docs/dast.md for scope and interpretation.",
+  "httpReport": "http-cases.json.gz",
+  "assertionsReport": "assertions.json.gz",
+  "uncompressedSHA256": {
+    "http-cases.json": "62273e131d746f12fc8221a30b5a2e5c092f24496eba8cfbba4cb3904554a168",
+    "assertions.json": "692a25c062774149895464475c2a1a796d6154ef670d2c78610e047542d2380b"
+  }
+}

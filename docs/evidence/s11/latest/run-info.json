@@ -1,0 +1,122 @@
+{
+  "applicationSourceCommit": "53b4ab40e3d460cf5cb5a515a3aaa3b95f0395dd",
+  "repositoryHeadDuringArtifactScans": "c62220f567dc2b3c8c555a6fbc671c11690643a9",
+  "metadataNote": "Condensed recorded metadata; original compressed scanner reports are unchanged. This is not a new scan.",
+  "imageReference": "staff-s12:53b4ab40e3d4-20261214t191746-5dc91a",
+  "imageId": "sha256:b940bb160a7cdf23d8eea5c4c031c6409c071bd6eadc195fded59e55f3d7a70a",
+  "platform": "linux/amd64",
+  "imageConfigDigest": "sha256:8f74fff7dc84f4d1c7eb0826e697c2793ab54283a3f6e4fb2a68ebd221fed938",
+  "platformManifestDigest": "sha256:9cb8e07798513d03b984b589ac2ceaca052c8b0163fa4403179a9a97433edc03",
+  "jarSHA256": "a6359e48eef95161ecb55dcc76ca153e17aede6d33174c9026a55f4f2b4895b5",
+  "jarOrigin": "/app/staff.jar copied from a stopped container of this exact image; independently matched against the JAR in the image layer.",
+  "scanner": {
+    "version": "0.76.2",
+    "image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+  },
+  "imageReportCreatedAt": "2026-12-14T19:50:57.630482974Z",
+  "scaReportCreatedAt": "2026-12-14T19:50:59.868849347Z",
+  "databasePolicy": "Both databases updated once, then both scans used --skip-db-update and --skip-java-db-update. Timestamps and versions in trivy-version.txt.",
+  "commands": [
+    {
+      "argv": [
+        "image",
+        "--timeout",
+        "15m",
+        "--download-db-only"
+      ],
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "image",
+        "--timeout",
+        "15m",
+        "--download-java-db-only"
+      ],
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "image",
+        "--timeout",
+        "15m",
+        "--skip-db-update",
+        "--skip-java-db-update",
+        "--scanners",
+        "vuln",
+        "--pkg-types",
+        "os,library",
+        "--list-all-pkgs",
+        "--ignorefile",
+        "/dev/null",
+        "--exit-code",
+        "0",
+        "--format",
+        "json",
+        "--output",
+        "/work/image.json",
+        "--input",
+        "/work/image.tar"
+      ],
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "convert",
+        "--ignorefile",
+        "/dev/null",
+        "--format",
+        "cyclonedx",
+        "--output",
+        "/work/sbom.cdx.json",
+        "/work/image.json"
+      ],
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "rootfs",
+        "--timeout",
+        "15m",
+        "--skip-db-update",
+        "--skip-java-db-update",
+        "--scanners",
+        "vuln",
+        "--pkg-types",
+        "library",
+        "--list-all-pkgs",
+        "--ignorefile",
+        "/dev/null",
+        "--exit-code",
+        "0",
+        "--format",
+        "json",
+        "--output",
+        "/work/sca.json",
+        "/work/jar"
+      ],
+      "exitCode": 0
+    }
+  ],
+  "commandContext": "Commands above are Trivy arguments. Docker mounts the temporary scan directory at /work and staff-trivy-cache at /root/.cache/trivy; the immutable scanner image is recorded above.",
+  "inventoryPolicy": "Both scans explicitly include os/library or library packages; --list-all-pkgs retains packages with no findings. /dev/null ignorefile, no CVE exclusions.",
+  "sbomPolicy": "trivy convert of this exact image.json; no independent image rescan or manual inventory edits.",
+  "results": {
+    "imageVulnerabilities": 0,
+    "jarVulnerabilities": 0,
+    "rpmInventoryEntries": 134,
+    "rpmAdvisoryMatchingPackages": 131,
+    "rpmPublicKeyPseudoPackages": 3,
+    "javaArtifacts": 90,
+    "bootInfLibraries": 89,
+    "sbomComponents": 225,
+    "sameJavaPackageSet": true
+  },
+  "jre": "Temurin 21.0.13.1+2; raw release file retained. JRE runtime CVEs are not covered by this Trivy inventory.",
+  "limitations": [
+    "Trivy 0.76.2 does not cover the unpacked Temurin JRE runtime CVEs. JRE version is recorded separately, but absent from Trivy inventory and CycloneDX components.",
+    "Zero findings means no matches in the frozen scanner databases for discovered packages, not absence of all vulnerabilities.",
+    "The disposable test database image and builder stage were not targets of this application-runtime image scan."
+  ],
+  "ciRun": "https://github.com/Dunckman/OOO-Shmyandeks/actions/runs/49381456241"
+}

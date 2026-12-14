@@ -16,11 +16,12 @@ trivy_scan() {
     docker run --rm \
         -v "$scan_dir:/scan:ro" \
         -v staff-trivy-cache:/root/.cache/trivy \
-        aquasec/trivy:0.76.2 "$@" # сохраняем аргументы вызова
+        aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb "$@" # сохраняем аргументы вызова
 }
 
-  trivy_scan image --timeout 15m --scanners vuln --format json --input /scan/image.tar > "$out/image.json"
-  trivy_scan image --format cyclonedx --input /scan/image.tar > "$out/sbom.cdx.json"
+trivy_scan image --timeout 15m --scanners vuln --list-all-pkgs --format json --input /scan/image.tar > "$out/image.json"
+cp -- "$out/image.json" "$scan_dir/image.json"
+trivy_scan convert --format cyclonedx /scan/image.json > "$out/sbom.cdx.json"
 
 {
     git rev-parse HEAD # хеш комита

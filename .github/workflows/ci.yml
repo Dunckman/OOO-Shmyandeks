@@ -31,8 +31,8 @@ jobs:
         id: components
         run: bash staff/scripts/scan-image.sh "staff:$GITHUB_SHA"
 
-      - name: SCA (Maven JAR)
-        run: bash staff/scripts/scan-jar.sh
+      - name: SCA (image JAR)
+        run: bash staff/scripts/scan-jar.sh --image "staff:$GITHUB_SHA"
 
       - uses: actions/upload-artifact@v7
         if: always() && steps.components.outcome != 'skipped'
@@ -74,7 +74,7 @@ jobs:
           entrypoint: /bin/sh
           args: >-
             -c "git config --global --add safe.directory /github/workspace &&
-            gitleaks git --log-opts='--all -m' --redact --report-path gitleaks.json"
+            gitleaks git --config .gitleaks.toml --log-opts='--all -m' --redact --report-path gitleaks.json"
 
       - uses: actions/upload-artifact@v7
         if: always()

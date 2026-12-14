@@ -41,7 +41,16 @@
 
 ## Результаты проверок
 
-На коммите [`e4bc7a1`](https://github.com/Dunckman/OOO-Shmyandeks/commit/e4bc7a12385973e2d7b53a5257ed33c66e6a5a1b) пройдены все 20 интеграционных тестов безопасности и 8 интеграционных тестов базы данных ([отчёт CI](https://github.com/Dunckman/OOO-Shmyandeks/actions/runs/49093323545))
+В [успешном CI на head `5fceb3b`](https://github.com/Dunckman/OOO-Shmyandeks/actions/runs/49381456241) заново прошли все 28 тестов:
+20 тестов безопасности и 8 тестов БД, failures/errors/skipped — 0.
+Полные журналы находятся в CI, XML-отчёты — в его артефакте
+`ci-results-3af246ded6771cb748bb7c75e30cd34645c4794d` (проверочный merge).
+Отдельная копия Maven-лога и manifest исходников в Git не требуется.
+Последующие CI-прогоны видны в [PR №7](https://github.com/Dunckman/OOO-Shmyandeks/pull/7).
+
+Тесты и DAST — разные прогоны. Исходники DAST и применимость его результатов
+зафиксированы в [общем реестре](findings-register.md#сводка-и-применимость);
+побайтовое равенство тестового Maven JAR и Docker JAR не заявляется.
 
 ## Запуск
 

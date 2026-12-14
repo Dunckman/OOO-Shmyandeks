@@ -1,0 +1,10 @@
+{
+  "anon-alerts.json": "b6d2719cd6b5c75d618bddf5a142e75b4d142e8e10555bd1a15e38e0fa837eaf",
+  "assertions.json.gz": "dad889ad5d6587ec3922179edbc35dd4e8ab29d8974fb722ab3c15a0fce65abe",
+  "auth-alerts.json": "42d00ebf052c66626c4109b829af175fccbe3a6dbf7582f1b3e90503f57f4f5e",
+  "browser-result.json": "1ab6b209c8981bac4b91f14d617af038a55eefca218df7e7cb97529daeea2923",
+  "confirm-swagger-headers.txt": "a5689a8343b8e4bc3034554c319f01e08e07cce8d6cd6eebc7692cfc474fd610",
+  "http-cases.json.gz": "38bb4da66fa0f059d97aa9f2b89045441c347510b84f29ff484ca64c997185e7",
+  "result.json": "008ffac9ed74dfc2a6de33dcf0208ecb69f67d258db496d2add2307372b997dc",
+  "run-info.json": "a44bc30f88a8cf85a5d653b16ef682f8e9c4e3983caf74edb6d4cbe87ea76edd"
+}

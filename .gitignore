@@ -10,3 +10,11 @@
 .vscode/
 target/
 out/
+
+# Keep only the reviewed latest evidence sets in Git.
+/docs/evidence/s09/*/
+!/docs/evidence/s09/latest/
+/docs/evidence/s11/*/
+!/docs/evidence/s11/latest/
+/docs/evidence/s12/*/
+!/docs/evidence/s12/latest/

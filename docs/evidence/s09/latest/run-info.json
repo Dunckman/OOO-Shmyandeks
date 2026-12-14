@@ -1,0 +1,41 @@
+{
+  "sourceCommit": "845e7e991f9cd5503eb3df36941bee9f69ba3bbd",
+  "metadataNote": "Condensed recorded run metadata; original scanner JSON is unchanged. This is not a new scan.",
+  "semgrep": {
+    "toolVersion": "1.175.0",
+    "imageDigest": "semgrep/semgrep@sha256:b94b53d02fd4a022f9eac4e2af1380f5c3c4c21400e79d3336bdff1d1db5e796",
+    "startedUtc": "2026-12-14T19:58:40.7895750Z",
+    "endedUtc": "2026-12-14T19:58:45.2000167Z",
+    "exitCode": 0,
+    "commandInContainer": "git config --global --add safe.directory /repo; semgrep scan -c /rules/p-kotlin-resolved.yml -c .semgrep.yml staff/src/main/kotlin --strict --metrics off --disable-version-check --no-rewrite-rule-ids --json",
+    "scope": "staff/src/main/kotlin",
+    "registryProfile": "p/kotlin",
+    "savedProfile": "p-kotlin-resolved.yml",
+    "registryConfigSHA256": "c0614575135307aaaec8e92755fa21babca6ce14060b280585b3d74abdba1e49",
+    "localConfig": ".semgrep.yml at sourceCommit",
+    "localConfigSHA256": "5f9ed5ad400189689adf1e745d260395969f3d605df822d530eb148033d3c40a",
+    "scannedFiles": 38,
+    "registryFindings": 0,
+    "localInfoFindings": 3,
+    "report": "semgrep-final.json"
+  },
+  "gitleaks": {
+    "toolVersion": "8.30.1",
+    "imageDigest": "zricethezav/gitleaks@sha256:c00b6bd0aeb3071cbcb79009cb16a60dd9e0a7c60e2be9ab65d25e6bc8abbb7f",
+    "startedUtc": "2026-12-14T19:58:40.9955587Z",
+    "endedUtc": "2026-12-14T19:58:42.9698099Z",
+    "exitCode": 0,
+    "commandInContainer": "git config --global --add safe.directory /repo; gitleaks git /repo --log-opts=\"--all -m\" --config /repo/.gitleaks.toml --redact=100 --no-banner --report-format json --report-path -",
+    "scope": "All fetched refs and merge diffs (--all -m)",
+    "historyCommits": 35,
+    "config": ".gitleaks.toml at sourceCommit",
+    "configSHA256": "4a65c30b7ad859f45baa249c6c3c21edcb93561b969aa1de770fd8f6ff063c75",
+    "redactPercent": 100,
+    "findings": 0,
+    "report": "gitleaks-final.json"
+  },
+  "configurationMounts": "Repository mounted read-only at /repo (working directory /repo); saved registry profile mounted read-only at /rules/p-kotlin-resolved.yml. Network disabled.",
+  "allowlistValidation": "12 checksum signals verified against historical Git blobs; five controls retained in allowlist-controls.json.",
+  "ciRun": "https://github.com/Dunckman/OOO-Shmyandeks/actions/runs/49381456241",
+  "ciScope": "The later CI also checks its fetched Git history. Its security artifact is separate from the local run recorded above."
+}

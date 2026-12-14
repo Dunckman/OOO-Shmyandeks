@@ -1,0 +1,4 @@
+# Keep scanner scripts stable and preserve measured evidence bytes.
+staff/dast/* text eol=lf
+staff/scripts/*.sh text eol=lf
+docs/evidence/** -text -whitespace

@@ -76,6 +76,16 @@ class SecurityConfig {
                     .requestMatchers(HttpMethod.POST, "/api/v1/auth/logout").hasAnyRole("USER", "STAFF")
                     .anyRequest().denyAll()
             }
+            .headers { headers ->
+                // Swagger UI 5.36.0 injects fixed CSS for its SVG logo; allow only that exact block.
+                headers.contentSecurityPolicy { csp ->
+                    csp.policyDirectives(
+                        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; " +
+                            "img-src 'self' data:; connect-src 'self'; font-src 'self'; " +
+                            "base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'",
+                    )
+                }
+            }
             .securityContext { it.securityContextRepository(securityContextRepository).requireExplicitSave(true) }
             .csrf { it.csrfTokenRepository(csrfTokenRepository) }
             .exceptionHandling { it.authenticationEntryPoint(errors).accessDeniedHandler(errors) }
