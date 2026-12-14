@@ -1,95 +1,157 @@
 # Реестр находок и решений
 
+Текущая привязка версий и результатов — [verification.md](verification.md).
+В `evidence/s09/latest/`, `evidence/s11/latest/` и `evidence/s12/latest/`
+оставлен один последний комплект каждого вида проверки. Старые отчёты удалены
+из текущих файлов; обычная история Git сохранена.
+
 ## S09. Проверка кода и истории Git
 
-13 декабря 2026 года проверили [коммит `e4bc7a1`](https://github.com/Dunckman/OOO-Shmyandeks/commit/e4bc7a12385973e2d7b53a5257ed33c66e6a5a1b).
+14 декабря 2026 года повторно проверен commit
+`845e7e991f9cd5503eb3df36941bee9f69ba3bbd` ветки S12.
 
-| Инструмент | Результат |
-| --- | --- |
-| Semgrep CE 1.175.0 | [3 замечания INFO](evidence/s09/semgrep.json) |
-| Gitleaks 8.30.1 | [Секретов не найдено](evidence/s09/gitleaks.json) |
+| Инструмент | Последний результат | Область |
+| --- | --- | --- |
+| Semgrep CE 1.175.0 | [0 находок registry, 3 локальных INFO, 0 ошибок](evidence/s09/latest/semgrep-final.json) | 38 файлов `staff/src/main/kotlin` |
+| Gitleaks 8.30.1 | [0 находок](evidence/s09/latest/gitleaks-final.json) | 35 коммитов всех полученных refs, включая merge diffs (`--all -m`) |
+
+Версии образов, команды, время, exit code и SHA конфигураций сохранены в
+[метаданных Semgrep](evidence/s09/latest/semgrep-final-run.json) и
+[Gitleaks](evidence/s09/latest/gitleaks-final-run.json).
+Публичный профиль `p/kotlin` сохранён как
+[точный снимок правил](evidence/s09/latest/p-kotlin-resolved.yml);
+именно этот снимок использован в последнем локальном запуске.
+В CI профиль разрешается из registry заново.
 
 ### F-01. Что доступно без входа
 
-Semgrep проверил 38 файлов из `staff/src/main/kotlin` и правила `p/kotlin` ничего не нашли, наше [правило `review-public-access`](../.semgrep.yml) отметило три вызова `permitAll()`
-в [SecurityConfig.kt](../staff/src/main/kotlin/org/shmyandeks/staff/security/SecurityConfig.kt#L69-L77).
+Все три INFO принадлежат нашему [правилу `review-public-access`](../.semgrep.yml).
+Они отмечают три вызова `permitAll()` в цепочке
+[SecurityConfig.kt](../staff/src/main/kotlin/org/shmyandeks/staff/security/SecurityConfig.kt#L69).
+Semgrep показывает общий старт цепочки на строке 69; концы совпадений — строки 69–71.
 
-| Строка | Что разрешено                                                                                                  |
-| --- |----------------------------------------------------------------------------------------------------------------|
-| 69 | Разрешаем внутреннему коду обработать ошибку, даже если пользователь не вошел в систему (например для свагера) |
-| 70 | GET-запросы для проверки работы сервиса, получения CSRF-токена и просмотра документации API                    |
-| 71 | Вход через `POST /api/v1/auth/login`                                                                           |
+| Разрешение | Обоснование |
+| --- | --- |
+| Внутренняя обработка ошибок | Ответ об ошибке доступен без предварительного входа |
+| GET health, CSRF, OpenAPI и Swagger UI | Проверка работы и получение публичной документации/CSRF |
+| POST login | Для входа ещё нет сессии |
 
-Проверили требование [SR-01](security-requirements.md) с помощью
-[интеграционного теста](../staff/src/test/kotlin/org/shmyandeks/staff/security/AccessControlTests.kt#L13-L34).
+Вызовы оставлены по проектному решению. [Интеграционные тесты](security-tests.md)
+и [контролируемый HTTP-прогон](evidence/s12/latest/http-cases.json) подтверждают:
+защищённые операции без входа возвращают 401, доступ студента ограничен,
+а выход прекращает доступ. INFO сами по себе не доказывают обход авторизации.
 
-Без авторизации запросы к каталогу и выдачам вернули `401`,
-данные в БД не изменились, после входа студент получил доступ
-к каталогу и своим выдачам (`200`), после выхода снова получил `401`.
+### F-07. Gitleaks принял SHA256 отчётов за API-ключи
 
-Все три найденных вызова `permitAll()` оставили без изменений,
-так как они не нарушают требование SR-01
+При обновлении проверки стандартное правило `generic-api-key` отметило 12 строк
+контрольных сумм, включая повторения из старых и merge-коммитов.
+[Сверка каждой строки](evidence/s09/latest/gitleaks-checksum-proof.json)
+показала: это SHA256 соответствующего публичного артефакта именно в указанном
+коммите, 12 из 12 совпали с Git blob. Утечка учётных данных не установлена.
 
-### Поиск секретов в Git
+В [.gitleaks.toml](../.gitleaks.toml) сохранены стандартные правила; исключение
+добавлено только к `generic-api-key`, одновременно по пути
+`docs/evidence/.../sha256.json` и полной строке `"имя-файла.ext": "64 hex"`.
+Исключение не распространяется на каталог целиком, другие правила или
+произвольные поля с ключами. Перед расширением формата нужна новая проверка.
 
-Gitleaks проверил 24 коммита включая три коммита слияния и не нашел секретов
+[Пять реальных контрольных запусков](evidence/s09/latest/allowlist-controls.json)
+подтвердили: стандартная конфигурация находит контрольную сумму, новая допускает
+её только в manifest, продолжает находить `api_key` и в исходнике, и внутри
+manifest, а также сохраняет независимое правило GitHub PAT.
+Контрольные значения создавались только во временной файловой системе Docker
+и не сохранялись в репозитории. После этого полная проверка истории вернула 0.
 
-В рамках [SR-08](security-requirements.md) проверили только историю Git
+### Как повторить S09
 
-### Как запустить проверку
+Из корня репозитория (Docker, POSIX shell):
 
-```bash
-docker run --rm -v "$PWD:/src:ro" semgrep/semgrep:1.175.0 \
-  semgrep scan -c p/kotlin -c .semgrep.yml \
-  --strict --json staff/src/main/kotlin > semgrep.json
+```sh
+docker run --rm --network none -v "$PWD:/repo:ro" -w /repo \
+  --entrypoint /bin/sh \
+  semgrep/semgrep@sha256:b94b53d02fd4a022f9eac4e2af1380f5c3c4c21400e79d3336bdff1d1db5e796 \
+  -ec 'git config --global --add safe.directory /repo; semgrep scan -c docs/evidence/s09/latest/p-kotlin-resolved.yml -c .semgrep.yml staff/src/main/kotlin --strict --metrics off --disable-version-check --no-rewrite-rule-ids --json' > semgrep.json
 
-docker run --rm -v "$PWD:/repo:ro" zricethezav/gitleaks:v8.30.1 \
-  git /repo --log-opts="--all -m" --redact --report-format json --report-path - > gitleaks.json
+docker run --rm --network none -v "$PWD:/repo:ro" -w /repo \
+  --entrypoint /bin/sh \
+  zricethezav/gitleaks@sha256:c00b6bd0aeb3071cbcb79009cb16a60dd9e0a7c60e2be9ab65d25e6bc8abbb7f \
+  -ec 'git config --global --add safe.directory /repo; gitleaks git /repo --config /repo/.gitleaks.toml --log-opts="--all -m" --redact=100 --no-banner --report-format json --report-path -' > gitleaks.json
 ```
 
-Обе команды [вернули `0`](evidence/s09/run.txt). Локально Semgrep сохраняет результаты
-обеих проверок (и общей, и нашей кастомной) В [CI](../.github/workflows/ci.yml) запускаем их отдельно,
-чтобы ложные срабатывания не роняли ci, то есть
-срабатывания `p/kotlin` приводят к ошибке, а вызовы `permitAll()` попадают
-в `semgrep-public-access.json`
+Semgrep здесь сохраняет все INFO; политика CI по registry использует `--error`,
+а локальное правило `permitAll()` запускается отдельно без блокирования.
+Gitleaks проверяет полученную историю, а не неотслеживаемые `.env` или будущие коммиты.
 
 ## S11. Зависимости и образ
 
-Исходный коммит - [`6aec29c`](https://github.com/Dunckman/OOO-Shmyandeks/commit/6aec29c78ebf8dd326f7dc92a758c3074ef60209)
+Последний Trivy выполнен 14 декабря 2026 года для того же неизменяемого
+образа, который использован в последнем DAST:
+`sha256:b940bb160a7cdf23d8eea5c4c031c6409c071bd6eadc195fded59e55f3d7a70a`.
+Исходники приложения — `53b4ab40e3d460cf5cb5a515a3aaa3b95f0395dd`.
+Поздние изменения документов и сканеров не меняют приложение;
+это подтверждено [сравнением](evidence/verification.json).
 
-[Spring Boot](../staff/pom.xml) обновили с `4.1.1` до `4.1.3`, в [Dockerfile](../staff/Dockerfile) заменили базовый образ
+| Проверка | Последний результат |
+| --- | --- |
+| Trivy 0.76.2 image (OS + Java) | [0 найденных уязвимостей](evidence/s11/latest/image.json.gz) |
+| SCA JAR из этого образа | [0 найденных уязвимостей](evidence/s11/latest/sca.json.gz) |
+| CycloneDX 1.7 из того же image.json | [225 компонентов](evidence/s11/latest/sbom.cdx.json.gz) |
 
-[Хеши образов и журнал](evidence/s11/run.txt)
+JAR извлечён из остановленного контейнера без сети, а не взят из отдельной
+локальной Maven-сборки. Его SHA256:
+`a6359e48eef95161ecb55dcc76ca153e17aede6d33174c9026a55f4f2b4895b5`.
+90 Java-артефактов в image и SCA совпадают по координатам/версиям/purl:
+89 библиотек `BOOT-INF/lib` и само приложение. Инвентарь также содержит 134 RPM (из них 3 записи ключей `gpg-pubkey`,
+не участвующие в advisory matching);
+в SBOM добавлен один компонент операционной системы.
+[Сверка пакетов](evidence/s11/latest/package-comparison.json),
+[проверка архива и слоёв](evidence/s11/latest/binding-check.json).
 
-| Проверка | До | После |
-| --- | --- | --- |
-| SCA библиотек из JAR Maven | [11 записей](evidence/s11/sca-before.json.gz) | [0 записей](evidence/s11/sca.json.gz) |
-| SBOM CycloneDX 1.7 | [234 компонента](evidence/s11/sbom-before.cdx.json.gz) | [225 компонентов](evidence/s11/sbom.cdx.json.gz) |
-| Проверка образа | [4 CRITICAL, 8 HIGH](evidence/s11/image-before.json.gz) | [0 записей](evidence/s11/image.json.gz) |
+Docker ID `b940…` обозначает OCI index, а Trivy `Metadata.ImageID` `8f74…` —
+config digest. Это разные уровни одного образа; связь index → manifest → config,
+хеши архива и JAR сохранены в [archive-binding.json](evidence/s11/latest/archive-binding.json).
+Хеш JAR внутри слоя совпадает с отдельно извлечённым JAR.
 
-| Находка | Что установили                                                                                                                                                                                                    | Решение                                                                                                                                                                                                     |
-| --- |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| F-02. Tomcat | Tomcat `11.0.24` в нашем JAR, Trivy отметил четыре CVE как CRITICAL. [Уязвимости Tomcat 11](https://tomcat.apache.org/security-11.html)                                                                           | Spring Boot `4.1.3` подтянул Tomcat `11.0.27` и в повторном отчете этих CVE нету                                                                                                                            |
-| F-03. Jackson | Приложение использует `jackson-core` и `jackson-databind` для JSON. Для версии `3.1.5` Trivy нашел пять HIGH и две MEDIUM. [Исправления Jackson](https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.7) | Spring Boot `4.1.3` подтянул Jackson `3.1.8` и в повторном SCA замечаний не было                                                                                                                            |
-| F-04. glibc | В образе стояли `libc6`, `libc-bin` и `locales` версии `2.35-0ubuntu3.18`, Trivy же показал `CVE-2026-136270` в трех пакетах. [Бюллетень Ubuntu](https://ubuntu.com/security/notices/USN-9730-1)                  | Перешли на `eclipse-temurin:21-jre-ubi10-minimal`, где glibc `2.39-147.el10_3.2` уже содержит исправление, и СVE исчезла из отчетов. [Исправление glibc в Red Hat](https://access.redhat.com/errata/RHSA-2026:110775) |
+### F-02–F-04. Исправления зависимостей из S11
 
-### Что проверили
+В ранее объединённом S11 напарника уже исправлены находки Tomcat (F-02),
+Jackson (F-03) и glibc (F-04): обновлён Spring Boot с 4.1.1 до 4.1.3 и
+заменена runtime-база на `eclipse-temurin:21-jre-ubi10-minimal`.
+Это изменения S11 из main, а не новые исправления S12.
+В актуальных image/SCA отчётах находок нет. Старые before/after-отчёты
+заменены одним текущим комплектом; описание причин исправлений сохранено здесь.
 
-- Trivy проверил библиотеки в JAR, а в образе приложения - библиотеки и системные пакеты
-- Все 28 тестов прошли, `/health` вернул `200`, а запрос к каталогу без входа - `401`
+### Область и ограничения
 
-### Как запустить S11
+- Обе БД обновлены перед запуском; затем image и SCA использовали один
+  замороженный комплект (`--skip-db-update`, `--skip-java-db-update`).
+  [Версии](evidence/s11/latest/trivy-version.txt),
+  [времена и SHA256 БД](evidence/s11/latest/database-metadata.txt),
+  [команды и exit codes](evidence/s11/latest/run-info.json).
+- SBOM получен `trivy convert` из этого image.json, без отдельного пересканирования
+  и ручного добавления компонентов. image и SCA перекрываются по библиотекам;
+  их результаты не следует складывать как независимые CVE.
+- JRE Temurin `21.0.13.1+2` записан отдельно:
+  [java -version](evidence/s11/latest/java-version.txt),
+  [release](evidence/s11/latest/jre-release.txt).
+  Распакованный JRE не покрыт анализом CVE и не включён в SBOM этого Trivy.
+  Нулевой результат нельзя распространять на JRE.
+- Проверен runtime-образ приложения. Образы сборщика и тестовой БД не являются
+  целями этого запуска; нулевой результат ограничен обнаруженными пакетами и БД.
+- Это локальные проверки, не успешный запуск GitHub Actions и не решение S13.
 
-Из корня репозитория:
+### Как повторить S11
 
 ```sh
-(cd staff && ./mvnw clean verify)
-docker build --platform linux/amd64 -t staff:s11 staff
-bash staff/scripts/scan-image.sh staff:s11
-bash staff/scripts/scan-jar.sh
+docker build --platform linux/amd64 -t staff:review staff
+bash staff/scripts/scan-image.sh staff:review
+bash staff/scripts/scan-jar.sh --image staff:review
 ```
 
-Локальные отчеты лежат в `staff/target/s11/`, в CI - в архиве `components-<хеш коммита>`
+Отчёты перезаписываются в `staff/target/s11/`, в CI публикуются как
+`components-<хеш коммита>`. SCA в CI теперь берёт JAR из собранного образа,
+а SBOM формируется из результата image scan. Режим `scan-jar.sh` без аргументов
+оставлен для отдельного Maven JAR; в текущем комплекте и CI он не использован.
 
 ## S12. Динамическая проверка
 
@@ -134,17 +196,20 @@ CSP: commit `53b4ab40e3d460cf5cb5a515a3aaa3b95f0395dd`,
 
 ### Сведение классов проверки
 
-| Класс | Имеющееся свидетельство | Применимость к последнему кандидату |
+| Класс | Актуальное свидетельство | Применимость |
 | --- | --- | --- |
-| SAST | S09, Semgrep, F-01 и первичный отчёт | Исторический результат своей версии; после изменения SecurityConfig требуется актуальный CI |
-| Поиск секретов | S09, Gitleaks и журнал | Только полученная при том прогоне история; новые коммиты должен проверить следующий CI |
-| SCA | S11-after: [0 записей](evidence/s11/sca.json.gz) для зафиксированного JAR | Результат получен, но новый CSP-JAR отдельно не проверялся |
-| SBOM | S11-after: [CycloneDX 1.7, 225 компонентов](evidence/s11/sbom.cdx.json.gz) | Состав S11-образа, не SBOM последнего CSP-образа |
-| Образ | S11-after: [0 записей](evidence/s11/image.json.gz), ID и версия БД в [run.txt](evidence/s11/run.txt) | Новый образ имеет другой ID, повторный Trivy здесь не выполнялся |
-| DAST | [Текущий прогон](evidence/s12/latest/run-info.json), HTTP/Firefox, F-05/F-06 | Выполнен после S11 на новом образе; F-05 закрыт техническими свидетельствами |
+| SAST | [Semgrep](evidence/s09/latest/semgrep-final.json): 0 registry, 3 INFO | Исходники `845e7e9`, включая текущую CSP |
+| Поиск секретов | [Gitleaks](evidence/s09/latest/gitleaks-final.json): 0 | Полученная история до `845e7e9`, 35 коммитов; исключение F-07 проверено |
+| SCA | [Trivy JAR](evidence/s11/latest/sca.json.gz): 0 | JAR извлечён из того же DAST-образа, SHA256 сохранён |
+| SBOM | [CycloneDX](evidence/s11/latest/sbom.cdx.json.gz): 225 | Конвертация актуального image.json |
+| Образ | [Trivy image](evidence/s11/latest/image.json.gz): 0 | Тот же image ID `b940…`, фиксированные БД; ограничение JRE указано выше |
+| DAST | [ZAP и Firefox](evidence/s12/latest/run-info.json) | Тот же образ и неизменившиеся сценарии; F-05 закрыт |
+| Регрессия | [Maven verify](evidence/s12/latest/test-summary.json): 28 | Неизменившиеся исходники приложения и тестов |
 
-S11 получен готовым коммитом напарника; его исходные before/after сохранены.
-В run.txt S11 отдельно указано ограничение: JRE проверен через java -version,
-но отсутствует в SBOM Trivy. SCA и image-находки нельзя складывать как независимые CVE.
-Для итогового кандидата остаётся получить актуальные CI-отчёты и согласовать их версии/образ.
-Новый DAST не заменяет компонентные проверки; S13 в этой работе не выполнялся.
+Сохранённые DAST/тесты не переименованы в новые прогоны: их исходный commit и
+время оставлены в первичных файлах. Поздние изменения касаются документов,
+настройки Gitleaks/CI и двух оболочек Trivy, которые не входят в сборку приложения
+и не используются DAST. [Привязка версий](verification.md) объясняет применимость.
+Публикующий отчёты коммит неизбежно следует за проверенной историей;
+его новые файлы дополнительно проверены отдельно, без заявления о будущих коммитах.
+S13 в этой работе не выполнялся.

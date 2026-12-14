@@ -1,0 +1,38 @@
+[
+  {
+    "ruleId": "generic-api-key",
+    "manifest": "docs/evidence/s12/latest/sha256.json",
+    "line": 8,
+    "filenameToSha256Line": true,
+    "reportedPathHasAbsolutePrefix": true,
+    "artifact": "docs/evidence/s12/latest/auth-alerts.json",
+    "exactSnapshotArtifactHashMatches": true
+  },
+  {
+    "ruleId": "generic-api-key",
+    "manifest": "docs/evidence/s12/latest/sha256.json",
+    "line": 9,
+    "filenameToSha256Line": true,
+    "reportedPathHasAbsolutePrefix": true,
+    "artifact": "docs/evidence/s12/latest/auth-config.json",
+    "exactSnapshotArtifactHashMatches": true
+  },
+  {
+    "ruleId": "generic-api-key",
+    "manifest": "docs/evidence/s12/latest/sha256.json",
+    "line": 10,
+    "filenameToSha256Line": true,
+    "reportedPathHasAbsolutePrefix": true,
+    "artifact": "docs/evidence/s12/latest/auth-messages.json",
+    "exactSnapshotArtifactHashMatches": true
+  },
+  {
+    "ruleId": "generic-api-key",
+    "manifest": "docs/evidence/s12/latest/sha256.json",
+    "line": 11,
+    "filenameToSha256Line": true,
+    "reportedPathHasAbsolutePrefix": true,
+    "artifact": "docs/evidence/s12/latest/auth-queue.json",
+    "exactSnapshotArtifactHashMatches": true
+  }
+]

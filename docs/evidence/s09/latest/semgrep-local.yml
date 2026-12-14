@@ -1,0 +1,6 @@
+rules:
+  - id: review-public-access
+    languages: [kotlin]
+    severity: INFO
+    message: Проверьте, какие запросы доступны без входа
+    pattern: $RULE.permitAll()

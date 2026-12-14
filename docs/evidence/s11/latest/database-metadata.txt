@@ -1,0 +1,6 @@
+{"Version":2,"NextUpdate":"2026-12-15T13:06:27.776142007Z","UpdatedAt":"2026-12-14T13:06:27.776142387Z","DownloadedAt":"2026-12-14T19:48:36.83931783Z"}
+
+{"Version":1,"NextUpdate":"2026-12-17T00:59:53.114819309Z","UpdatedAt":"2026-12-14T00:59:53.114819849Z","DownloadedAt":"2026-12-14T19:50:39.02418068Z"}
+
+7f6115ba2997f213338e22ba445d7b6bb5e205c0035ab5c6ece230b8d8c28050  /root/.cache/trivy/db/trivy.db
+883599a6289c3a05dfe68297ec05c1fe27b62d7df539569a5ccce4bfcaee8eb1  /root/.cache/trivy/java-db/trivy-java.db

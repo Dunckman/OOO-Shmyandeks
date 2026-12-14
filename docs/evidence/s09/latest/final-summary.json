@@ -1,0 +1,75 @@
+{
+  "sourceCommit": "845e7e991f9cd5503eb3df36941bee9f69ba3bbd",
+  "finalizedUtc": "2026-12-14T19:59:08.9829290Z",
+  "semgrep": {
+    "rawReport": "semgrep-final.json",
+    "runMetadata": "semgrep-final-run.json",
+    "exitCode": 0,
+    "registryFindings": 0,
+    "localInfoFindings": 3,
+    "errors": 0,
+    "scannedFiles": 38,
+    "resolvedRegistryRules": 10,
+    "findings": [
+      {
+        "ruleId": "review-public-access",
+        "path": "staff/src/main/kotlin/org/shmyandeks/staff/security/SecurityConfig.kt",
+        "start": {
+          "line": 69,
+          "col": 17,
+          "offset": 3267
+        },
+        "end": {
+          "line": 69,
+          "col": 79,
+          "offset": 3329
+        },
+        "severity": "INFO"
+      },
+      {
+        "ruleId": "review-public-access",
+        "path": "staff/src/main/kotlin/org/shmyandeks/staff/security/SecurityConfig.kt",
+        "start": {
+          "line": 69,
+          "col": 17,
+          "offset": 3267
+        },
+        "end": {
+          "line": 70,
+          "col": 156,
+          "offset": 3486
+        },
+        "severity": "INFO"
+      },
+      {
+        "ruleId": "review-public-access",
+        "path": "staff/src/main/kotlin/org/shmyandeks/staff/security/SecurityConfig.kt",
+        "start": {
+          "line": 69,
+          "col": 17,
+          "offset": 3267
+        },
+        "end": {
+          "line": 71,
+          "col": 88,
+          "offset": 3575
+        },
+        "severity": "INFO"
+      }
+    ]
+  },
+  "gitleaks": {
+    "rawReport": "gitleaks-final.json",
+    "runMetadata": "gitleaks-final-run.json",
+    "exitCode": 0,
+    "findings": 0,
+    "historyCommits": 35,
+    "config": "gitleaks-config.toml",
+    "defaultRulesExtended": true,
+    "controlsPassed": 5,
+    "controlsTotal": 5,
+    "historicalChecksumSignalsVerified": 12,
+    "historicalChecksumSignalsTotal": 12
+  },
+  "supersededReports": "gitleaks.json and gitleaks-with-candidate.json are investigation reports at c62220f, not the final result"
+}

@@ -1,0 +1,31 @@
+{
+  "sourceCommit": "845e7e991f9cd5503eb3df36941bee9f69ba3bbd",
+  "startedUtc": "2026-12-14T19:58:40.7895750Z",
+  "endedUtc": "2026-12-14T19:58:45.2000167Z",
+  "exitCode": 0,
+  "toolVersion": "1.175.0",
+  "imageDigest": "semgrep/semgrep@sha256:b94b53d02fd4a022f9eac4e2af1380f5c3c4c21400e79d3336bdff1d1db5e796",
+  "dockerArguments": [
+    "run",
+    "--rm",
+    "--network",
+    "none",
+    "--mount",
+    "type=bind,source=D:\\University\\RBPO\\OOO-Shmyandeks,target=/repo,readonly",
+    "--mount",
+    "type=bind,source=C:\\Users\\khita\\OneDrive\\Документы\\ChatGPT\\РБПО\\.course-review\\refresh-security\\s09-work,target=/rules,readonly",
+    "-w",
+    "/repo",
+    "--entrypoint",
+    "/bin/sh",
+    "semgrep/semgrep@sha256:b94b53d02fd4a022f9eac4e2af1380f5c3c4c21400e79d3336bdff1d1db5e796",
+    "-ec",
+    "git config --global --add safe.directory /repo; semgrep scan -c /rules/p-kotlin-resolved.yml -c .semgrep.yml staff/src/main/kotlin --strict --metrics off --disable-version-check --no-rewrite-rule-ids --json"
+  ],
+  "registryConfigOrigin": "p/kotlin",
+  "registryConfigSha256": "C0614575135307AAAEC8E92755FA21BABCA6CE14060B280585B3D74ABDBA1E49",
+  "localConfigSha256": "5F9ED5AD400189689ADF1E745D260395969F3D605DF822D530EB148033D3C40A",
+  "reportSha256": "4F1915AD83542F357C1CA3A3CFFA9A086C5874C87F33114F754E095A693A992A",
+  "scope": "Tracked staff/src/main/kotlin; resolved p/kotlin snapshot plus repository .semgrep.yml; readonly source",
+  "exitPolicy": "--strict; findings retained as JSON; no --error since local rule is informational"
+}

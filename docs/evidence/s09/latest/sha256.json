@@ -1,0 +1,23 @@
+{
+  "allowlist-controls.json": "c4cdb3b3867f1e6c39d80b6300241a726f0611382a2c86cadac7459828debf04",
+  "candidate-files-checksum-proof.json": "7d25a10ca97be6b2ee0f274846841b1cabbbd8d2d1b232244e2030bae01c452c",
+  "candidate-files-gitleaks-relative-run.json": "e0577268181a806346d72d591ae6948245b9d15da9181fe159eff924c370fbc1",
+  "candidate-files-gitleaks-relative.json": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+  "candidate-files-gitleaks-relative.stderr.txt": "a3dcd64c90960b636861c656f0a2e87b12f070402cb1b69bbcfc418f03db8ae0",
+  "final-source.json": "2528191f2534ad6a3e2734c1aec0b6fc608aff526c8399576a69d01c0b1d85ab",
+  "final-summary.json": "4d7a9667bdcee7522652b835e86b6a93f9622cea2cd7f4f2441c7f30f6b01e30",
+  "gitleaks-checksum-proof.json": "be83b366fd77aa4ede96f78d70ff868e68d5f796658cce13c66efed7adbf620e",
+  "gitleaks-config.toml": "4a65c30b7ad859f45baa249c6c3c21edcb93561b969aa1de770fd8f6ff063c75",
+  "gitleaks-final-run.json": "462c62fea61fc514a51cfb4c134eb4de6ea5076e6d4391f8f5e75f5c0cbca148",
+  "gitleaks-final.json": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+  "gitleaks-final.stderr.txt": "05a61a6ee7d8ad9619c97b340228cd7c9d987b4224053f83af5f5979624420af",
+  "images.json": "66b75e64fe73153a2bc4450bcf9b46ea9e8455762c3629ab3fb458b6e9fb2f80",
+  "p-kotlin-resolved.yml": "c0614575135307aaaec8e92755fa21babca6ce14060b280585b3d74abdba1e49",
+  "rules-resolution.json": "c11e88745b59912ec69bfcbb2fa2c61a41b467ca2f15b0af15b9cf99ab072216",
+  "run-info.json": "9731aeeb6095ab4001deedf1c639a314079ac99d036a860720fb8d953409fe7c",
+  "semgrep-final-run.json": "466766c9f26e1b4d7e12198520a64c18cb3e3498c79cf28f6d4d9b4161da589d",
+  "semgrep-final.json": "4f1915ad83542f357c1ca3a3cffa9a086c5874c87f33114f754e095a693a992a",
+  "semgrep-final.stderr.txt": "2e758a63f67e688b4465a5b3355a611efe1aca46ed4b0da2ca8060f94673bfc5",
+  "semgrep-local.yml": "5f9ed5ad400189689adf1e745d260395969f3d605df822d530eb148033d3c40a",
+  "tool-versions.json": "b348ff46ab9cc7567ca76b54fb8a02d996dcc589af33978d3ba339e694a593f2"
+}

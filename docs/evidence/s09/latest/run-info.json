@@ -1,0 +1,24 @@
+{
+  "sourceCommit": "845e7e991f9cd5503eb3df36941bee9f69ba3bbd",
+  "summary": "final-summary.json",
+  "scope": "Semgrep: staff/src/main/kotlin at this commit. Gitleaks: all currently fetched refs and merge diffs (--all -m), 35 commits; later evidence-only commit is outside this history run.",
+  "configuration": "Default Gitleaks rules are extended; only complete filename-to-64hex lines in versioned evidence sha256.json match the generic-api-key exception.",
+  "reproduction": "Use semgrep-final-run.json/gitleaks-final-run.json argv with the saved registry snapshot and root configurations. No synthetic canary token values are retained.",
+  "retention": "Only final raw reports are retained. Checksum triage proof and five controls justify the active exception; they are not alternative scan results.",
+  "candidateFilesCheck": {
+    "mode": "gitleaks dir . from the snapshot root, with the same unchanged config",
+    "rawReport": "candidate-files-gitleaks-relative.json",
+    "runMetadata": "candidate-files-gitleaks-relative-run.json",
+    "candidateTree": "488a1e3532f54f3678a7af159292f87afc720162",
+    "candidateFiles": 162,
+    "exitCode": 0,
+    "findings": 0,
+    "snapshotMethod": "git checkout-index --all, Windows checkout attributes applied; excludes untracked .env, target and .git",
+    "snapshotConfigSHA256": "6ab2aac26921bff47369ffd84a7409dbd31df9d6026d670d8cec0aaf8c0917c1",
+    "configLFNormalizedSHA256": "4a65c30b7ad859f45baa249c6c3c21edcb93561b969aa1de770fd8f6ff063c75",
+    "trackedConfigLFNormalizedSHA256": "4a65c30b7ad859f45baa249c6c3c21edcb93561b969aa1de770fd8f6ff063c75",
+    "pathPolicy": "Use a relative source path for dir mode. The exception is deliberately anchored to Git-relative docs/evidence paths; an absolute source path changes File representation.",
+    "diagnosticMetadataNote": "The raw run metadata references an earlier absolute-path diagnostic, not retained as a second result set. Its four checksum signals were independently verified in candidate-files-checksum-proof.json. Only the final relative-path report is retained.",
+    "subsequentFiles": "This check precedes adding its own report, provenance metadata and refreshed SHA256 manifests. It does not claim to scan its own report or future commits."
+  }
+}
