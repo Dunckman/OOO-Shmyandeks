@@ -224,6 +224,14 @@ def run():
     require(anon.get("/health")["status"] == "UP", "Health reports UP")
     anon.get("/openapi/openapi.yaml", purpose="Public API specification")
     anon.get("/swagger-ui/index.html", purpose="Public Swagger entry page; browser assets not traversed")
+    swagger_headers = {name.lower(): value for name, value in CASES[-1]["responseHeaders"]}
+    require("content-security-policy" in swagger_headers, "Swagger has enforcing CSP header")
+    policy = dict(part.strip().split(None, 1) for part in swagger_headers["content-security-policy"].split(";") if part.strip())
+    require(policy.get("default-src") == "'none'" and policy.get("script-src") == "'self'", "CSP denies unspecified sources and limits scripts to this origin")
+    style_sources = policy.get("style-src", "").split()
+    require(len(style_sources) == 2 and style_sources[0] == "'self'" and re.fullmatch(r"'sha256-[A-Za-z0-9+/]{43}='", style_sources[1]) and policy.get("connect-src") == "'self'", "CSP limits styles to self plus one fixed hash and API connections to self")
+    require(all(policy.get(name) == "'none'" for name in ("object-src", "base-uri", "frame-ancestors")), "CSP blocks objects, base URI replacement and embedding")
+    require(not any(value in swagger_headers["content-security-policy"] for value in ("unsafe-inline", "unsafe-eval", "*")), "CSP has no inline/eval/wildcard exceptions")
     anon.csrf()
     missing = str(uuid.uuid4())
     for path in ("/auth/me", "/items", "/items/" + missing, "/loans", "/loans/" + missing, "/students"):

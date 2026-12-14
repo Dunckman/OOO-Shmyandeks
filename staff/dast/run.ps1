@@ -89,6 +89,7 @@ try {
     $s12Info.network = [ordered]@{ name = $s12Network.Name; internal = $s12Network.Internal }
     if (!$s12Network.Internal) { throw 'S12 network is not internal' }
     $null = Invoke-S12Docker 'driver' ($s12Compose + @('run', '--rm', '--no-deps', 'driver'))
+    $null = Invoke-S12Docker 'browser' ($s12Compose + @('run', '--rm', '--no-deps', 'browser'))
     $null = Invoke-S12Docker 'confirm-swagger-headers' ($s12Compose + @('exec', '-T', 'app', 'curl', '--fail', '--silent', '--show-error', '--dump-header', '-', '--output', '/dev/null', 'http://127.0.0.1:8080/swagger-ui/index.html'))
     $s12Result = Get-Content -Raw -LiteralPath (Join-Path $s12Output 'result.json') | ConvertFrom-Json
     if (!$s12Result.completed -or $s12Result.exitCode -ne 0) { throw 'DAST driver did not complete' }
