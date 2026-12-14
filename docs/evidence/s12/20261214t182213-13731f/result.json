@@ -1,0 +1,30 @@
+{
+  "startedUtc": "2026-12-14T18:22:26.703409+00:00",
+  "completed": true,
+  "finishedUtc": "2026-12-14T18:22:44.890322+00:00",
+  "phases": [
+    {
+      "name": "anon",
+      "completed": true,
+      "requests": 12,
+      "zapHistoryEntries": 20,
+      "zapHttpResponses": 12,
+      "alertInstances": 4,
+      "passiveQueueDrained": true
+    },
+    {
+      "name": "auth",
+      "completed": true,
+      "requests": 81,
+      "zapHistoryEntries": 91,
+      "zapHttpResponses": 81,
+      "alertInstances": 6,
+      "passiveQueueDrained": true
+    }
+  ],
+  "requests": 93,
+  "assertions": 316,
+  "failedAssertions": 0,
+  "exitCode": 0,
+  "redaction": "Passwords, API key, observed session cookies and CSRF tokens replaced; no unredacted session export is published"
+}

@@ -1,0 +1,15 @@
+{
+  "items": {
+    "A-ACTIVE": "0a5ed3ba-49e0-4969-b8aa-c775c8050c98",
+    "A-RETURNED": "d5a62ea1-754c-4a9b-b0d8-7bc119df2f0c",
+    "B-ACTIVE": "55233b02-0bb1-4547-a490-6a9884af41c1",
+    "B-RETURNED": "b590675c-acf3-4a4e-8eea-f38f4a041541",
+    "WORK": "941b925c-69ab-4a6a-b416-777645b719f4"
+  },
+  "loans": {
+    "A-ACTIVE": "9e71daf7-e2eb-4db5-a110-e997f3a2bff3",
+    "A-RETURNED": "fb75371d-6aec-4096-a4e2-411a6958cd07",
+    "B-ACTIVE": "7651da07-de70-4b20-9caf-afd05af2b8a3",
+    "B-RETURNED": "393de663-e9fd-4845-836b-2866b557ed22"
+  }
+}

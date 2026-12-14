@@ -1,0 +1,3 @@
+# Keep S12 scripts stable and preserve measured evidence bytes on every platform.
+staff/dast/* text eol=lf
+docs/evidence/s12/** -text -whitespace

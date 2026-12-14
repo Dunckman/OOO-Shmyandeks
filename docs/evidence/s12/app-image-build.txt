@@ -1,0 +1,90 @@
+ Image staff-s12:6aec29c78ebf-20261214t181412-cc74c8 Building 
+ Image staff-s12-seed:6aec29c78ebf-20261214t181412-cc74c8 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.12kB 0.0s done
+#1 DONE 0.0s
+
+#2 [seed internal] load build definition from Dockerfile
+#2 transferring dockerfile: 545B done
+#2 DONE 0.0s
+
+#3 [app internal] load metadata for docker.io/library/eclipse-temurin:21-jdk-jammy
+#3 ...
+
+#4 [app internal] load metadata for docker.io/library/eclipse-temurin:21-jre-jammy
+#4 DONE 1.2s
+
+#3 [app internal] load metadata for docker.io/library/eclipse-temurin:21-jdk-jammy
+#3 DONE 1.3s
+
+#5 [app internal] load .dockerignore
+#5 transferring context: 176B done
+#5 DONE 0.0s
+
+#6 [seed build 1/8] FROM docker.io/library/eclipse-temurin:21-jdk-jammy@sha256:d8f38a1b0dd10ea48bfdd161614157d29ef6154ca86371446dcd54cadcda8faf
+#6 resolve docker.io/library/eclipse-temurin:21-jdk-jammy@sha256:d8f38a1b0dd10ea48bfdd161614157d29ef6154ca86371446dcd54cadcda8faf 0.0s done
+#6 DONE 0.0s
+
+#7 [app stage-1 1/3] FROM docker.io/library/eclipse-temurin:21-jre-jammy@sha256:a1f290685211bdddc1bae17d9de360807e6e2c21db84111d9420416786905e9c
+#7 resolve docker.io/library/eclipse-temurin:21-jre-jammy@sha256:a1f290685211bdddc1bae17d9de360807e6e2c21db84111d9420416786905e9c 0.0s done
+#7 DONE 0.0s
+
+#8 [app internal] load build context
+#8 transferring context: 5.59kB done
+#8 DONE 0.0s
+
+#9 [seed build 6/8] COPY src/main/ src/main/
+#9 CACHED
+
+#10 [seed build 5/8] COPY pom.xml ./
+#10 CACHED
+
+#11 [seed build 7/8] COPY scripts/db.changelog-compose.yaml scripts/demo-data.sql src/main/resources/db/changelog/
+#11 CACHED
+
+#12 [seed build 2/8] WORKDIR /build
+#12 CACHED
+
+#13 [seed build 3/8] COPY .mvn/ .mvn/
+#13 CACHED
+
+#14 [seed build 4/8] COPY --chmod=755 mvnw ./
+#14 CACHED
+
+#15 [app stage-1 2/3] WORKDIR /app
+#15 CACHED
+
+#16 [seed build 8/8] RUN --mount=type=cache,target=/root/.m2 ./mvnw -B -ntp -Dmaven.test.skip=true package
+#16 CACHED
+
+#17 [app stage-1 3/3] COPY --from=build /build/target/staff-*.jar /app/staff.jar
+#17 CACHED
+
+#18 [app] exporting to image
+#18 exporting layers done
+#18 exporting manifest sha256:b68e075a66353ccac0183b2cd4310934f30563342e13f2404ad0d36be2fdbcfe 0.0s done
+#18 exporting config sha256:a525f166a5c6d8ecdabc41b2b3037aa0f3a3175f9240d49382244ed79159f0cc 0.0s done
+#18 exporting attestation manifest sha256:ef63ca618ae9e9f1d7b08ebbc199da90384956c592f75bdc73e0d9308f401f38
+#18 exporting attestation manifest sha256:ef63ca618ae9e9f1d7b08ebbc199da90384956c592f75bdc73e0d9308f401f38 0.0s done
+#18 exporting manifest list sha256:9b8ac988f980fd98863b0062c1ab7f36a91ba846c611742006436418ad67ed89 0.0s done
+#18 naming to docker.io/library/staff-s12:6aec29c78ebf-20261214t181412-cc74c8 done
+#18 unpacking to docker.io/library/staff-s12:6aec29c78ebf-20261214t181412-cc74c8 done
+#18 DONE 0.1s
+
+#19 [seed] exporting to image
+#19 exporting layers done
+#19 exporting manifest sha256:d1921ac224ed62a64a08cbe95fa74e9e308b81e81380736a7229a35b615a85f9 0.0s done
+#19 exporting config sha256:d67608200f417396ba6c6cf680e7b2676b33f8d1245d6247f8efdf882ef98aac 0.0s done
+#19 exporting attestation manifest sha256:019257e233dfb29531168d0290a7caf1571699e67b6d56f580fbef42200cfc15 0.0s done
+#19 exporting manifest list sha256:dbd6f44d9a98f412fc796d0c164dae42ec16aa730c3e1020f5dd38edbe30ae67 0.0s done
+#19 naming to docker.io/library/staff-s12-seed:6aec29c78ebf-20261214t181412-cc74c8 done
+#19 unpacking to docker.io/library/staff-s12-seed:6aec29c78ebf-20261214t181412-cc74c8 done
+#19 DONE 0.1s
+
+#20 [app] resolving provenance for metadata file
+#20 DONE 0.0s
+
+#21 [seed] resolving provenance for metadata file
+#21 DONE 0.0s
+ Image staff-s12:6aec29c78ebf-20261214t181412-cc74c8 Built 
+ Image staff-s12-seed:6aec29c78ebf-20261214t181412-cc74c8 Built 

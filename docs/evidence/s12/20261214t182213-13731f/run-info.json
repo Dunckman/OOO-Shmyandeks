@@ -1,0 +1,293 @@
+{
+  "startedUtc": "2026-12-14T18:22:13.8790261Z",
+  "completed": true,
+  "gitCommit": "6aec29c78ebf8dd326f7dc92a758c3074ef60209",
+  "gitStatusBefore": [
+    "AM .gitattributes",
+    "M  AI_USAGE.md",
+    "M  CONTRIBUTIONS.md",
+    "M  README.md",
+    "A  docs/dast.md",
+    "A  docs/evidence/s12/20261214t181527-0b6322/actors.json",
+    "A  docs/evidence/s12/20261214t181527-0b6322/anon-alerts.json",
+    "A  docs/evidence/s12/20261214t181527-0b6322/anon-config.json",
+    "A  docs/evidence/s12/20261214t181527-0b6322/anon-messages.json",
+    "A  docs/evidence/s12/20261214t181527-0b6322/anon-queue.json",
+    "A  docs/evidence/s12/20261214t181527-0b6322/assertions.json",
+    "A  docs/evidence/s12/20261214t181527-0b6322/auth-alerts.json",
+    "A  docs/evidence/s12/20261214t181527-0b6322/auth-config.json",
+    "A  docs/evidence/s12/20261214t181527-0b6322/auth-messages.json",
+    "A  docs/evidence/s12/20261214t181527-0b6322/auth-queue.json",
+    "A  docs/evidence/s12/20261214t181527-0b6322/build.txt",
+    "A  docs/evidence/s12/20261214t181527-0b6322/cleanup.txt",
+    "A  docs/evidence/s12/20261214t181527-0b6322/confirm-swagger-headers.txt",
+    "A  docs/evidence/s12/20261214t181527-0b6322/driver.txt",
+    "A  docs/evidence/s12/20261214t181527-0b6322/fixtures.json",
+    "A  docs/evidence/s12/20261214t181527-0b6322/http-cases.json",
+    "A  docs/evidence/s12/20261214t181527-0b6322/result.json",
+    "A  docs/evidence/s12/20261214t181527-0b6322/run-info.json",
+    "A  docs/evidence/s12/20261214t181527-0b6322/seed.txt",
+    "A  docs/evidence/s12/20261214t181527-0b6322/sha256.json",
+    "A  docs/evidence/s12/20261214t181527-0b6322/source-manifest.json",
+    "A  docs/evidence/s12/20261214t181527-0b6322/start-zap.txt",
+    "A  docs/evidence/s12/20261214t181527-0b6322/start.txt",
+    "A  docs/evidence/s12/20261214t181527-0b6322/zap-info.json",
+    "A  docs/evidence/s12/app-image-build.txt",
+    "M  docs/findings-register.md",
+    "A  staff/dast/SeedAccounts.java",
+    "A  staff/dast/compose.yaml",
+    "A  staff/dast/run.ps1",
+    "AM staff/dast/scan.py"
+  ],
+  "project": "staff-s12-20261214t182213-13731f",
+  "target": "http://app:8080",
+  "stand": "fresh isolated internal network and disposable PostgreSQL volume; no host ports published",
+  "mode": "ZAP safe mode; controlled HTTP requests and passive analysis; no active scan, spider or fuzzing",
+  "sourceImageProvided": true,
+  "dockerVersion": {
+    "Client": {
+      "Version": "29.7.2",
+      "ApiVersion": "1.55",
+      "DefaultAPIVersion": "1.55",
+      "GitCommit": "a7dcaa6",
+      "GoVersion": "go1.26.5",
+      "Os": "windows",
+      "Arch": "amd64",
+      "BuildTime": "Wed Aug  5 18:31:33 2026",
+      "Context": "desktop-linux"
+    },
+    "Server": {
+      "Platform": {
+        "Name": "Docker Desktop 4.86.0 (236216)"
+      },
+      "Version": "29.7.2",
+      "ApiVersion": "1.55",
+      "MinAPIVersion": "1.40",
+      "Os": "linux",
+      "Arch": "amd64",
+      "Components": [
+        {
+          "Name": "Engine",
+          "Version": "29.7.2",
+          "Details": {
+            "ApiVersion": "1.55",
+            "Arch": "amd64",
+            "BuildTime": "Wed Aug  5 18:28:36 2026",
+            "Experimental": "false",
+            "GitCommit": "6a43e3d",
+            "GoVersion": "go1.26.5",
+            "KernelVersion": "6.6.87.2-microsoft-standard-WSL2",
+            "MinAPIVersion": "1.40",
+            "Module": "github.com/moby/moby/v2",
+            "ModuleVersion": "v2.0.0+unknown",
+            "Os": "linux"
+          }
+        },
+        {
+          "Name": "containerd",
+          "Version": "v2.2.5",
+          "Details": {
+            "GitCommit": "e53c7c1516c3b2bff98eb76f1f4117477e6f4e66"
+          }
+        },
+        {
+          "Name": "runc",
+          "Version": "1.3.6",
+          "Details": {
+            "GitCommit": "v1.3.6-0-g491b69ba"
+          }
+        },
+        {
+          "Name": "docker-init",
+          "Version": "0.19.0",
+          "Details": {
+            "GitCommit": "de40ad0"
+          }
+        }
+      ],
+      "GitCommit": "6a43e3d",
+      "GoVersion": "go1.26.5",
+      "KernelVersion": "6.6.87.2-microsoft-standard-WSL2",
+      "BuildTime": "2026-08-05T18:28:36.000000000+00:00"
+    }
+  },
+  "composeVersion": "5.3.1",
+  "requestedImageId": "sha256:9b8ac988f980fd98863b0062c1ab7f36a91ba846c611742006436418ad67ed89",
+  "containers": {
+    "app": {
+      "imageReference": "staff-s12:6aec29c78ebf-20261214t181412-cc74c8",
+      "imageId": "sha256:9b8ac988f980fd98863b0062c1ab7f36a91ba846c611742006436418ad67ed89",
+      "repoDigests": [
+        "staff-s12@sha256:9b8ac988f980fd98863b0062c1ab7f36a91ba846c611742006436418ad67ed89"
+      ],
+      "platform": "linux/amd64",
+      "ports": {
+        "8080/tcp": null
+      },
+      "hostPortBindings": {}
+    },
+    "db": {
+      "imageReference": "postgres:18",
+      "imageId": "sha256:a9abf4275f9e99bff8e6aed712b3b7dfec9cac1341bba01c1ffdfce9ff9fc34a",
+      "repoDigests": [
+        "postgres@sha256:a9abf4275f9e99bff8e6aed712b3b7dfec9cac1341bba01c1ffdfce9ff9fc34a"
+      ],
+      "platform": "linux/amd64",
+      "ports": {
+        "5432/tcp": null
+      },
+      "hostPortBindings": {}
+    },
+    "zap": {
+      "imageReference": "ghcr.io/zaproxy/zaproxy@sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c",
+      "imageId": "sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c",
+      "repoDigests": [
+        "ghcr.io/zaproxy/zaproxy@sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c"
+      ],
+      "platform": "linux/amd64",
+      "ports": {},
+      "hostPortBindings": {}
+    }
+  },
+  "network": {
+    "name": "staff-s12-20261214t182213-13731f_dast",
+    "internal": true
+  },
+  "sourceUnchangedAtEnd": true,
+  "finishedUtc": "2026-12-14T18:22:46.1881072Z",
+  "steps": [
+    {
+      "step": "build",
+      "arguments": [
+        "compose",
+        "--project-name",
+        "staff-s12-20261214t182213-13731f",
+        "--project-directory",
+        "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast",
+        "-f",
+        "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast\\compose.yaml",
+        "build",
+        "seed"
+      ],
+      "startedUtc": "2026-12-14T18:22:14.1961718Z",
+      "exitCode": 0
+    },
+    {
+      "step": "start",
+      "arguments": [
+        "compose",
+        "--project-name",
+        "staff-s12-20261214t182213-13731f",
+        "--project-directory",
+        "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast",
+        "-f",
+        "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast\\compose.yaml",
+        "up",
+        "-d",
+        "--wait",
+        "--no-build",
+        "app"
+      ],
+      "startedUtc": "2026-12-14T18:22:15.9436883Z",
+      "exitCode": 0
+    },
+    {
+      "step": "seed",
+      "arguments": [
+        "compose",
+        "--project-name",
+        "staff-s12-20261214t182213-13731f",
+        "--project-directory",
+        "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast",
+        "-f",
+        "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast\\compose.yaml",
+        "run",
+        "--rm",
+        "--no-deps",
+        "seed"
+      ],
+      "startedUtc": "2026-12-14T18:22:23.4874070Z",
+      "exitCode": 0
+    },
+    {
+      "step": "start-zap",
+      "arguments": [
+        "compose",
+        "--project-name",
+        "staff-s12-20261214t182213-13731f",
+        "--project-directory",
+        "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast",
+        "-f",
+        "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast\\compose.yaml",
+        "up",
+        "-d",
+        "--quiet-pull",
+        "zap"
+      ],
+      "startedUtc": "2026-12-14T18:22:24.9866256Z",
+      "exitCode": 0
+    },
+    {
+      "step": "driver",
+      "arguments": [
+        "compose",
+        "--project-name",
+        "staff-s12-20261214t182213-13731f",
+        "--project-directory",
+        "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast",
+        "-f",
+        "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast\\compose.yaml",
+        "run",
+        "--rm",
+        "--no-deps",
+        "driver"
+      ],
+      "startedUtc": "2026-12-14T18:22:26.2416308Z",
+      "exitCode": 0
+    },
+    {
+      "step": "confirm-swagger-headers",
+      "arguments": [
+        "compose",
+        "--project-name",
+        "staff-s12-20261214t182213-13731f",
+        "--project-directory",
+        "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast",
+        "-f",
+        "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast\\compose.yaml",
+        "exec",
+        "-T",
+        "app",
+        "curl",
+        "--fail",
+        "--silent",
+        "--show-error",
+        "--dump-header",
+        "-",
+        "--output",
+        "/dev/null",
+        "http://127.0.0.1:8080/swagger-ui/index.html"
+      ],
+      "startedUtc": "2026-12-14T18:22:45.0815323Z",
+      "exitCode": 0
+    },
+    {
+      "step": "cleanup",
+      "arguments": [
+        "compose",
+        "--project-name",
+        "staff-s12-20261214t182213-13731f",
+        "--project-directory",
+        "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast",
+        "-f",
+        "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast\\compose.yaml",
+        "down",
+        "--volumes",
+        "--timeout",
+        "10"
+      ],
+      "startedUtc": "2026-12-14T18:22:45.2807098Z",
+      "exitCode": 0
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+[
+  {
+    "recordsToScan": {
+      "recordsToScan": "2"
+    },
+    "currentTasks": {
+      "currentTasks": [
+        {
+          "name": "Parameter Scanner",
+          "time": "5",
+          "url": "http://app:8080/api/v1/items"
+        },
+        {
+          "name": "Parameter Scanner",
+          "time": "4",
+          "url": "http://app:8080/api/v1/auth/login"
+        }
+      ]
+    }
+  },
+  {
+    "recordsToScan": {
+      "recordsToScan": "0"
+    },
+    "currentTasks": {
+      "currentTasks": []
+    }
+  },
+  {
+    "recordsToScan": {
+      "recordsToScan": "0"
+    },
+    "currentTasks": {
+      "currentTasks": []
+    }
+  },
+  {
+    "recordsToScan": {
+      "recordsToScan": "0"
+    },
+    "currentTasks": {
+      "currentTasks": []
+    }
+  }
+]

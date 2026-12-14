@@ -1,0 +1,1355 @@
+{
+  "messages": [
+    {
+      "note": "",
+      "rtt": "3",
+      "responseBody": "{\"token\":\"<redacted>\",\"headerName\":\"X-CSRF-TOKEN\"}",
+      "cookieParams": "JSESSIONID=<redacted>; Path=/; HttpOnly; SameSite=Lax",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nSet-Cookie: JSESSIONID=<redacted>; Path=/; HttpOnly; SameSite=Lax\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:37 GMT\r\nConnection: close\r\ncontent-length: 136\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/auth/csrf HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nAccept: application/json\r\nX-S12-Case: S12-013\r\nConnection: close\r\n\r\n",
+      "id": "1",
+      "type": "1",
+      "timestamp": "1797272557724",
+      "tags": [
+        "JSON",
+        "SetCookie"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "0",
+      "responseBody": "",
+      "cookieParams": "",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.0 0\r\n\r\n",
+      "requestHeader": "GET http://app:8080 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nAccept: application/json\r\nX-S12-Case: S12-013\r\nConnection: close\r\n\r\n",
+      "id": "2",
+      "type": "0",
+      "timestamp": "0",
+      "tags": []
+    },
+    {
+      "note": "",
+      "rtt": "0",
+      "responseBody": "",
+      "cookieParams": "",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.0 0\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nAccept: application/json\r\nX-S12-Case: S12-013\r\nConnection: close\r\n\r\n",
+      "id": "3",
+      "type": "0",
+      "timestamp": "0",
+      "tags": []
+    },
+    {
+      "note": "",
+      "rtt": "0",
+      "responseBody": "",
+      "cookieParams": "",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.0 0\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nAccept: application/json\r\nX-S12-Case: S12-013\r\nConnection: close\r\n\r\n",
+      "id": "4",
+      "type": "0",
+      "timestamp": "0",
+      "tags": []
+    },
+    {
+      "note": "",
+      "rtt": "0",
+      "responseBody": "",
+      "cookieParams": "",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.0 0\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/auth HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nAccept: application/json\r\nX-S12-Case: S12-013\r\nConnection: close\r\n\r\n",
+      "id": "5",
+      "type": "0",
+      "timestamp": "0",
+      "tags": []
+    },
+    {
+      "note": "",
+      "rtt": "169",
+      "responseBody": "{\"id\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"login\":\"s12-staff\",\"role\":\"STAFF\"}",
+      "cookieParams": "JSESSIONID=<redacted>JSESSIONID=<redacted>; Path=/; HttpOnly; SameSite=Lax",
+      "requestBody": "{\"login\": \"s12-staff\", \"password\": \"<redacted>\"}",
+      "responseHeader": "HTTP/1.1 200\r\nSet-Cookie: JSESSIONID=<redacted>; Path=/; HttpOnly; SameSite=Lax\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:37 GMT\r\nConnection: close\r\ncontent-length: 80\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/auth/login HTTP/1.1\r\nContent-Length: 102\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-014\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "6",
+      "type": "1",
+      "timestamp": "1797272557730",
+      "tags": [
+        "JSON",
+        "SetCookie"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "6",
+      "responseBody": "{\"token\":\"<redacted>\",\"headerName\":\"X-CSRF-TOKEN\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:37 GMT\r\nConnection: close\r\ncontent-length: 136\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/auth/csrf HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-015\r\nConnection: close\r\n\r\n",
+      "id": "7",
+      "type": "1",
+      "timestamp": "1797272557901",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "3",
+      "responseBody": "{\"id\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"login\":\"s12-staff\",\"role\":\"STAFF\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:37 GMT\r\nConnection: close\r\ncontent-length: 80\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/auth/me HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-016\r\nConnection: close\r\n\r\n",
+      "id": "8",
+      "type": "1",
+      "timestamp": "1797272557909",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "3",
+      "responseBody": "{\"token\":\"<redacted>\",\"headerName\":\"X-CSRF-TOKEN\"}",
+      "cookieParams": "JSESSIONID=<redacted>; Path=/; HttpOnly; SameSite=Lax",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nSet-Cookie: JSESSIONID=<redacted>; Path=/; HttpOnly; SameSite=Lax\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:37 GMT\r\nConnection: close\r\ncontent-length: 136\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/auth/csrf HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nAccept: application/json\r\nX-S12-Case: S12-017\r\nConnection: close\r\n\r\n",
+      "id": "9",
+      "type": "1",
+      "timestamp": "1797272557916",
+      "tags": [
+        "JSON",
+        "SetCookie"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "27",
+      "responseBody": "{\"id\":\"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\",\"login\":\"s12-user-a\",\"role\":\"USER\"}",
+      "cookieParams": "JSESSIONID=<redacted>JSESSIONID=<redacted>; Path=/; HttpOnly; SameSite=Lax",
+      "requestBody": "{\"login\": \"s12-user-a\", \"password\": \"<redacted>\"}",
+      "responseHeader": "HTTP/1.1 200\r\nSet-Cookie: JSESSIONID=<redacted>; Path=/; HttpOnly; SameSite=Lax\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:37 GMT\r\nConnection: close\r\ncontent-length: 80\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/auth/login HTTP/1.1\r\nContent-Length: 103\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-018\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "10",
+      "type": "1",
+      "timestamp": "1797272557922",
+      "tags": [
+        "JSON",
+        "SetCookie"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "3",
+      "responseBody": "{\"token\":\"<redacted>\",\"headerName\":\"X-CSRF-TOKEN\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:37 GMT\r\nConnection: close\r\ncontent-length: 136\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/auth/csrf HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-019\r\nConnection: close\r\n\r\n",
+      "id": "11",
+      "type": "1",
+      "timestamp": "1797272557953",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "3",
+      "responseBody": "{\"id\":\"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\",\"login\":\"s12-user-a\",\"role\":\"USER\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:37 GMT\r\nConnection: close\r\ncontent-length: 80\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/auth/me HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-020\r\nConnection: close\r\n\r\n",
+      "id": "12",
+      "type": "1",
+      "timestamp": "1797272557959",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "2",
+      "responseBody": "{\"token\":\"<redacted>\",\"headerName\":\"X-CSRF-TOKEN\"}",
+      "cookieParams": "JSESSIONID=<redacted>; Path=/; HttpOnly; SameSite=Lax",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nSet-Cookie: JSESSIONID=<redacted>; Path=/; HttpOnly; SameSite=Lax\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:37 GMT\r\nConnection: close\r\ncontent-length: 136\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/auth/csrf HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nAccept: application/json\r\nX-S12-Case: S12-021\r\nConnection: close\r\n\r\n",
+      "id": "13",
+      "type": "1",
+      "timestamp": "1797272557965",
+      "tags": [
+        "JSON",
+        "SetCookie"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "29",
+      "responseBody": "{\"id\":\"7cf205ba-c7c9-4229-9efb-1618be378b3a\",\"login\":\"s12-user-b\",\"role\":\"USER\"}",
+      "cookieParams": "JSESSIONID=<redacted>JSESSIONID=<redacted>; Path=/; HttpOnly; SameSite=Lax",
+      "requestBody": "{\"login\": \"s12-user-b\", \"password\": \"<redacted>\"}",
+      "responseHeader": "HTTP/1.1 200\r\nSet-Cookie: JSESSIONID=<redacted>; Path=/; HttpOnly; SameSite=Lax\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 80\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/auth/login HTTP/1.1\r\nContent-Length: 103\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-022\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "14",
+      "type": "1",
+      "timestamp": "1797272557972",
+      "tags": [
+        "JSON",
+        "SetCookie"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "3",
+      "responseBody": "{\"token\":\"<redacted>\",\"headerName\":\"X-CSRF-TOKEN\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 136\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/auth/csrf HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-023\r\nConnection: close\r\n\r\n",
+      "id": "15",
+      "type": "1",
+      "timestamp": "1797272558004",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "3",
+      "responseBody": "{\"id\":\"7cf205ba-c7c9-4229-9efb-1618be378b3a\",\"login\":\"s12-user-b\",\"role\":\"USER\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 80\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/auth/me HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-024\r\nConnection: close\r\n\r\n",
+      "id": "16",
+      "type": "1",
+      "timestamp": "1797272558012",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "47",
+      "responseBody": "{\"content\":[{\"id\":\"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\",\"login\":\"s12-user-a\"},{\"id\":\"7cf205ba-c7c9-4229-9efb-1618be378b3a\",\"login\":\"s12-user-b\"}],\"page\":0,\"size\":20,\"totalElements\":2}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 184\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/students HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-025\r\nConnection: close\r\n\r\n",
+      "id": "17",
+      "type": "1",
+      "timestamp": "1797272558020",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "2",
+      "responseBody": "{\"code\":\"FORBIDDEN\",\"message\":\"Доступ запрещен\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"inventoryNumber\": \"S12-CSRF-CONTROL\", \"name\": \"S12 test inventory\", \"conditionDescription\": \"S12 inspected condition\", \"issueAllowed\": true}",
+      "responseHeader": "HTTP/1.1 403\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 62\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/items HTTP/1.1\r\nContent-Length: 142\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-026\r\nContent-Type: application/json\r\nConnection: close\r\n\r\n",
+      "id": "18",
+      "type": "1",
+      "timestamp": "1797272558071",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "2",
+      "responseBody": "{\"code\":\"FORBIDDEN\",\"message\":\"Доступ запрещен\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"inventoryNumber\": \"S12-CSRF-CONTROL\", \"name\": \"S12 test inventory\", \"conditionDescription\": \"S12 inspected condition\", \"issueAllowed\": true}",
+      "responseHeader": "HTTP/1.1 403\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 62\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/items HTTP/1.1\r\nContent-Length: 142\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-027\r\nContent-Type: application/json\r\nX-Csrf-Token: invalid-s12-token\r\nConnection: close\r\n\r\n",
+      "id": "19",
+      "type": "1",
+      "timestamp": "1797272558076",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "3",
+      "responseBody": "{\"code\":\"FORBIDDEN\",\"message\":\"Доступ запрещен\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"inventoryNumber\": \"S12-CSRF-CONTROL\", \"name\": \"S12 test inventory\", \"conditionDescription\": \"S12 inspected condition\", \"issueAllowed\": true}",
+      "responseHeader": "HTTP/1.1 403\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 62\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/items HTTP/1.1\r\nContent-Length: 142\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-028\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "20",
+      "type": "1",
+      "timestamp": "1797272558081",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "2",
+      "responseBody": "{\"code\":\"FORBIDDEN\",\"message\":\"Доступ запрещен\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"inventoryNumber\": \"S12-CSRF-CONTROL\", \"name\": \"S12 test inventory\", \"conditionDescription\": \"S12 inspected condition\", \"issueAllowed\": true}",
+      "responseHeader": "HTTP/1.1 403\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 62\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/items HTTP/1.1\r\nContent-Length: 142\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-029\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "21",
+      "type": "1",
+      "timestamp": "1797272558088",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "46",
+      "responseBody": "{\"id\":\"64216042-e1e0-44a4-8471-03be203bb91f\",\"inventoryNumber\":\"S12-CSRF-CONTROL\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 inspected condition\",\"issueAllowed\":true,\"occupied\":false,\"available\":true}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"inventoryNumber\": \"S12-CSRF-CONTROL\", \"name\": \"S12 test inventory\", \"conditionDescription\": \"S12 inspected condition\", \"issueAllowed\": true}",
+      "responseHeader": "HTTP/1.1 201\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 213\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/items HTTP/1.1\r\nContent-Length: 142\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-030\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "22",
+      "type": "1",
+      "timestamp": "1797272558103",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "6",
+      "responseBody": "{\"id\":\"0a5ed3ba-49e0-4969-b8aa-c775c8050c98\",\"inventoryNumber\":\"S12-A-ACTIVE\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 inspected condition\",\"issueAllowed\":true,\"occupied\":false,\"available\":true}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"inventoryNumber\": \"S12-A-ACTIVE\", \"name\": \"S12 test inventory\", \"conditionDescription\": \"S12 inspected condition\", \"issueAllowed\": true}",
+      "responseHeader": "HTTP/1.1 201\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 209\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/items HTTP/1.1\r\nContent-Length: 138\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-031\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "23",
+      "type": "1",
+      "timestamp": "1797272558152",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "51",
+      "responseBody": "{\"id\":\"9e71daf7-e2eb-4db5-a110-e997f3a2bff3\",\"itemId\":\"0a5ed3ba-49e0-4969-b8aa-c775c8050c98\",\"borrowerId\":\"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.197735+03:00\",\"dueAt\":\"2026-12-15T21:22:38.160209+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"ACTIVE\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"itemId\": \"0a5ed3ba-49e0-4969-b8aa-c775c8050c98\", \"borrowerId\": \"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\", \"dueAt\": \"2026-12-15T18:22:38.160209+00:00\", \"issuedCondition\": \"S12 issued snapshot\"}",
+      "responseHeader": "HTTP/1.1 201\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 344\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/loans HTTP/1.1\r\nContent-Length: 191\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-032\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "24",
+      "type": "1",
+      "timestamp": "1797272558161",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "6",
+      "responseBody": "{\"id\":\"d5a62ea1-754c-4a9b-b0d8-7bc119df2f0c\",\"inventoryNumber\":\"S12-A-RETURNED\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 inspected condition\",\"issueAllowed\":true,\"occupied\":false,\"available\":true}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"inventoryNumber\": \"S12-A-RETURNED\", \"name\": \"S12 test inventory\", \"conditionDescription\": \"S12 inspected condition\", \"issueAllowed\": true}",
+      "responseHeader": "HTTP/1.1 201\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 211\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/items HTTP/1.1\r\nContent-Length: 140\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-033\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "25",
+      "type": "1",
+      "timestamp": "1797272558215",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "9",
+      "responseBody": "{\"id\":\"fb75371d-6aec-4096-a4e2-411a6958cd07\",\"itemId\":\"d5a62ea1-754c-4a9b-b0d8-7bc119df2f0c\",\"borrowerId\":\"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.229802+03:00\",\"dueAt\":\"2026-12-15T21:22:38.222979+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"ACTIVE\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"itemId\": \"d5a62ea1-754c-4a9b-b0d8-7bc119df2f0c\", \"borrowerId\": \"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\", \"dueAt\": \"2026-12-15T18:22:38.222979+00:00\", \"issuedCondition\": \"S12 issued snapshot\"}",
+      "responseHeader": "HTTP/1.1 201\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 344\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/loans HTTP/1.1\r\nContent-Length: 191\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-034\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "26",
+      "type": "1",
+      "timestamp": "1797272558224",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "26",
+      "responseBody": "{\"id\":\"fb75371d-6aec-4096-a4e2-411a6958cd07\",\"itemId\":\"d5a62ea1-754c-4a9b-b0d8-7bc119df2f0c\",\"borrowerId\":\"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.229802+03:00\",\"dueAt\":\"2026-12-15T21:22:38.222979+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"RETURNED\",\"returnedAt\":\"2026-12-14T21:22:38.255853+03:00\",\"returnedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"returnedCondition\":\"S12 returned snapshot\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"returnedCondition\": \"S12 returned snapshot\", \"issueAllowed\": true}",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 492\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/loans/fb75371d-6aec-4096-a4e2-411a6958cd07/return HTTP/1.1\r\nContent-Length: 68\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-035\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "27",
+      "type": "1",
+      "timestamp": "1797272558236",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "0",
+      "responseBody": "",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.0 0\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-035\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "28",
+      "type": "0",
+      "timestamp": "0",
+      "tags": []
+    },
+    {
+      "note": "",
+      "rtt": "0",
+      "responseBody": "",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.0 0\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans/fb75371d-6aec-4096-a4e2-411a6958cd07 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-035\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "29",
+      "type": "0",
+      "timestamp": "0",
+      "tags": []
+    },
+    {
+      "note": "",
+      "rtt": "5",
+      "responseBody": "{\"id\":\"55233b02-0bb1-4547-a490-6a9884af41c1\",\"inventoryNumber\":\"S12-B-ACTIVE\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 inspected condition\",\"issueAllowed\":true,\"occupied\":false,\"available\":true}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"inventoryNumber\": \"S12-B-ACTIVE\", \"name\": \"S12 test inventory\", \"conditionDescription\": \"S12 inspected condition\", \"issueAllowed\": true}",
+      "responseHeader": "HTTP/1.1 201\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 209\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/items HTTP/1.1\r\nContent-Length: 138\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-036\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "30",
+      "type": "1",
+      "timestamp": "1797272558265",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "9",
+      "responseBody": "{\"id\":\"7651da07-de70-4b20-9caf-afd05af2b8a3\",\"itemId\":\"55233b02-0bb1-4547-a490-6a9884af41c1\",\"borrowerId\":\"7cf205ba-c7c9-4229-9efb-1618be378b3a\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.280292+03:00\",\"dueAt\":\"2026-12-15T21:22:38.272803+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"ACTIVE\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"itemId\": \"55233b02-0bb1-4547-a490-6a9884af41c1\", \"borrowerId\": \"7cf205ba-c7c9-4229-9efb-1618be378b3a\", \"dueAt\": \"2026-12-15T18:22:38.272803+00:00\", \"issuedCondition\": \"S12 issued snapshot\"}",
+      "responseHeader": "HTTP/1.1 201\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 344\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/loans HTTP/1.1\r\nContent-Length: 191\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-037\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "31",
+      "type": "1",
+      "timestamp": "1797272558274",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "5",
+      "responseBody": "{\"id\":\"b590675c-acf3-4a4e-8eea-f38f4a041541\",\"inventoryNumber\":\"S12-B-RETURNED\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 inspected condition\",\"issueAllowed\":true,\"occupied\":false,\"available\":true}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"inventoryNumber\": \"S12-B-RETURNED\", \"name\": \"S12 test inventory\", \"conditionDescription\": \"S12 inspected condition\", \"issueAllowed\": true}",
+      "responseHeader": "HTTP/1.1 201\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 211\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/items HTTP/1.1\r\nContent-Length: 140\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-038\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "32",
+      "type": "1",
+      "timestamp": "1797272558286",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "9",
+      "responseBody": "{\"id\":\"393de663-e9fd-4845-836b-2866b557ed22\",\"itemId\":\"b590675c-acf3-4a4e-8eea-f38f4a041541\",\"borrowerId\":\"7cf205ba-c7c9-4229-9efb-1618be378b3a\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.300714+03:00\",\"dueAt\":\"2026-12-15T21:22:38.292989+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"ACTIVE\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"itemId\": \"b590675c-acf3-4a4e-8eea-f38f4a041541\", \"borrowerId\": \"7cf205ba-c7c9-4229-9efb-1618be378b3a\", \"dueAt\": \"2026-12-15T18:22:38.292989+00:00\", \"issuedCondition\": \"S12 issued snapshot\"}",
+      "responseHeader": "HTTP/1.1 201\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 344\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/loans HTTP/1.1\r\nContent-Length: 191\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-039\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "33",
+      "type": "1",
+      "timestamp": "1797272558294",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "8",
+      "responseBody": "{\"id\":\"393de663-e9fd-4845-836b-2866b557ed22\",\"itemId\":\"b590675c-acf3-4a4e-8eea-f38f4a041541\",\"borrowerId\":\"7cf205ba-c7c9-4229-9efb-1618be378b3a\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.300714+03:00\",\"dueAt\":\"2026-12-15T21:22:38.292989+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"RETURNED\",\"returnedAt\":\"2026-12-14T21:22:38.312218+03:00\",\"returnedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"returnedCondition\":\"S12 returned snapshot\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"returnedCondition\": \"S12 returned snapshot\", \"issueAllowed\": true}",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 492\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/loans/393de663-e9fd-4845-836b-2866b557ed22/return HTTP/1.1\r\nContent-Length: 68\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-040\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "34",
+      "type": "1",
+      "timestamp": "1797272558306",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "0",
+      "responseBody": "",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.0 0\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans/393de663-e9fd-4845-836b-2866b557ed22 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-040\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "35",
+      "type": "0",
+      "timestamp": "0",
+      "tags": []
+    },
+    {
+      "note": "",
+      "rtt": "6",
+      "responseBody": "{\"id\":\"941b925c-69ab-4a6a-b416-777645b719f4\",\"inventoryNumber\":\"S12-WORK\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 inspected condition\",\"issueAllowed\":true,\"occupied\":false,\"available\":true}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"inventoryNumber\": \"S12-WORK\", \"name\": \"S12 test inventory\", \"conditionDescription\": \"S12 inspected condition\", \"issueAllowed\": true}",
+      "responseHeader": "HTTP/1.1 201\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 205\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/items HTTP/1.1\r\nContent-Length: 134\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-041\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "36",
+      "type": "1",
+      "timestamp": "1797272558317",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "36",
+      "responseBody": "{\"content\":[{\"id\":\"0a5ed3ba-49e0-4969-b8aa-c775c8050c98\",\"inventoryNumber\":\"S12-A-ACTIVE\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 inspected condition\",\"issueAllowed\":true,\"occupied\":true,\"available\":false},{\"id\":\"d5a62ea1-754c-4a9b-b0d8-7bc119df2f0c\",\"inventoryNumber\":\"S12-A-RETURNED\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 returned snapshot\",\"issueAllowed\":true,\"occupied\":false,\"available\":true},{\"id\":\"55233b02-0bb1-4547-a490-6a9884af41c1\",\"inventoryNumber\":\"S12-B-ACTIVE\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 inspected condition\",\"issueAllowed\":true,\"occupied\":true,\"available\":false},{\"id\":\"b590675c-acf3-4a4e-8eea-f38f4a041541\",\"inventoryNumber\":\"S12-B-RETURNED\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 returned snapshot\",\"issueAllowed\":true,\"occupied\":false,\"available\":true},{\"id\":\"64216042-e1e0-44a4-8471-03be203bb91f\",\"inventoryNumber\":\"S12-CSRF-CONTROL\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 inspected condition\",\"issueAllowed\":true,\"occupied\":false,\"available\":true},{\"id\":\"941b925c-69ab-4a6a-b416-777645b719f4\",\"inventoryNumber\":\"S12-WORK\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 inspected condition\",\"issueAllowed\":true,\"occupied\":false,\"available\":true}],\"page\":0,\"size\":20,\"totalElements\":6}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 1310\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/items HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-042\r\nConnection: close\r\n\r\n",
+      "id": "37",
+      "type": "1",
+      "timestamp": "1797272558327",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "9",
+      "responseBody": "{\"id\":\"941b925c-69ab-4a6a-b416-777645b719f4\",\"inventoryNumber\":\"S12-WORK\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 inspected condition\",\"issueAllowed\":true,\"occupied\":false,\"available\":true}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 205\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/items/941b925c-69ab-4a6a-b416-777645b719f4 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-043\r\nConnection: close\r\n\r\n",
+      "id": "38",
+      "type": "1",
+      "timestamp": "1797272558365",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "0",
+      "responseBody": "",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.0 0\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/items HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-043\r\nConnection: close\r\n\r\n",
+      "id": "39",
+      "type": "0",
+      "timestamp": "0",
+      "tags": []
+    },
+    {
+      "note": "",
+      "rtt": "7",
+      "responseBody": "{\"id\":\"9e71daf7-e2eb-4db5-a110-e997f3a2bff3\",\"itemId\":\"0a5ed3ba-49e0-4969-b8aa-c775c8050c98\",\"borrowerId\":\"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.197735+03:00\",\"dueAt\":\"2026-12-15T21:22:38.160209+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"ACTIVE\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 344\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans/9e71daf7-e2eb-4db5-a110-e997f3a2bff3 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-044\r\nConnection: close\r\n\r\n",
+      "id": "40",
+      "type": "1",
+      "timestamp": "1797272558378",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "6",
+      "responseBody": "{\"id\":\"fb75371d-6aec-4096-a4e2-411a6958cd07\",\"itemId\":\"d5a62ea1-754c-4a9b-b0d8-7bc119df2f0c\",\"borrowerId\":\"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.229802+03:00\",\"dueAt\":\"2026-12-15T21:22:38.222979+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"RETURNED\",\"returnedAt\":\"2026-12-14T21:22:38.255853+03:00\",\"returnedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"returnedCondition\":\"S12 returned snapshot\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 492\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans/fb75371d-6aec-4096-a4e2-411a6958cd07 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-045\r\nConnection: close\r\n\r\n",
+      "id": "41",
+      "type": "1",
+      "timestamp": "1797272558388",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "6",
+      "responseBody": "{\"content\":[{\"id\":\"0a5ed3ba-49e0-4969-b8aa-c775c8050c98\",\"inventoryNumber\":\"S12-A-ACTIVE\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 inspected condition\",\"issueAllowed\":true,\"occupied\":true,\"available\":false},{\"id\":\"d5a62ea1-754c-4a9b-b0d8-7bc119df2f0c\",\"inventoryNumber\":\"S12-A-RETURNED\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 returned snapshot\",\"issueAllowed\":true,\"occupied\":false,\"available\":true},{\"id\":\"55233b02-0bb1-4547-a490-6a9884af41c1\",\"inventoryNumber\":\"S12-B-ACTIVE\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 inspected condition\",\"issueAllowed\":true,\"occupied\":true,\"available\":false},{\"id\":\"b590675c-acf3-4a4e-8eea-f38f4a041541\",\"inventoryNumber\":\"S12-B-RETURNED\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 returned snapshot\",\"issueAllowed\":true,\"occupied\":false,\"available\":true},{\"id\":\"64216042-e1e0-44a4-8471-03be203bb91f\",\"inventoryNumber\":\"S12-CSRF-CONTROL\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 inspected condition\",\"issueAllowed\":true,\"occupied\":false,\"available\":true},{\"id\":\"941b925c-69ab-4a6a-b416-777645b719f4\",\"inventoryNumber\":\"S12-WORK\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 inspected condition\",\"issueAllowed\":true,\"occupied\":false,\"available\":true}],\"page\":0,\"size\":20,\"totalElements\":6}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 1310\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/items HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-046\r\nConnection: close\r\n\r\n",
+      "id": "42",
+      "type": "1",
+      "timestamp": "1797272558397",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "5",
+      "responseBody": "{\"id\":\"941b925c-69ab-4a6a-b416-777645b719f4\",\"inventoryNumber\":\"S12-WORK\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 inspected condition\",\"issueAllowed\":true,\"occupied\":false,\"available\":true}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 205\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/items/941b925c-69ab-4a6a-b416-777645b719f4 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-047\r\nConnection: close\r\n\r\n",
+      "id": "43",
+      "type": "1",
+      "timestamp": "1797272558406",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "5",
+      "responseBody": "{\"id\":\"7651da07-de70-4b20-9caf-afd05af2b8a3\",\"itemId\":\"55233b02-0bb1-4547-a490-6a9884af41c1\",\"borrowerId\":\"7cf205ba-c7c9-4229-9efb-1618be378b3a\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.280292+03:00\",\"dueAt\":\"2026-12-15T21:22:38.272803+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"ACTIVE\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 344\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans/7651da07-de70-4b20-9caf-afd05af2b8a3 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-048\r\nConnection: close\r\n\r\n",
+      "id": "44",
+      "type": "1",
+      "timestamp": "1797272558414",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "6",
+      "responseBody": "{\"id\":\"393de663-e9fd-4845-836b-2866b557ed22\",\"itemId\":\"b590675c-acf3-4a4e-8eea-f38f4a041541\",\"borrowerId\":\"7cf205ba-c7c9-4229-9efb-1618be378b3a\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.300714+03:00\",\"dueAt\":\"2026-12-15T21:22:38.292989+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"RETURNED\",\"returnedAt\":\"2026-12-14T21:22:38.312218+03:00\",\"returnedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"returnedCondition\":\"S12 returned snapshot\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 492\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans/393de663-e9fd-4845-836b-2866b557ed22 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-049\r\nConnection: close\r\n\r\n",
+      "id": "45",
+      "type": "1",
+      "timestamp": "1797272558422",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "10",
+      "responseBody": "{\"code\":\"NOT_FOUND\",\"message\":\"Объект не найден\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 404\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 63\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans/9e71daf7-e2eb-4db5-a110-e997f3a2bff3 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-050\r\nConnection: close\r\n\r\n",
+      "id": "46",
+      "type": "1",
+      "timestamp": "1797272558431",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "6",
+      "responseBody": "{\"code\":\"NOT_FOUND\",\"message\":\"Объект не найден\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 404\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 63\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans/fb75371d-6aec-4096-a4e2-411a6958cd07 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-051\r\nConnection: close\r\n\r\n",
+      "id": "47",
+      "type": "1",
+      "timestamp": "1797272558444",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "5",
+      "responseBody": "{\"code\":\"NOT_FOUND\",\"message\":\"Объект не найден\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 404\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 63\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans/03ce7e8a-d821-404f-8485-f6afff2e4795 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-052\r\nConnection: close\r\n\r\n",
+      "id": "48",
+      "type": "1",
+      "timestamp": "1797272558453",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "23",
+      "responseBody": "{\"content\":[{\"id\":\"393de663-e9fd-4845-836b-2866b557ed22\",\"itemId\":\"b590675c-acf3-4a4e-8eea-f38f4a041541\",\"borrowerId\":\"7cf205ba-c7c9-4229-9efb-1618be378b3a\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.300714+03:00\",\"dueAt\":\"2026-12-15T21:22:38.292989+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"RETURNED\",\"returnedAt\":\"2026-12-14T21:22:38.312218+03:00\",\"returnedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"returnedCondition\":\"S12 returned snapshot\"}],\"page\":0,\"size\":1,\"totalElements\":2}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 542\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans?page=0&size=1 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-053\r\nConnection: close\r\n\r\n",
+      "id": "49",
+      "type": "1",
+      "timestamp": "1797272558461",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "6",
+      "responseBody": "{\"content\":[{\"id\":\"7651da07-de70-4b20-9caf-afd05af2b8a3\",\"itemId\":\"55233b02-0bb1-4547-a490-6a9884af41c1\",\"borrowerId\":\"7cf205ba-c7c9-4229-9efb-1618be378b3a\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.280292+03:00\",\"dueAt\":\"2026-12-15T21:22:38.272803+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"ACTIVE\"}],\"page\":1,\"size\":1,\"totalElements\":2}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 394\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans?page=1&size=1 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-054\r\nConnection: close\r\n\r\n",
+      "id": "50",
+      "type": "1",
+      "timestamp": "1797272558487",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "6",
+      "responseBody": "{\"content\":[],\"page\":2,\"size\":1,\"totalElements\":2}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 50\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans?page=2&size=1 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-055\r\nConnection: close\r\n\r\n",
+      "id": "51",
+      "type": "1",
+      "timestamp": "1797272558496",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "9",
+      "responseBody": "{\"content\":[{\"id\":\"7651da07-de70-4b20-9caf-afd05af2b8a3\",\"itemId\":\"55233b02-0bb1-4547-a490-6a9884af41c1\",\"borrowerId\":\"7cf205ba-c7c9-4229-9efb-1618be378b3a\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.280292+03:00\",\"dueAt\":\"2026-12-15T21:22:38.272803+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"ACTIVE\"}],\"page\":0,\"size\":20,\"totalElements\":1}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 395\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans?status=ACTIVE HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-056\r\nConnection: close\r\n\r\n",
+      "id": "52",
+      "type": "1",
+      "timestamp": "1797272558504",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "6",
+      "responseBody": "{\"content\":[{\"id\":\"393de663-e9fd-4845-836b-2866b557ed22\",\"itemId\":\"b590675c-acf3-4a4e-8eea-f38f4a041541\",\"borrowerId\":\"7cf205ba-c7c9-4229-9efb-1618be378b3a\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.300714+03:00\",\"dueAt\":\"2026-12-15T21:22:38.292989+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"RETURNED\",\"returnedAt\":\"2026-12-14T21:22:38.312218+03:00\",\"returnedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"returnedCondition\":\"S12 returned snapshot\"}],\"page\":0,\"size\":20,\"totalElements\":1}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 543\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans?status=RETURNED HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-057\r\nConnection: close\r\n\r\n",
+      "id": "53",
+      "type": "1",
+      "timestamp": "1797272558516",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "7",
+      "responseBody": "{\"content\":[{\"id\":\"393de663-e9fd-4845-836b-2866b557ed22\",\"itemId\":\"b590675c-acf3-4a4e-8eea-f38f4a041541\",\"borrowerId\":\"7cf205ba-c7c9-4229-9efb-1618be378b3a\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.300714+03:00\",\"dueAt\":\"2026-12-15T21:22:38.292989+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"RETURNED\",\"returnedAt\":\"2026-12-14T21:22:38.312218+03:00\",\"returnedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"returnedCondition\":\"S12 returned snapshot\"},{\"id\":\"7651da07-de70-4b20-9caf-afd05af2b8a3\",\"itemId\":\"55233b02-0bb1-4547-a490-6a9884af41c1\",\"borrowerId\":\"7cf205ba-c7c9-4229-9efb-1618be378b3a\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.280292+03:00\",\"dueAt\":\"2026-12-15T21:22:38.272803+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"ACTIVE\"}],\"page\":0,\"size\":20,\"totalElements\":2}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 888\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans?borrowerId=7321334d-8cd1-4d2d-b500-43b3e4c6acf4 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-058\r\nConnection: close\r\n\r\n",
+      "id": "54",
+      "type": "1",
+      "timestamp": "1797272558524",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "10",
+      "responseBody": "{\"content\":[{\"id\":\"393de663-e9fd-4845-836b-2866b557ed22\",\"itemId\":\"b590675c-acf3-4a4e-8eea-f38f4a041541\",\"borrowerId\":\"7cf205ba-c7c9-4229-9efb-1618be378b3a\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.300714+03:00\",\"dueAt\":\"2026-12-15T21:22:38.292989+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"RETURNED\",\"returnedAt\":\"2026-12-14T21:22:38.312218+03:00\",\"returnedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"returnedCondition\":\"S12 returned snapshot\"},{\"id\":\"7651da07-de70-4b20-9caf-afd05af2b8a3\",\"itemId\":\"55233b02-0bb1-4547-a490-6a9884af41c1\",\"borrowerId\":\"7cf205ba-c7c9-4229-9efb-1618be378b3a\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.280292+03:00\",\"dueAt\":\"2026-12-15T21:22:38.272803+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"ACTIVE\"},{\"id\":\"fb75371d-6aec-4096-a4e2-411a6958cd07\",\"itemId\":\"d5a62ea1-754c-4a9b-b0d8-7bc119df2f0c\",\"borrowerId\":\"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.229802+03:00\",\"dueAt\":\"2026-12-15T21:22:38.222979+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"RETURNED\",\"returnedAt\":\"2026-12-14T21:22:38.255853+03:00\",\"returnedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"returnedCondition\":\"S12 returned snapshot\"},{\"id\":\"9e71daf7-e2eb-4db5-a110-e997f3a2bff3\",\"itemId\":\"0a5ed3ba-49e0-4969-b8aa-c775c8050c98\",\"borrowerId\":\"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.197735+03:00\",\"dueAt\":\"2026-12-15T21:22:38.160209+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"ACTIVE\"}],\"page\":0,\"size\":20,\"totalElements\":4}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 1726\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-059\r\nConnection: close\r\n\r\n",
+      "id": "55",
+      "type": "1",
+      "timestamp": "1797272558533",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "6",
+      "responseBody": "{\"id\":\"7651da07-de70-4b20-9caf-afd05af2b8a3\",\"itemId\":\"55233b02-0bb1-4547-a490-6a9884af41c1\",\"borrowerId\":\"7cf205ba-c7c9-4229-9efb-1618be378b3a\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.280292+03:00\",\"dueAt\":\"2026-12-15T21:22:38.272803+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"ACTIVE\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 344\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans/7651da07-de70-4b20-9caf-afd05af2b8a3 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-060\r\nConnection: close\r\n\r\n",
+      "id": "56",
+      "type": "1",
+      "timestamp": "1797272558545",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "4",
+      "responseBody": "{\"code\":\"FORBIDDEN\",\"message\":\"Доступ запрещен\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 403\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 62\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/students HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-061\r\nConnection: close\r\n\r\n",
+      "id": "57",
+      "type": "1",
+      "timestamp": "1797272558553",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "3",
+      "responseBody": "{\"code\":\"FORBIDDEN\",\"message\":\"Доступ запрещен\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"inventoryNumber\": \"S12-ROLE-CONTROL\", \"name\": \"S12 test inventory\", \"conditionDescription\": \"S12 inspected condition\", \"issueAllowed\": true}",
+      "responseHeader": "HTTP/1.1 403\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 62\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/items HTTP/1.1\r\nContent-Length: 142\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-062\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "58",
+      "type": "1",
+      "timestamp": "1797272558559",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "8",
+      "responseBody": "{\"code\":\"FORBIDDEN\",\"message\":\"Доступ запрещен\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"name\": \"S12 test inventory\", \"conditionDescription\": \"S12 inspected condition\", \"issueAllowed\": false}",
+      "responseHeader": "HTTP/1.1 403\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 62\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\n\r\n",
+      "requestHeader": "PUT http://app:8080/api/v1/items/941b925c-69ab-4a6a-b416-777645b719f4 HTTP/1.1\r\nContent-Length: 104\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-063\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "59",
+      "type": "1",
+      "timestamp": "1797272558565",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "4",
+      "responseBody": "{\"code\":\"FORBIDDEN\",\"message\":\"Доступ запрещен\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"itemId\": \"941b925c-69ab-4a6a-b416-777645b719f4\", \"borrowerId\": \"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\", \"dueAt\": \"2026-12-15T18:22:38.558281+00:00\", \"issuedCondition\": \"S12 issued snapshot\"}",
+      "responseHeader": "HTTP/1.1 403\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 62\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/loans HTTP/1.1\r\nContent-Length: 191\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-064\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "60",
+      "type": "1",
+      "timestamp": "1797272558580",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "2",
+      "responseBody": "{\"code\":\"FORBIDDEN\",\"message\":\"Доступ запрещен\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"returnedCondition\": \"S12 returned snapshot\", \"issueAllowed\": true}",
+      "responseHeader": "HTTP/1.1 403\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 62\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/loans/9e71daf7-e2eb-4db5-a110-e997f3a2bff3/return HTTP/1.1\r\nContent-Length: 68\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-065\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "61",
+      "type": "1",
+      "timestamp": "1797272558587",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "0",
+      "responseBody": "",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.0 0\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans/9e71daf7-e2eb-4db5-a110-e997f3a2bff3 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-065\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "62",
+      "type": "0",
+      "timestamp": "0",
+      "tags": []
+    },
+    {
+      "note": "",
+      "rtt": "4",
+      "responseBody": "{\"id\":\"660d28f0-3ae0-4e79-b762-10bd79cbd378\",\"inventoryNumber\":\"S12-ROLE-CONTROL\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 inspected condition\",\"issueAllowed\":true,\"occupied\":false,\"available\":true}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"inventoryNumber\": \"S12-ROLE-CONTROL\", \"name\": \"S12 test inventory\", \"conditionDescription\": \"S12 inspected condition\", \"issueAllowed\": true}",
+      "responseHeader": "HTTP/1.1 201\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 213\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/items HTTP/1.1\r\nContent-Length: 142\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-066\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "63",
+      "type": "1",
+      "timestamp": "1797272558592",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "6",
+      "responseBody": "{\"id\":\"941b925c-69ab-4a6a-b416-777645b719f4\",\"inventoryNumber\":\"S12-WORK\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 inspected condition\",\"issueAllowed\":true,\"occupied\":false,\"available\":true}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 205\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/items/941b925c-69ab-4a6a-b416-777645b719f4 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-067\r\nConnection: close\r\n\r\n",
+      "id": "64",
+      "type": "1",
+      "timestamp": "1797272558599",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "4",
+      "responseBody": "{\"id\":\"9e71daf7-e2eb-4db5-a110-e997f3a2bff3\",\"itemId\":\"0a5ed3ba-49e0-4969-b8aa-c775c8050c98\",\"borrowerId\":\"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.197735+03:00\",\"dueAt\":\"2026-12-15T21:22:38.160209+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"ACTIVE\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 344\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans/9e71daf7-e2eb-4db5-a110-e997f3a2bff3 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-068\r\nConnection: close\r\n\r\n",
+      "id": "65",
+      "type": "1",
+      "timestamp": "1797272558607",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "12",
+      "responseBody": "{\"id\":\"941b925c-69ab-4a6a-b416-777645b719f4\",\"inventoryNumber\":\"S12-WORK\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 inspected condition\",\"issueAllowed\":false,\"occupied\":false,\"available\":false}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"name\": \"S12 test inventory\", \"conditionDescription\": \"S12 inspected condition\", \"issueAllowed\": false}",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 207\r\n\r\n",
+      "requestHeader": "PUT http://app:8080/api/v1/items/941b925c-69ab-4a6a-b416-777645b719f4 HTTP/1.1\r\nContent-Length: 104\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-069\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "66",
+      "type": "1",
+      "timestamp": "1797272558614",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "9",
+      "responseBody": "{\"code\":\"ITEM_NOT_ALLOWED\",\"message\":\"Предмет не допущен к выдаче\",\"fields\":[\"itemId\"]}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"itemId\": \"941b925c-69ab-4a6a-b416-777645b719f4\", \"borrowerId\": \"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\", \"dueAt\": \"2026-12-15T18:22:38.628093+00:00\", \"issuedCondition\": \"S12 issued snapshot\"}",
+      "responseHeader": "HTTP/1.1 409\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 110\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/loans HTTP/1.1\r\nContent-Length: 191\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-070\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "67",
+      "type": "1",
+      "timestamp": "1797272558629",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "8",
+      "responseBody": "{\"id\":\"941b925c-69ab-4a6a-b416-777645b719f4\",\"inventoryNumber\":\"S12-WORK\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 inspected condition\",\"issueAllowed\":true,\"occupied\":false,\"available\":true}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"name\": \"S12 test inventory\", \"conditionDescription\": \"S12 inspected condition\", \"issueAllowed\": true}",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 205\r\n\r\n",
+      "requestHeader": "PUT http://app:8080/api/v1/items/941b925c-69ab-4a6a-b416-777645b719f4 HTTP/1.1\r\nContent-Length: 103\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-071\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "68",
+      "type": "1",
+      "timestamp": "1797272558641",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "6",
+      "responseBody": "{\"code\":\"IMMUTABLE_INVENTORY_NUMBER\",\"message\":\"Инвентарный номер нельзя изменять\",\"fields\":[\"inventoryNumber\"]}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"name\": \"S12 test inventory\", \"conditionDescription\": \"S12 inspected condition\", \"issueAllowed\": true, \"inventoryNumber\": \"S12-CHANGED\"}",
+      "responseHeader": "HTTP/1.1 409\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 142\r\n\r\n",
+      "requestHeader": "PUT http://app:8080/api/v1/items/941b925c-69ab-4a6a-b416-777645b719f4 HTTP/1.1\r\nContent-Length: 137\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-072\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "69",
+      "type": "1",
+      "timestamp": "1797272558652",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "8",
+      "responseBody": "{\"code\":\"INVALID_REQUEST\",\"message\":\"Получатель должен иметь роль USER\",\"fields\":[\"borrowerId\"]}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"itemId\": \"941b925c-69ab-4a6a-b416-777645b719f4\", \"borrowerId\": \"bc84685c-0ce3-4777-abf2-878fcbf664b1\", \"dueAt\": \"2026-12-15T18:22:38.659676+00:00\", \"issuedCondition\": \"S12 issued snapshot\"}",
+      "responseHeader": "HTTP/1.1 400\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 121\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/loans HTTP/1.1\r\nContent-Length: 191\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-073\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "70",
+      "type": "1",
+      "timestamp": "1797272558661",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "3",
+      "responseBody": "{\"code\":\"INVALID_REQUEST\",\"message\":\"Некорректный запрос\",\"fields\":[\"issuedById\"]}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"itemId\": \"941b925c-69ab-4a6a-b416-777645b719f4\", \"borrowerId\": \"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\", \"dueAt\": \"2026-12-15T18:22:38.659690+00:00\", \"issuedCondition\": \"S12 issued snapshot\", \"issuedById\": \"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\"}",
+      "responseHeader": "HTTP/1.1 400\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 100\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/loans HTTP/1.1\r\nContent-Length: 245\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-074\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "71",
+      "type": "1",
+      "timestamp": "1797272558672",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "8",
+      "responseBody": "{\"code\":\"INVALID_REQUEST\",\"message\":\"Срок возврата должен быть позже времени выдачи\",\"fields\":[\"dueAt\"]}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"itemId\": \"941b925c-69ab-4a6a-b416-777645b719f4\", \"borrowerId\": \"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\", \"dueAt\": \"2000-01-01T00:00:00Z\", \"issuedCondition\": \"S12 issued snapshot\"}",
+      "responseHeader": "HTTP/1.1 400\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 144\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/loans HTTP/1.1\r\nContent-Length: 179\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-075\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "72",
+      "type": "1",
+      "timestamp": "1797272558677",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "8",
+      "responseBody": "{\"id\":\"5a22424a-5a73-416b-922a-332fdf374019\",\"itemId\":\"941b925c-69ab-4a6a-b416-777645b719f4\",\"borrowerId\":\"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.693082+03:00\",\"dueAt\":\"2026-12-15T21:22:38.686577+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"ACTIVE\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"itemId\": \"941b925c-69ab-4a6a-b416-777645b719f4\", \"borrowerId\": \"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\", \"dueAt\": \"2026-12-15T18:22:38.686577+00:00\", \"issuedCondition\": \"S12 issued snapshot\"}",
+      "responseHeader": "HTTP/1.1 201\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 344\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/loans HTTP/1.1\r\nContent-Length: 191\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-076\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "73",
+      "type": "1",
+      "timestamp": "1797272558688",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "5",
+      "responseBody": "{\"id\":\"941b925c-69ab-4a6a-b416-777645b719f4\",\"inventoryNumber\":\"S12-WORK\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 inspected condition\",\"issueAllowed\":true,\"occupied\":true,\"available\":false}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 205\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/items/941b925c-69ab-4a6a-b416-777645b719f4 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-077\r\nConnection: close\r\n\r\n",
+      "id": "74",
+      "type": "1",
+      "timestamp": "1797272558701",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "6",
+      "responseBody": "{\"code\":\"ITEM_ALREADY_ON_LOAN\",\"message\":\"Предмет уже выдан\",\"fields\":[\"itemId\"]}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"itemId\": \"941b925c-69ab-4a6a-b416-777645b719f4\", \"borrowerId\": \"7cf205ba-c7c9-4229-9efb-1618be378b3a\", \"dueAt\": \"2026-12-15T18:22:38.707420+00:00\", \"issuedCondition\": \"S12 issued snapshot\"}",
+      "responseHeader": "HTTP/1.1 409\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 96\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/loans HTTP/1.1\r\nContent-Length: 191\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-078\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "75",
+      "type": "1",
+      "timestamp": "1797272558708",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "4",
+      "responseBody": "{\"code\":\"INVALID_REQUEST\",\"message\":\"Некорректный запрос\",\"fields\":[\"returnedById\"]}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"returnedCondition\": \"S12 returned snapshot\", \"issueAllowed\": true, \"returnedById\": \"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\"}",
+      "responseHeader": "HTTP/1.1 400\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 102\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/loans/5a22424a-5a73-416b-922a-332fdf374019/return HTTP/1.1\r\nContent-Length: 124\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-079\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "76",
+      "type": "1",
+      "timestamp": "1797272558718",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "0",
+      "responseBody": "",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.0 0\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans/5a22424a-5a73-416b-922a-332fdf374019 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-079\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "77",
+      "type": "0",
+      "timestamp": "0",
+      "tags": []
+    },
+    {
+      "note": "",
+      "rtt": "4",
+      "responseBody": "{\"id\":\"5a22424a-5a73-416b-922a-332fdf374019\",\"itemId\":\"941b925c-69ab-4a6a-b416-777645b719f4\",\"borrowerId\":\"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.693082+03:00\",\"dueAt\":\"2026-12-15T21:22:38.686577+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"ACTIVE\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 344\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans/5a22424a-5a73-416b-922a-332fdf374019 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-080\r\nConnection: close\r\n\r\n",
+      "id": "78",
+      "type": "1",
+      "timestamp": "1797272558725",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "11",
+      "responseBody": "{\"id\":\"5a22424a-5a73-416b-922a-332fdf374019\",\"itemId\":\"941b925c-69ab-4a6a-b416-777645b719f4\",\"borrowerId\":\"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.693082+03:00\",\"dueAt\":\"2026-12-15T21:22:38.686577+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"RETURNED\",\"returnedAt\":\"2026-12-14T21:22:38.738326+03:00\",\"returnedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"returnedCondition\":\"S12 returned snapshot\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"returnedCondition\": \"S12 returned snapshot\", \"issueAllowed\": false}",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 492\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/loans/5a22424a-5a73-416b-922a-332fdf374019/return HTTP/1.1\r\nContent-Length: 69\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-081\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "79",
+      "type": "1",
+      "timestamp": "1797272558731",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "6",
+      "responseBody": "{\"code\":\"LOAN_ALREADY_RETURNED\",\"message\":\"Выдача уже возвращена\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"returnedCondition\": \"attempt overwrite\", \"issueAllowed\": true}",
+      "responseHeader": "HTTP/1.1 409\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 85\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/loans/5a22424a-5a73-416b-922a-332fdf374019/return HTTP/1.1\r\nContent-Length: 64\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-082\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "80",
+      "type": "1",
+      "timestamp": "1797272558744",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "4",
+      "responseBody": "{\"id\":\"5a22424a-5a73-416b-922a-332fdf374019\",\"itemId\":\"941b925c-69ab-4a6a-b416-777645b719f4\",\"borrowerId\":\"7321334d-8cd1-4d2d-b500-43b3e4c6acf4\",\"issuedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"issuedAt\":\"2026-12-14T21:22:38.693082+03:00\",\"dueAt\":\"2026-12-15T21:22:38.686577+03:00\",\"issuedCondition\":\"S12 issued snapshot\",\"status\":\"RETURNED\",\"returnedAt\":\"2026-12-14T21:22:38.738326+03:00\",\"returnedById\":\"bc84685c-0ce3-4777-abf2-878fcbf664b1\",\"returnedCondition\":\"S12 returned snapshot\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 492\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans/5a22424a-5a73-416b-922a-332fdf374019 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-083\r\nConnection: close\r\n\r\n",
+      "id": "81",
+      "type": "1",
+      "timestamp": "1797272558753",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "4",
+      "responseBody": "{\"id\":\"941b925c-69ab-4a6a-b416-777645b719f4\",\"inventoryNumber\":\"S12-WORK\",\"name\":\"S12 test inventory\",\"conditionDescription\":\"S12 returned snapshot\",\"issueAllowed\":false,\"occupied\":false,\"available\":false}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 205\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/items/941b925c-69ab-4a6a-b416-777645b719f4 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-084\r\nConnection: close\r\n\r\n",
+      "id": "82",
+      "type": "1",
+      "timestamp": "1797272558760",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "7",
+      "responseBody": "{\"code\":\"ITEM_NOT_ALLOWED\",\"message\":\"Предмет не допущен к выдаче\",\"fields\":[\"itemId\"]}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "{\"itemId\": \"941b925c-69ab-4a6a-b416-777645b719f4\", \"borrowerId\": \"7cf205ba-c7c9-4229-9efb-1618be378b3a\", \"dueAt\": \"2026-12-15T18:22:38.766464+00:00\", \"issuedCondition\": \"S12 issued snapshot\"}",
+      "responseHeader": "HTTP/1.1 409\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 110\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/loans HTTP/1.1\r\nContent-Length: 191\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-085\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "83",
+      "type": "1",
+      "timestamp": "1797272558767",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "12",
+      "responseBody": "{\"code\":\"INVALID_REQUEST\",\"message\":\"Некорректный запрос\",\"fields\":[\"size\"]}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 400\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 94\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/items?size=0 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-086\r\nConnection: close\r\n\r\n",
+      "id": "84",
+      "type": "1",
+      "timestamp": "1797272558779",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "5",
+      "responseBody": "{\"code\":\"INVALID_REQUEST\",\"message\":\"Некорректный запрос\",\"fields\":[\"itemId\"]}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 400\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 96\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/items/not-a-uuid HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-087\r\nConnection: close\r\n\r\n",
+      "id": "85",
+      "type": "1",
+      "timestamp": "1797272558794",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "3",
+      "responseBody": "{\"code\":\"INVALID_REQUEST\",\"message\":\"Некорректный запрос\",\"fields\":[\"status\"]}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 400\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\ncontent-length: 96\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans?status=INVALID HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-088\r\nConnection: close\r\n\r\n",
+      "id": "86",
+      "type": "1",
+      "timestamp": "1797272558802",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "4",
+      "responseBody": "",
+      "cookieParams": "JSESSIONID=<redacted>JSESSIONID=; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/; SameSite=Lax",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 204\r\nSet-Cookie: JSESSIONID=; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/; SameSite=Lax\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/auth/logout HTTP/1.1\r\nContent-Length: 0\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-089\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "87",
+      "type": "1",
+      "timestamp": "1797272558808",
+      "tags": [
+        "SetCookie"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "2",
+      "responseBody": "{\"code\":\"UNAUTHORIZED\",\"message\":\"Требуется вход\"}",
+      "cookieParams": "",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 401\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 63\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/auth/me HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nAccept: application/json\r\nX-S12-Case: S12-090\r\nConnection: close\r\n\r\n",
+      "id": "88",
+      "type": "1",
+      "timestamp": "1797272558815",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "2",
+      "responseBody": "{\"code\":\"UNAUTHORIZED\",\"message\":\"Требуется вход\"}",
+      "cookieParams": "JSESSIONID=<redacted>",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 401\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 63\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/auth/me HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nAccept: application/json\r\nX-S12-Case: S12-091\r\nCookie: JSESSIONID=<redacted>\r\nConnection: close\r\n\r\n",
+      "id": "89",
+      "type": "1",
+      "timestamp": "1797272558821",
+      "tags": [
+        "JSON"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "2",
+      "responseBody": "",
+      "cookieParams": "JSESSIONID=<redacted>JSESSIONID=; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/; SameSite=Lax",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 204\r\nSet-Cookie: JSESSIONID=; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/; SameSite=Lax\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/auth/logout HTTP/1.1\r\nContent-Length: 0\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-092\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "90",
+      "type": "1",
+      "timestamp": "1797272558826",
+      "tags": [
+        "SetCookie"
+      ]
+    },
+    {
+      "note": "",
+      "rtt": "2",
+      "responseBody": "",
+      "cookieParams": "JSESSIONID=<redacted>JSESSIONID=; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/; SameSite=Lax",
+      "requestBody": "",
+      "responseHeader": "HTTP/1.1 204\r\nSet-Cookie: JSESSIONID=; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/; SameSite=Lax\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nDate: Mon, 14 Dec 2026 18:22:38 GMT\r\nConnection: close\r\n\r\n",
+      "requestHeader": "POST http://app:8080/api/v1/auth/logout HTTP/1.1\r\nContent-Length: 0\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-093\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
+      "id": "91",
+      "type": "1",
+      "timestamp": "1797272558831",
+      "tags": [
+        "SetCookie"
+      ]
+    }
+  ]
+}

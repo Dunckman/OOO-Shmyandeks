@@ -69,3 +69,4 @@ ci падает с ошибкой, кроме проверки на permitAll, �
 - [docs/threat-model.md](docs/threat-model.md) — модель угроз
 - [docs/design-decisions.md](docs/design-decisions.md) — проектные решения безопасности и критерии проверок
 - [docs/security-tests.md](docs/security-tests.md) — сценарии и результаты интеграционных тестов безопасности
+- [docs/dast.md](docs/dast.md) — динамическая проверка S12, воспроизведение, покрытие и реальные отчёты ZAP
