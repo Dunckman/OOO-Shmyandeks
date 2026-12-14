@@ -52,3 +52,41 @@ docker run --rm -v "$PWD:/repo:ro" zricethezav/gitleaks:v8.30.1 \
 чтобы ложные срабатывания не роняли ci, то есть
 срабатывания `p/kotlin` приводят к ошибке, а вызовы `permitAll()` попадают
 в `semgrep-public-access.json`
+
+## S11. Зависимости и образ
+
+Исходный коммит - [`6aec29c`](https://github.com/Dunckman/OOO-Shmyandeks/commit/6aec29c78ebf8dd326f7dc92a758c3074ef60209)
+
+[Spring Boot](../staff/pom.xml) обновили с `4.1.1` до `4.1.3`, в [Dockerfile](../staff/Dockerfile) заменили базовый образ
+
+[Хеши образов и журнал](evidence/s11/run.txt)
+
+| Проверка | До | После |
+| --- | --- | --- |
+| SCA библиотек из JAR Maven | [11 записей](evidence/s11/sca-before.json.gz) | [0 записей](evidence/s11/sca.json.gz) |
+| SBOM CycloneDX 1.7 | [234 компонента](evidence/s11/sbom-before.cdx.json.gz) | [225 компонентов](evidence/s11/sbom.cdx.json.gz) |
+| Проверка образа | [4 CRITICAL, 8 HIGH](evidence/s11/image-before.json.gz) | [0 записей](evidence/s11/image.json.gz) |
+
+| Находка | Что установили                                                                                                                                                                                                    | Решение                                                                                                                                                                                                     |
+| --- |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| F-02. Tomcat | Tomcat `11.0.24` в нашем JAR, Trivy отметил четыре CVE как CRITICAL. [Уязвимости Tomcat 11](https://tomcat.apache.org/security-11.html)                                                                           | Spring Boot `4.1.3` подтянул Tomcat `11.0.27` и в повторном отчете этих CVE нету                                                                                                                            |
+| F-03. Jackson | Приложение использует `jackson-core` и `jackson-databind` для JSON. Для версии `3.1.5` Trivy нашел пять HIGH и две MEDIUM. [Исправления Jackson](https://github.com/FasterXML/jackson/wiki/Jackson-Release-3.1.7) | Spring Boot `4.1.3` подтянул Jackson `3.1.8` и в повторном SCA замечаний не было                                                                                                                            |
+| F-04. glibc | В образе стояли `libc6`, `libc-bin` и `locales` версии `2.35-0ubuntu3.18`, Trivy же показал `CVE-2026-136270` в трех пакетах. [Бюллетень Ubuntu](https://ubuntu.com/security/notices/USN-9730-1)                  | Перешли на `eclipse-temurin:21-jre-ubi10-minimal`, где glibc `2.39-147.el10_3.2` уже содержит исправление, и СVE исчезла из отчетов. [Исправление glibc в Red Hat](https://access.redhat.com/errata/RHSA-2026:110775) |
+
+### Что проверили
+
+- Trivy проверил библиотеки в JAR, а в образе приложения - библиотеки и системные пакеты
+- Все 28 тестов прошли, `/health` вернул `200`, а запрос к каталогу без входа - `401`
+
+### Как запустить S11
+
+Из корня репозитория:
+
+```sh
+(cd staff && ./mvnw clean verify)
+docker build --platform linux/amd64 -t staff:s11 staff
+bash staff/scripts/scan-image.sh staff:s11
+bash staff/scripts/scan-jar.sh
+```
+
+Локальные отчеты лежат в `staff/target/s11/`, в CI - в архиве `components-<хеш коммита>`

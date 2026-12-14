@@ -156,7 +156,7 @@
 | OpenAPI Generator | Генерация DTO и интерфейсов API из контракта |
 | Swagger UI | Технический интерфейс для ручного вызова API |
 
-JDK 21, Kotlin 2.3.21 и Spring Boot 4.1.1, Maven 3.9.16
+JDK 21, Kotlin 2.3.21 и Spring Boot 4.1.3, Maven 3.9.16
 
 Настройки подключения читаются из окружения или `staff/.env`, шаблон — `staff/.env.example`.
 

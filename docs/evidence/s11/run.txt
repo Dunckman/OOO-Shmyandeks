@@ -1,0 +1,39 @@
+Source 6aec29c78ebf8dd326f7dc92a758c3074ef60209
+Version: 0.76.2
+Scanner aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb
+Vulnerability DB 2026-12-14 13:06:27.776142387 +0000 UTC
+Java DB 2026-12-14 00:59:53.114819849 +0000 UTC
+
+Before Image ID sha256:9d6aa62be78baa2ec0379933c6415b751af1116662760e69ea123601018ad68e (linux/amd64)
+Config sha256:1122ae0e64a44d750b9c7908981ed076ee13dcc0dc0068cfe6cc90c38ec9f977
+Scanned 2026-12-14T17:56:43.544942672Z
+
+Runtime base eclipse-temurin:21-jre-ubi10-minimal@sha256:f811b66c14c5030731bcbb99fe4527a276d0afcc285756120428211a1384c015
+Dockerfile SHA256 052f6486388cc3f997b2d137cdbe10acecab8e0524a4277906f38d2449f4244f
+pom.xml SHA256 3f474a0ba3467d6a8cca907fdcec4d402d18d27c654de3f6c0d424dfc00157e1
+glibc and glibc-common 2.39-147.el10_3.2 on amd64 and arm64
+
+After Image ID sha256:3e85e7f2cda88edd66503dba738d966ddd16112d89110e8a7c9ffa10f7917694 (linux/amd64)
+Config sha256:72514867321652081714e6eeb6a61dfc4f5c352e6a8e53c2ea7027b141b4cf5f
+Scanned 2026-12-14T18:33:48.190243841Z: 0 records, SBOM 225 components
+ARM64 Image ID sha256:c1cadf1aa00522ac148a3f355cfc9b62987debb6087f00c585f74ac8f4bd12f9 (linux/arm64)
+Config sha256:79770461f8432167531e34a34059143b40aaf83717e0852eddba2ae99458d0f4
+Scanned 2026-12-14T18:34:11.127743587Z: 0 records, SBOM 246 components
+
+Maven JAR, separate SCA (Trivy rootfs)
+Before SHA256 9794fa9afe982baee8decb0b8fbed1f257a95620984a30ee956cc081f17725ba  staff/target/staff-0.0.1-SNAPSHOT.jar
+Before scan 2026-12-14T18:09:51.086473009Z: 11 records
+After SHA256 282db5305afd54dcbbf34f00e603b9c7a0925568c6053136f6ddb1c533366c78  staff/target/staff-0.0.1-SNAPSHOT.jar
+After scan 2026-12-14T18:34:06.393246585Z: 0 records
+Maven BOOT-INF/lib = SCA = image SBOM (89/89 libraries per version)
+Temurin JRE 21.0.13.1 confirmed with java -version on both platforms. JRE absent from Trivy SBOM.
+
+libc-bin	2.35-0ubuntu3.18
+libc6:amd64	2.35-0ubuntu3.18
+locales	2.35-0ubuntu3.18
+staff:s11-base health=200, items without login=401
+After amd64 and arm64: health=200, items without login=401, curl healthcheck passed
+
+cd staff && ./mvnw clean verify
+[INFO] Tests run: 28, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
