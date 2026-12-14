@@ -1,7 +1,0 @@
-{
-  "allowlist-controls.json": "c4cdb3b3867f1e6c39d80b6300241a726f0611382a2c86cadac7459828debf04",
-  "gitleaks-final.json": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
-  "p-kotlin-resolved.yml": "c0614575135307aaaec8e92755fa21babca6ce14060b280585b3d74abdba1e49",
-  "run-info.json": "40c07feab1c85fa4c115f23c46604c12c2ccfb1ee2f385e9a2b69b813c32ec5d",
-  "semgrep-final.json": "4f1915ad83542f357c1ca3a3cffa9a086c5874c87f33114f754e095a693a992a"
-}

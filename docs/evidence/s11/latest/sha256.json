@@ -1,8 +1,0 @@
-{
-  "image.json.gz": "441c0fdbc274b48d2576b1f1d82b367f29b275e5197278f53b45c041c3fb2b1c",
-  "jre-release.txt": "782fc2a8b1aabcaf5b856dfb4dedd787b62c6ac0f20a7bb2235f1567996eacca",
-  "run-info.json": "1315d0d52eb743b3f060eb455fdf8764d88486a7ce3f9e6e85fbe36f16a73ed1",
-  "sbom.cdx.json.gz": "4f02ef80c456ca17fd10940fa4d5a03731cc8f96dd88dccfd9e374782086cebe",
-  "sca.json.gz": "d0987e964f1f2add15144b372cb986add005aadd9500731c147b77e57dc6496e",
-  "trivy-version.txt": "e652a6696f27e437d82e45b44bf1b53e13829b0a76de8b9a761ae20aad419d03"
-}

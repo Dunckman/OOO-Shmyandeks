@@ -77,7 +77,6 @@ class SecurityConfig {
                     .anyRequest().denyAll()
             }
             .headers { headers ->
-                // Swagger UI 5.36.0 injects fixed CSS for its SVG logo; allow only that exact block.
                 headers.contentSecurityPolicy { csp ->
                     csp.policyDirectives(
                         "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; " +

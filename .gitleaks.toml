@@ -7,7 +7,7 @@ useDefault = true
 id = "generic-api-key"
 
 [[rules.allowlists]]
-description = "A complete filename-to-SHA256 JSON entry in a versioned evidence checksum manifest"
+description = "Строка с именем файла и его контрольной суммой SHA-256"
 condition = "AND"
 regexTarget = "line"
 paths = ['''^docs/evidence/(?:[A-Za-z0-9._-]+/)+sha256\.json$''']

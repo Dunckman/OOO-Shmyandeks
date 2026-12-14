@@ -1,0 +1,80 @@
+{
+  "zapVersion": "2.17.1",
+  "swaggerCsp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'",
+  "requests": [
+    {
+      "actor": "anonymous",
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "actor": "anonymous",
+      "method": "GET",
+      "path": "/api/v1/items",
+      "status": 401
+    },
+    {
+      "actor": "anonymous",
+      "method": "GET",
+      "path": "/swagger-ui/index.html",
+      "status": 200
+    },
+    {
+      "actor": "student",
+      "method": "GET",
+      "path": "/api/v1/auth/csrf",
+      "status": 200
+    },
+    {
+      "actor": "student",
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "status": 200
+    },
+    {
+      "actor": "student",
+      "method": "GET",
+      "path": "/api/v1/auth/me",
+      "status": 200,
+      "role": "USER"
+    },
+    {
+      "actor": "student",
+      "method": "GET",
+      "path": "/api/v1/items",
+      "status": 200
+    },
+    {
+      "actor": "student",
+      "method": "GET",
+      "path": "/api/v1/students",
+      "status": 403
+    },
+    {
+      "actor": "staff",
+      "method": "GET",
+      "path": "/api/v1/auth/csrf",
+      "status": 200
+    },
+    {
+      "actor": "staff",
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "status": 200
+    },
+    {
+      "actor": "staff",
+      "method": "GET",
+      "path": "/api/v1/auth/me",
+      "status": 200,
+      "role": "STAFF"
+    },
+    {
+      "actor": "staff",
+      "method": "GET",
+      "path": "/api/v1/students",
+      "status": 200
+    }
+  ]
+}
