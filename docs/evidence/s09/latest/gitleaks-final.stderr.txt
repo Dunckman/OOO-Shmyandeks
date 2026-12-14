@@ -1,3 +1,0 @@
-7:58PM INF 35 commits scanned.
-7:58PM INF scanned ~2246387 bytes (2.25 MB) in 1.76s
-7:58PM INF no leaks found

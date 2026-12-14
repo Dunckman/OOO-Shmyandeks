@@ -1,101 +1,24 @@
 {
   "applicationSourceCommit": "53b4ab40e3d460cf5cb5a515a3aaa3b95f0395dd",
   "repositoryHeadDuringArtifactScans": "c62220f567dc2b3c8c555a6fbc671c11690643a9",
-  "operationalSourceCommit": "845e7e991f9cd5503eb3df36941bee9f69ba3bbd",
-  "artifactBinding": {
-    "imageArchiveSHA256": "603f57b5c8deb431ca31b741f5023fcb9ad8c500644c76040bc0e35812eb5126",
-    "dockerManifest": [
-      {
-        "Config": "blobs/sha256/8f74fff7dc84f4d1c7eb0826e697c2793ab54283a3f6e4fb2a68ebd221fed938",
-        "RepoTags": [
-          "staff-s12:53b4ab40e3d4-20261214t191746-5dc91a"
-        ],
-        "Layers": [
-          "blobs/sha256/2c68a302c0fe515f22bf7e4d4c5cc9862dce15b12b76eaa8787c460e894e2462",
-          "blobs/sha256/148b89406646a94bd2c1c8fc6faed0a34b45cf7089b0c1754d51ecd66fed27dd",
-          "blobs/sha256/04a3c2c10219a155d3e65481b1e4294bffe87f89e2f6f92deacaf154c8efbe8e",
-          "blobs/sha256/e05c3feae40aa39724be2786b0547ceaa894fb859261b64e3f48207e79356327",
-          "blobs/sha256/3a703338d2bd5e7d15a5f241183b2380d6768d11beaee983bebfd6ea5b0d5544",
-          "blobs/sha256/4aec15d525103cffd7d0c998fa60df174cf7c7bada789addd3a5a2f265580ddd",
-          "blobs/sha256/479a132eafaf1a2065b05da2af62e23703b970ba087a317defaf2157ba8023d9"
-        ]
-      }
-    ],
-    "ociIndex": {
-      "schemaVersion": 2,
-      "mediaType": "application/vnd.oci.image.index.v1+json",
-      "manifests": [
-        {
-          "mediaType": "application/vnd.oci.image.index.v1+json",
-          "digest": "sha256:b940bb160a7cdf23d8eea5c4c031c6409c071bd6eadc195fded59e55f3d7a70a",
-          "size": 856,
-          "annotations": {
-            "io.containerd.image.name": "docker.io/library/staff-s12:53b4ab40e3d4-20261214t191746-5dc91a",
-            "org.opencontainers.image.ref.name": "53b4ab40e3d4-20261214t191746-5dc91a"
-          }
-        }
-      ]
-    },
-    "configSHA256": "sha256:8f74fff7dc84f4d1c7eb0826e697c2793ab54283a3f6e4fb2a68ebd221fed938",
-    "dockerImageID": "sha256:b940bb160a7cdf23d8eea5c4c031c6409c071bd6eadc195fded59e55f3d7a70a",
-    "jarSHA256": "a6359e48eef95161ecb55dcc76ca153e17aede6d33174c9026a55f4f2b4895b5"
-  },
+  "metadataNote": "Condensed recorded metadata; original compressed scanner reports are unchanged. This is not a new scan.",
+  "imageReference": "staff-s12:53b4ab40e3d4-20261214t191746-5dc91a",
+  "imageId": "sha256:b940bb160a7cdf23d8eea5c4c031c6409c071bd6eadc195fded59e55f3d7a70a",
+  "platform": "linux/amd64",
+  "imageConfigDigest": "sha256:8f74fff7dc84f4d1c7eb0826e697c2793ab54283a3f6e4fb2a68ebd221fed938",
+  "platformManifestDigest": "sha256:9cb8e07798513d03b984b589ac2ceaca052c8b0163fa4403179a9a97433edc03",
+  "jarSHA256": "a6359e48eef95161ecb55dcc76ca153e17aede6d33174c9026a55f4f2b4895b5",
+  "jarOrigin": "/app/staff.jar copied from a stopped container of this exact image; independently matched against the JAR in the image layer.",
   "scanner": {
     "version": "0.76.2",
     "image": "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
   },
   "imageReportCreatedAt": "2026-12-14T19:50:57.630482974Z",
   "scaReportCreatedAt": "2026-12-14T19:50:59.868849347Z",
-  "execution": "Local Docker commands; not a GitHub Actions run. Path placeholders replace only the local absolute scratch directory and transient container ID.",
+  "databasePolicy": "Both databases updated once, then both scans used --skip-db-update and --skip-java-db-update. Timestamps and versions in trivy-version.txt.",
   "commands": [
     {
       "argv": [
-        "docker",
-        "image",
-        "save",
-        "--output",
-        "<run-directory>/image.tar",
-        "staff-s12:53b4ab40e3d4-20261214t191746-5dc91a"
-      ],
-      "exitCode": 0
-    },
-    {
-      "argv": [
-        "docker",
-        "create",
-        "--network",
-        "none",
-        "staff-s12:53b4ab40e3d4-20261214t191746-5dc91a"
-      ],
-      "exitCode": 0
-    },
-    {
-      "argv": [
-        "docker",
-        "cp",
-        "<stopped-container>:/app/staff.jar",
-        "<run-directory>/jar/staff.jar"
-      ],
-      "exitCode": 0
-    },
-    {
-      "argv": [
-        "docker",
-        "rm",
-        "<stopped-container>"
-      ],
-      "exitCode": 0
-    },
-    {
-      "argv": [
-        "docker",
-        "run",
-        "--rm",
-        "--mount",
-        "type=bind,source=<run-directory>,target=/work",
-        "--mount",
-        "type=volume,source=staff-trivy-cache,target=/root/.cache/trivy",
-        "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb",
         "image",
         "--timeout",
         "15m",
@@ -105,14 +28,6 @@
     },
     {
       "argv": [
-        "docker",
-        "run",
-        "--rm",
-        "--mount",
-        "type=bind,source=<run-directory>,target=/work",
-        "--mount",
-        "type=volume,source=staff-trivy-cache,target=/root/.cache/trivy",
-        "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb",
         "image",
         "--timeout",
         "15m",
@@ -122,14 +37,6 @@
     },
     {
       "argv": [
-        "docker",
-        "run",
-        "--rm",
-        "--mount",
-        "type=bind,source=<run-directory>,target=/work",
-        "--mount",
-        "type=volume,source=staff-trivy-cache,target=/root/.cache/trivy",
-        "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb",
         "image",
         "--timeout",
         "15m",
@@ -155,14 +62,6 @@
     },
     {
       "argv": [
-        "docker",
-        "run",
-        "--rm",
-        "--mount",
-        "type=bind,source=<run-directory>,target=/work",
-        "--mount",
-        "type=volume,source=staff-trivy-cache,target=/root/.cache/trivy",
-        "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb",
         "convert",
         "--ignorefile",
         "/dev/null",
@@ -176,14 +75,6 @@
     },
     {
       "argv": [
-        "docker",
-        "run",
-        "--rm",
-        "--mount",
-        "type=bind,source=<run-directory>,target=/work",
-        "--mount",
-        "type=volume,source=staff-trivy-cache,target=/root/.cache/trivy",
-        "aquasec/trivy@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb",
         "rootfs",
         "--timeout",
         "15m",
@@ -207,10 +98,9 @@
       "exitCode": 0
     }
   ],
-  "databasePolicy": "Both databases updated once, then both scans used --skip-db-update and --skip-java-db-update. Exact timestamps and SHA256 in database-metadata.txt.",
+  "commandContext": "Commands above are Trivy arguments. Docker mounts the temporary scan directory at /work and staff-trivy-cache at /root/.cache/trivy; the immutable scanner image is recorded above.",
   "inventoryPolicy": "Both scans explicitly include os/library or library packages; --list-all-pkgs retains packages with no findings. /dev/null ignorefile, no CVE exclusions.",
   "sbomPolicy": "trivy convert of this exact image.json; no independent image rescan or manual inventory edits.",
-  "sourceApplicability": "The image was built from application commit 53b4ab4 for the retained DAST. It was not rebuilt from the later docs/scanner-only commits. See ../../verification.json.",
   "results": {
     "imageVulnerabilities": 0,
     "jarVulnerabilities": 0,
@@ -222,10 +112,11 @@
     "sbomComponents": 225,
     "sameJavaPackageSet": true
   },
+  "jre": "Temurin 21.0.13.1+2; raw release file retained. JRE runtime CVEs are not covered by this Trivy inventory.",
   "limitations": [
     "Trivy 0.76.2 does not cover the unpacked Temurin JRE runtime CVEs. JRE version is recorded separately, but absent from Trivy inventory and CycloneDX components.",
     "Zero findings means no matches in the frozen scanner databases for discovered packages, not absence of all vulnerabilities.",
     "The disposable test database image and builder stage were not targets of this application-runtime image scan."
   ],
-  "retention": "Only the latest report set is versioned. Image archive, JAR and scanner database binaries are not committed; their hashes and bindings are retained."
+  "ciRun": "https://github.com/Dunckman/OOO-Shmyandeks/actions/runs/49381456241"
 }

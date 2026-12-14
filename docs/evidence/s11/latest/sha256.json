@@ -1,20 +1,8 @@
 {
-  "archive-binding.json": "a2a5a2ad00c2dd4b70e6a0e80e1bdee8d07dbbb337d97893838145979f6bfa3e",
-  "binding-check.json": "b761276b3935bf55104c886d9a5f9b62502c7512fdb673686e64e530361fd22e",
-  "database-metadata.txt": "2e1c749d44c0791633c52cc028e1181f7e518e89e1aea13fe2f6845a30d48882",
-  "image-inspect.json": "28793aa7e03155749610d2420cda2bb17b70d3bc3c2435a94a477fbfd0fe6e31",
-  "image-scan.txt": "514634876d0235d73f6d56f8cc55d8e69488e39d25d7aff19495a13e9c2ee0b6",
   "image.json.gz": "441c0fdbc274b48d2576b1f1d82b367f29b275e5197278f53b45c041c3fb2b1c",
-  "jar-inventory.json": "33f45a981fb92440fe37ad73e160b8f10c42d20dfdecdaf4c95b2bb5bd10034a",
-  "java-version.txt": "8a710a5f14701a0b8dd97ae64ae9e2e7951078fe036190b0b59d37a51fb9ef7c",
   "jre-release.txt": "782fc2a8b1aabcaf5b856dfb4dedd787b62c6ac0f20a7bb2235f1567996eacca",
-  "package-comparison.json": "58a3ca77cc24dd435d8e6bb345d021111c90de1b62f7d7eb2f9c36c4042c4721",
-  "provenance-captured.json": "da9cc44549a3ed8e6237bbea3c66e3cf5261400f776e93aed8ae0b1ce145120a",
-  "run-info.json": "de2d1eb3940d6a7959f60fa8602e4fb5f4504c04550efdf70b166bc5d941fa76",
-  "sbom-convert.txt": "9bc51d81923ac50377f0dad2791069ae284ad1ba34770572e18ab3acf43d256b",
+  "run-info.json": "1315d0d52eb743b3f060eb455fdf8764d88486a7ce3f9e6e85fbe36f16a73ed1",
   "sbom.cdx.json.gz": "4f02ef80c456ca17fd10940fa4d5a03731cc8f96dd88dccfd9e374782086cebe",
-  "sca-scan.txt": "3068a427ab8abae5070258c9392f37bc4ca8fa11473def982cd5481a0306e9bf",
   "sca.json.gz": "d0987e964f1f2add15144b372cb986add005aadd9500731c147b77e57dc6496e",
-  "scanner-inspect.json": "6592997668c90ffa2dfbcb225fa2dd40ce94e7cca6ae2bd6f4bec6bea75c88cc",
   "trivy-version.txt": "e652a6696f27e437d82e45b44bf1b53e13829b0a76de8b9a761ae20aad419d03"
 }

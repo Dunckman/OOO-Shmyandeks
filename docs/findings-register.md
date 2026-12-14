@@ -1,70 +1,53 @@
 # Реестр находок и решений
 
-Текущая привязка версий и результатов — [verification.md](verification.md).
-В `evidence/s09/latest/`, `evidence/s11/latest/` и `evidence/s12/latest/`
-оставлен один последний комплект каждого вида проверки. Старые отчёты удалены
-из текущих файлов; обычная история Git сохранена.
+Здесь собраны решения по S09/S11/S12 и ссылки на первичные результаты.
+В `evidence/<этап>/latest/` хранится один актуальный комплект. Длинные логи,
+служебные дампы и повторные представления результатов не включаются в Git.
+Метаданные сокращены из записей настоящих запусков; JSON сканеров не изменены.
+Полные журналы сборки и тестов доступны в GitHub Actions.
 
 ## S09. Проверка кода и истории Git
 
-14 декабря 2026 года повторно проверен commit
-`845e7e991f9cd5503eb3df36941bee9f69ba3bbd` ветки S12.
+Локальный проверенный commit: `845e7e991f9cd5503eb3df36941bee9f69ba3bbd`.
+[Метаданные](evidence/s09/latest/run-info.json) содержат время, версии, digest
+инструментов, команды, конфигурацию и границы каждой проверки.
 
-| Инструмент | Последний результат | Область |
+| Проверка | Первичный результат | Интерпретация |
 | --- | --- | --- |
-| Semgrep CE 1.175.0 | [0 находок registry, 3 локальных INFO, 0 ошибок](evidence/s09/latest/semgrep-final.json) | 38 файлов `staff/src/main/kotlin` |
-| Gitleaks 8.30.1 | [0 находок](evidence/s09/latest/gitleaks-final.json) | 35 коммитов всех полученных refs, включая merge diffs (`--all -m`) |
+| Semgrep CE 1.175.0, 38 Kotlin-файлов | [0 registry, 3 локальных INFO](evidence/s09/latest/semgrep-final.json) | F-01 |
+| Gitleaks 8.30.1, 35 коммитов всех полученных refs, `--all -m` | [0 находок](evidence/s09/latest/gitleaks-final.json) | С конфигурацией F-07 |
 
-Версии образов, команды, время, exit code и SHA конфигураций сохранены в
-[метаданных Semgrep](evidence/s09/latest/semgrep-final-run.json) и
-[Gitleaks](evidence/s09/latest/gitleaks-final-run.json).
-Публичный профиль `p/kotlin` сохранён как
-[точный снимок правил](evidence/s09/latest/p-kotlin-resolved.yml);
-именно этот снимок использован в последнем локальном запуске.
-В CI профиль разрешается из registry заново.
+### F-01. Публичные маршруты — обоснованно оставлены
 
-### F-01. Что доступно без входа
+Наше [правило](../.semgrep.yml) отмечает три `permitAll()` в цепочке
+[SecurityConfig](../staff/src/main/kotlin/org/shmyandeks/staff/security/SecurityConfig.kt#L69).
+Старт совпадений общий (строка 69), концы — строки 69–71:
+обработка ошибок; GET health/CSRF/OpenAPI/Swagger; POST login.
+Эти операции доступны до входа по назначению. Защищённые маршруты без входа
+отвечают 401, студент ограничен своей ролью и выдачами, logout прекращает доступ.
+Это подтверждают [тесты](security-tests.md) и [HTTP-прогон](evidence/s12/latest/http-cases.json.gz).
+Решение: оставить; отдельный обход авторизации не установлен. Связь: SR-01/02/03.
 
-Все три INFO принадлежат нашему [правилу `review-public-access`](../.semgrep.yml).
-Они отмечают три вызова `permitAll()` в цепочке
-[SecurityConfig.kt](../staff/src/main/kotlin/org/shmyandeks/staff/security/SecurityConfig.kt#L69).
-Semgrep показывает общий старт цепочки на строке 69; концы совпадений — строки 69–71.
+### F-07. SHA256 приняты за API-ключи — ложное срабатывание
 
-| Разрешение | Обоснование |
-| --- | --- |
-| Внутренняя обработка ошибок | Ответ об ошибке доступен без предварительного входа |
-| GET health, CSRF, OpenAPI и Swagger UI | Проверка работы и получение публичной документации/CSRF |
-| POST login | Для входа ещё нет сессии |
+Стандартное правило `generic-api-key` отметило 12 строк контрольных сумм,
+включая повторения истории и merge diffs. Каждая была сверена с точными байтами
+соответствующего артефакта в указанном Git-коммите: 12 из 12 совпали.
+Это контрольные суммы публичных файлов, утечка учётных данных не установлена.
 
-Вызовы оставлены по проектному решению. [Интеграционные тесты](security-tests.md)
-и [контролируемый HTTP-прогон](evidence/s12/latest/http-cases.json) подтверждают:
-защищённые операции без входа возвращают 401, доступ студента ограничен,
-а выход прекращает доступ. INFO сами по себе не доказывают обход авторизации.
+[.gitleaks.toml](../.gitleaks.toml) расширяет стандартные правила. Исключение
+ограничено правилом `generic-api-key`, Git-относительным путём
+`docs/evidence/.../sha256.json` и полной строкой `"имя-файла.ext": "64 hex"`.
+[Пять контрольных запусков](evidence/s09/latest/allowlist-controls.json) подтвердили:
+стандартная конфигурация находит checksum; новая допускает его в manifest;
+`api_key` продолжает обнаруживаться и в исходнике, и в manifest;
+независимое правило GitHub PAT также работает. Контрольные токены не сохранены.
+После этого проверка истории вернула 0. Для проверки файлов используйте
+`gitleaks dir .` из корня: абсолютный путь иначе меняет представление имени файла.
 
-### F-07. Gitleaks принял SHA256 отчётов за API-ключи
+### Воспроизведение S09
 
-При обновлении проверки стандартное правило `generic-api-key` отметило 12 строк
-контрольных сумм, включая повторения из старых и merge-коммитов.
-[Сверка каждой строки](evidence/s09/latest/gitleaks-checksum-proof.json)
-показала: это SHA256 соответствующего публичного артефакта именно в указанном
-коммите, 12 из 12 совпали с Git blob. Утечка учётных данных не установлена.
-
-В [.gitleaks.toml](../.gitleaks.toml) сохранены стандартные правила; исключение
-добавлено только к `generic-api-key`, одновременно по пути
-`docs/evidence/.../sha256.json` и полной строке `"имя-файла.ext": "64 hex"`.
-Исключение не распространяется на каталог целиком, другие правила или
-произвольные поля с ключами. Перед расширением формата нужна новая проверка.
-
-[Пять реальных контрольных запусков](evidence/s09/latest/allowlist-controls.json)
-подтвердили: стандартная конфигурация находит контрольную сумму, новая допускает
-её только в manifest, продолжает находить `api_key` и в исходнике, и внутри
-manifest, а также сохраняет независимое правило GitHub PAT.
-Контрольные значения создавались только во временной файловой системе Docker
-и не сохранялись в репозитории. После этого полная проверка истории вернула 0.
-
-### Как повторить S09
-
-Из корня репозитория (Docker, POSIX shell):
+Из корня репозитория, Docker и POSIX shell:
 
 ```sh
 docker run --rm --network none -v "$PWD:/repo:ro" -w /repo \
@@ -78,69 +61,42 @@ docker run --rm --network none -v "$PWD:/repo:ro" -w /repo \
   -ec 'git config --global --add safe.directory /repo; gitleaks git /repo --config /repo/.gitleaks.toml --log-opts="--all -m" --redact=100 --no-banner --report-format json --report-path -' > gitleaks.json
 ```
 
-Semgrep здесь сохраняет все INFO; политика CI по registry использует `--error`,
-а локальное правило `permitAll()` запускается отдельно без блокирования.
-Gitleaks проверяет полученную историю, а не неотслеживаемые `.env` или будущие коммиты.
+Сохранён [точный снимок p/kotlin](evidence/s09/latest/p-kotlin-resolved.yml),
+использованный локально. В CI профиль загружается заново из registry;
+его находки блокируют CI, локальные INFO `permitAll()` — нет.
 
 ## S11. Зависимости и образ
 
-Последний Trivy выполнен 14 декабря 2026 года для того же неизменяемого
-образа, который использован в последнем DAST:
-`sha256:b940bb160a7cdf23d8eea5c4c031c6409c071bd6eadc195fded59e55f3d7a70a`.
-Исходники приложения — `53b4ab40e3d460cf5cb5a515a3aaa3b95f0395dd`.
-Поздние изменения документов и сканеров не меняют приложение;
-это подтверждено [сравнением](evidence/verification.json).
+14 декабря 2026 года Trivy 0.76.2 проверил образ приложения из commit `53b4ab4`,
+использованный также в DAST. [Метаданные](evidence/s11/latest/run-info.json)
+связывают исходники, Image ID, config digest, SHA256 извлечённого JAR и команды.
 
-| Проверка | Последний результат |
+| Проверка | Последний первичный результат |
 | --- | --- |
-| Trivy 0.76.2 image (OS + Java) | [0 найденных уязвимостей](evidence/s11/latest/image.json.gz) |
-| SCA JAR из этого образа | [0 найденных уязвимостей](evidence/s11/latest/sca.json.gz) |
-| CycloneDX 1.7 из того же image.json | [225 компонентов](evidence/s11/latest/sbom.cdx.json.gz) |
+| Образ приложения, OS + Java | [0 найденных уязвимостей](evidence/s11/latest/image.json.gz) |
+| SCA JAR из того же образа | [0 найденных уязвимостей](evidence/s11/latest/sca.json.gz) |
+| SBOM CycloneDX 1.7 | [225 компонентов](evidence/s11/latest/sbom.cdx.json.gz) |
 
-JAR извлечён из остановленного контейнера без сети, а не взят из отдельной
-локальной Maven-сборки. Его SHA256:
-`a6359e48eef95161ecb55dcc76ca153e17aede6d33174c9026a55f4f2b4895b5`.
-90 Java-артефактов в image и SCA совпадают по координатам/версиям/purl:
-89 библиотек `BOOT-INF/lib` и само приложение. Инвентарь также содержит 134 RPM (из них 3 записи ключей `gpg-pubkey`,
-не участвующие в advisory matching);
-в SBOM добавлен один компонент операционной системы.
-[Сверка пакетов](evidence/s11/latest/package-comparison.json),
-[проверка архива и слоёв](evidence/s11/latest/binding-check.json).
-
-Docker ID `b940…` обозначает OCI index, а Trivy `Metadata.ImageID` `8f74…` —
-config digest. Это разные уровни одного образа; связь index → manifest → config,
-хеши архива и JAR сохранены в [archive-binding.json](evidence/s11/latest/archive-binding.json).
-Хеш JAR внутри слоя совпадает с отдельно извлечённым JAR.
+JAR извлечён из остановленного контейнера этого образа. Image/SCA содержат
+одинаковые 90 Java-артефактов: 89 библиотек и приложение. В SBOM также 134 RPM
+(131 программный пакет и 3 записи ключей `gpg-pubkey`) и один компонент ОС.
+SBOM получен конвертацией этого image.json. Результаты image и SCA перекрываются;
+SBOM отражает состав, а не список уязвимостей.
 
 ### F-02–F-04. Исправления зависимостей из S11
 
-В ранее объединённом S11 напарника уже исправлены находки Tomcat (F-02),
-Jackson (F-03) и glibc (F-04): обновлён Spring Boot с 4.1.1 до 4.1.3 и
-заменена runtime-база на `eclipse-temurin:21-jre-ubi10-minimal`.
-Это изменения S11 из main, а не новые исправления S12.
-В актуальных image/SCA отчётах находок нет. Старые before/after-отчёты
-заменены одним текущим комплектом; описание причин исправлений сохранено здесь.
+В S11 напарника уже исправлены находки Tomcat (F-02), Jackson (F-03) и glibc (F-04):
+Spring Boot обновлён с 4.1.1 до 4.1.3, runtime-база заменена на
+`eclipse-temurin:21-jre-ubi10-minimal`. Это изменения main, объединённые в S12.
+В актуальных image/SCA отчётах находок нет. Исходные before/after можно посмотреть
+в [истории S11](https://github.com/Dunckman/OOO-Shmyandeks/tree/81526f8/docs/evidence/s11).
 
-### Область и ограничения
-
-- Обе БД обновлены перед запуском; затем image и SCA использовали один
-  замороженный комплект (`--skip-db-update`, `--skip-java-db-update`).
-  [Версии](evidence/s11/latest/trivy-version.txt),
-  [времена и SHA256 БД](evidence/s11/latest/database-metadata.txt),
-  [команды и exit codes](evidence/s11/latest/run-info.json).
-- SBOM получен `trivy convert` из этого image.json, без отдельного пересканирования
-  и ручного добавления компонентов. image и SCA перекрываются по библиотекам;
-  их результаты не следует складывать как независимые CVE.
-- JRE Temurin `21.0.13.1+2` записан отдельно:
-  [java -version](evidence/s11/latest/java-version.txt),
-  [release](evidence/s11/latest/jre-release.txt).
-  Распакованный JRE не покрыт анализом CVE и не включён в SBOM этого Trivy.
-  Нулевой результат нельзя распространять на JRE.
-- Проверен runtime-образ приложения. Образы сборщика и тестовой БД не являются
-  целями этого запуска; нулевой результат ограничен обнаруженными пакетами и БД.
-- Это локальные проверки, не успешный запуск GitHub Actions и не решение S13.
-
-### Как повторить S11
+Обе БД обновлены перед запуском и затем заморожены для image/SCA.
+[Версии и время БД](evidence/s11/latest/trivy-version.txt) сохранены.
+[JRE release](evidence/s11/latest/jre-release.txt) фиксирует Temurin 21.0.13.1+2,
+но CVE распакованного JRE **не покрыты** этим Trivy и JRE отсутствует в его SBOM.
+Проверены обнаруженные runtime-пакеты linux/amd64; build/test images и внутренний
+npm-граф Swagger не входят в область. Нулевой отчёт ограничен этой областью и БД.
 
 ```sh
 docker build --platform linux/amd64 -t staff:review staff
@@ -148,68 +104,56 @@ bash staff/scripts/scan-image.sh staff:review
 bash staff/scripts/scan-jar.sh --image staff:review
 ```
 
-Отчёты перезаписываются в `staff/target/s11/`, в CI публикуются как
-`components-<хеш коммита>`. SCA в CI теперь берёт JAR из собранного образа,
-а SBOM формируется из результата image scan. Режим `scan-jar.sh` без аргументов
-оставлен для отдельного Maven JAR; в текущем комплекте и CI он не использован.
+Результаты перезаписываются в `staff/target/s11/`, в CI публикуются как
+`components-<хеш>`. SCA использует JAR из собранного образа.
 
 ## S12. Динамическая проверка
 
-Последний прогон 14 декабря 2026 года выполнен после включения S11 и исправления
-CSP: commit `53b4ab40e3d460cf5cb5a515a3aaa3b95f0395dd`,
-образ `sha256:b940bb160a7cdf23d8eea5c4c031c6409c071bd6eadc195fded59e55f3d7a70a`.
-Конфигурация, область, воспроизведение и ограничения — [dast.md](dast.md).
-В текущих файлах оставлен только последний комплект `evidence/s12/latest/`.
+Последний DAST: commit `53b4ab40e3d460cf5cb5a515a3aaa3b95f0395dd`,
+Image ID `sha256:b940bb160a7cdf23d8eea5c4c031c6409c071bd6eadc195fded59e55f3d7a70a`.
+[Методика, область и покрытие](dast.md), [метаданные запуска](evidence/s12/latest/run-info.json).
 
-| Источник | Первичный результат | Интерпретация |
-| --- | --- | --- |
-| ZAP 2.17.1 anonymous | [12 запросов, 3 INFO](evidence/s12/latest/anon-alerts.json) | Modern Web Application, распознанные вход и сессия; 10038 отсутствует |
-| ZAP 2.17.1 auth | [81 запрос, 6 INFO](evidence/s12/latest/auth-alerts.json) | По три распознанных входа и ответа управления сессией; нет High/Medium/Low |
-| Контролируемый HTTP | [93 запроса](evidence/s12/latest/http-cases.json), [321 проверка](evidence/s12/latest/assertions.json) | Все прошли; точные method/URL/status подтверждены историей ZAP |
-| Firefox | [9 шагов, 30 проверок](evidence/s12/latest/browser-result.json) | UI, реальная сессия/CSRF, обычная работа без CSP/JS ошибок и три заблокированные контрольные инъекции |
-| Maven verify | [28 тестов](evidence/s12/latest/test-summary.json) | 0 failures/errors/skipped на исходниках указанного commit |
+| Источник | Первичный результат |
+| --- | --- |
+| ZAP anonymous | [12 запросов, 3 INFO](evidence/s12/latest/anon-alerts.json) |
+| ZAP authenticated | [81 запрос, 6 INFO](evidence/s12/latest/auth-alerts.json) |
+| Контролируемый HTTP | [93 запроса](evidence/s12/latest/http-cases.json.gz), [321 успешная проверка](evidence/s12/latest/assertions.json.gz) |
+| Firefox | [9 шагов, 30 проверок](evidence/s12/latest/browser-result.json) |
 
 ### F-05. CSP Swagger — исправлено и проверено повторно
 
-- **Исходный сигнал:** `10038-1`, Medium, отсутствие CSP у Swagger.
-  Отсутствие заголовка было подтверждено; XSS этим не демонстрировалась.
-- **Изменение:** enforcing CSP в SecurityConfig, свои стили вынесены в CSS.
-  Скрипты/соединения ограничены self; для фиксированного CSS SVG-логотипа Swagger
-  разрешён только точный SHA256. Нет unsafe-inline, unsafe-eval и wildcard.
-- **Подтверждение:** S12-003 и [curl](evidence/s12/latest/confirm-swagger-headers.txt)
-  показывают новый заголовок; в последних ZAP-результатах нет 10038 и 10055.
-  Firefox прошёл реальные Try it out / Execute, без обычных CSP-нарушений;
-  три намеренные произвольные вставки заблокированы enforcing CSP.
-- **Статус:** исправлено, повторная проверка успешна в указанной области.
-  Это не вывод об отсутствии XSS во всём приложении и не решение о выпуске.
+**Сигнал:** в [исходном ZAP-отчёте](https://github.com/Dunckman/OOO-Shmyandeks/blob/d3e421f/docs/evidence/s12/20261214t182213-13731f/anon-alerts.json) есть `10038-1`, Medium:
+Swagger без CSP. Отсутствие заголовка подтверждено; XSS этим не демонстрировалась.
+**Изменение:** enforcing CSP в SecurityConfig, свои стили вынесены в CSS;
+для фиксированных стилей SVG-логотипа разрешён точный SHA256.
+**Retest:** [curl](evidence/s12/latest/confirm-swagger-headers.txt) и S12-003
+подтверждают заголовок; в последних ZAP-отчётах нет 10038 и 10055.
+Firefox выполняет реальные операции с сессией/CSRF без обычных CSP/JS ошибок;
+три контрольные вставки блокируются enforcing CSP.
+**Решение:** дефект исправлен в проверенной области. Это не вывод об отсутствии XSS
+во всём приложении.
 
-### F-06. Информационные наблюдения ZAP
+### F-06. Девять INFO ZAP — отдельные дефекты не установлены
 
-| Правило | Фактическое основание | Решение |
-| --- | --- | --- |
-| 10109 Modern Web Application | Swagger подключает JavaScript, S12-003 | Ожидаемо. Сам ZAP JS не исполняет; работа UI отдельно проверена Firefox |
-| 10111 Authentication Request Identified | Поля login/password в настоящих login-запросах, S12-012/014/018/022 | Механизм входа распознан, отдельный дефект не установлен |
-| 10112 Session Management Response Identified | Поле token в ответах CSRF, S12-004/013/017/021 | Ожидаемый механизм CSRF, отдельный дефект не установлен |
+`10109` распознал JavaScript Swagger, `10111` — настоящие login-запросы,
+`10112` — ответы CSRF с полем token. Это ожидаемые наблюдения механизмов UI,
+аутентификации и сессии. High/Medium/Low в последнем прогоне отсутствуют.
+Пароли, cookie, CSRF и ключ API в публикуемых данных замаскированы.
 
-Это девять INFO, а не девять уязвимостей. Значения паролей, cookie и CSRF замаскированы.
-Успешный driver означает завершённый прогон заявленных сценариев, не безопасность всего продукта.
+## Сводка и применимость
 
-### Сведение классов проверки
+DAST и Trivy проверяют один image `b940…`; Trivy `Metadata.ImageID` `8f74…` —
+config digest того же образа, а не иной runtime-образ. SHA256 JAR указан в S11 metadata.
+SAST/secret scanning относятся к `845e7e9`; поздние изменения затрагивают документы,
+отчёты и оболочки Trivy, а приложение, Dockerfile, POM, тесты и DAST неизменны после `53b4ab4`.
+Это проверяется обычным `git diff 53b4ab4 HEAD -- staff`: изменены только две оболочки
+`staff/scripts/scan-{image,jar}.sh`, которые не входят в runtime и DAST.
+Первичные даты и commits сохранены; сокращение файлов не является новым сканированием.
 
-| Класс | Актуальное свидетельство | Применимость |
-| --- | --- | --- |
-| SAST | [Semgrep](evidence/s09/latest/semgrep-final.json): 0 registry, 3 INFO | Исходники `845e7e9`, включая текущую CSP |
-| Поиск секретов | [Gitleaks](evidence/s09/latest/gitleaks-final.json): 0 | Полученная история до `845e7e9`, 35 коммитов; исключение F-07 проверено |
-| SCA | [Trivy JAR](evidence/s11/latest/sca.json.gz): 0 | JAR извлечён из того же DAST-образа, SHA256 сохранён |
-| SBOM | [CycloneDX](evidence/s11/latest/sbom.cdx.json.gz): 225 | Конвертация актуального image.json |
-| Образ | [Trivy image](evidence/s11/latest/image.json.gz): 0 | Тот же image ID `b940…`, фиксированные БД; ограничение JRE указано выше |
-| DAST | [ZAP и Firefox](evidence/s12/latest/run-info.json) | Тот же образ и неизменившиеся сценарии; F-05 закрыт |
-| Регрессия | [Maven verify](evidence/s12/latest/test-summary.json): 28 | Неизменившиеся исходники приложения и тестов |
-
-Сохранённые DAST/тесты не переименованы в новые прогоны: их исходный commit и
-время оставлены в первичных файлах. Поздние изменения касаются документов,
-настройки Gitleaks/CI и двух оболочек Trivy, которые не входят в сборку приложения
-и не используются DAST. [Привязка версий](verification.md) объясняет применимость.
-Публикующий отчёты коммит неизбежно следует за проверенной историей;
-его новые файлы дополнительно проверены отдельно, без заявления о будущих коммитах.
-S13 в этой работе не выполнялся.
+На head `5fceb3b` [CI прошёл успешно](https://github.com/Dunckman/OOO-Shmyandeks/actions/runs/49381456241):
+28 тестов без failures/errors/skipped, Docker, image/SBOM/SCA и security.
+Semgrep: 0 registry и 3 INFO; Gitleaks: 0 в 37 коммитах, включая проверочный merge.
+Артефакты `ci-results`, `security`, `components` связаны с merge commit `3af246d`.
+Это отдельный CI-прогон; его image/JAR не объявляются побайтово равными локальному образу.
+Новые результаты CI доступны в [PR №7](https://github.com/Dunckman/OOO-Shmyandeks/pull/7).
+DAST не заменяет SAST/SCA и наоборот. S13 в этой работе не выполнялся.
