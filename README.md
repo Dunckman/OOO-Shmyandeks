@@ -60,13 +60,8 @@ ci падает с ошибкой, кроме проверки на permitAll, �
 
 [Результаты проверок S09 и разбор замечаний](docs/findings-register.md)
 
-Архив `components-<хеш коммита>` предназначен для SBOM CycloneDX, анализа образа
-и SCA библиотек JAR, извлечённого из того же образа. Результаты связываются
-с Image ID/digest и SHA256 JAR. [Локальный запуск S11](docs/findings-register.md#s11-зависимости-и-образ).
-
-[Общий реестр проверок](docs/findings-register.md) связывает S09/S11/S12,
-версии приложения и первичные результаты. В Git хранится компактный комплект,
-полные журналы сборки и тестов — в артефактах GitHub Actions.
+Архив `components-<хеш коммита>` содержит SBOM CycloneDX и отчеты по зависимостям
+и образу. [Локальный запуск S11](docs/findings-register.md#s11-зависимости-и-образ).
 
 ## Документы
 
@@ -77,5 +72,3 @@ ci падает с ошибкой, кроме проверки на permitAll, �
 - [docs/threat-model.md](docs/threat-model.md) — модель угроз
 - [docs/design-decisions.md](docs/design-decisions.md) — проектные решения безопасности и критерии проверок
 - [docs/security-tests.md](docs/security-tests.md) — сценарии и результаты интеграционных тестов безопасности
-- [docs/dast.md](docs/dast.md) — динамическая проверка S12, воспроизведение, покрытие и реальные отчёты ZAP
-- [docs/findings-register.md](docs/findings-register.md) — единый реестр результатов, решений и применимости проверок
