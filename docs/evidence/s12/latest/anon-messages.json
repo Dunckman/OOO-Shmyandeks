@@ -2,15 +2,15 @@
   "messages": [
     {
       "note": "",
-      "rtt": "20",
+      "rtt": "24",
       "responseBody": "{\"status\":\"UP\"}",
       "cookieParams": "",
       "requestBody": "",
-      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:31 GMT\r\nConnection: close\r\ncontent-length: 15\r\n\r\n",
+      "responseHeader": "HTTP/1.1 200\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 19:18:42 GMT\r\nConnection: close\r\ncontent-length: 15\r\n\r\n",
       "requestHeader": "GET http://app:8080/health HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nAccept: application/json\r\nX-S12-Case: S12-001\r\nConnection: close\r\n\r\n",
       "id": "1",
       "type": "1",
-      "timestamp": "1797272551229",
+      "timestamp": "1797275922123",
       "tags": [
         "JSON"
       ]
@@ -30,15 +30,15 @@
     },
     {
       "note": "",
-      "rtt": "13",
+      "rtt": "12",
       "responseBody": "openapi: 3.0.3\r\ninfo:\r\n  title: Стафф API\r\n  version: 0.1.0\r\nservers:\r\n- url: /\r\ntags:\r\n- name: Auth\r\n- name: Items\r\n- name: Students\r\n- name: Loans\r\n- name: Health\r\nsecurity:\r\n- SessionAuth: []\r\npaths:\r\n  /health: {$ref: common.yaml#/paths/health}\r\n  /api/v1/auth/login: {$ref: auth.yaml#/paths/login}\r\n  /api/v1/auth/logout: {$ref: auth.yaml#/paths/logout}\r\n  /api/v1/auth/me: {$ref: auth.yaml#/paths/me}\r\n  /api/v1/auth/csrf: {$ref: auth.yaml#/paths/csrf}\r\n  /api/v1/items: {$ref: items.yaml#/paths/collection}\r\n  /api/v1/items/{itemId}: {$ref: items.yaml#/paths/single}\r\n  /api/v1/students: {$ref: students.yaml#/paths/collection}\r\n  /api/v1/loans: {$ref: loans.yaml#/paths/collection}\r\n  /api/v1/loans/{loanId}: {$ref: loans.yaml#/paths/single}\r\n  /api/v1/loans/{loanId}/return: {$ref: loans.yaml#/paths/return}\r\ncomponents:\r\n  schemas:\r\n    Role: {$ref: auth.yaml#/schemas/Role}\r\n    LoginRequest: {$ref: auth.yaml#/schemas/LoginRequest}\r\n    UserResponse: {$ref: auth.yaml#/schemas/UserResponse}\r\n    CsrfTokenResponse: {$ref: auth.yaml#/schemas/CsrfTokenResponse}\r\n    ApiError: {$ref: common.yaml#/schemas/ApiError}\r\n    HealthResponse: {$ref: common.yaml#/schemas/HealthResponse}\r\n    CreateItemRequest: {$ref: items.yaml#/schemas/CreateItemRequest}\r\n    UpdateItemRequest: {$ref: items.yaml#/schemas/UpdateItemRequest}\r\n    ItemResponse: {$ref: items.yaml#/schemas/ItemResponse}\r\n    ItemPage: {$ref: items.yaml#/schemas/ItemPage}\r\n    LoanStatus: {$ref: loans.yaml#/schemas/LoanStatus}\r\n    CreateLoanRequest: {$ref: loans.yaml#/schemas/CreateLoanRequest}\r\n    ReturnLoanRequest: {$ref: loans.yaml#/schemas/ReturnLoanRequest}\r\n    LoanResponse: {$ref: loans.yaml#/schemas/LoanResponse}\r\n    LoanPage: {$ref: loans.yaml#/schemas/LoanPage}\r\n    StudentResponse: {$ref: students.yaml#/schemas/StudentResponse}\r\n    StudentPage: {$ref: students.yaml#/schemas/StudentPage}\r\n  securitySchemes:\r\n    SessionAuth: {$ref: common.yaml#/securitySchemes/SessionAuth}\r\n    CsrfProtection: {$ref: common.yaml#/securitySchemes/CsrfProtection}\r\n",
       "cookieParams": "",
       "requestBody": "",
-      "responseHeader": "HTTP/1.1 200\r\nLast-Modified: Mon, 14 Dec 2026 18:07:19 GMT\r\nAccept-Ranges: bytes\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/octet-stream\r\nContent-Length: 2046\r\nDate: Mon, 14 Dec 2026 18:22:31 GMT\r\nConnection: close\r\n\r\n",
+      "responseHeader": "HTTP/1.1 200\r\nLast-Modified: Mon, 14 Dec 2026 19:18:15 GMT\r\nAccept-Ranges: bytes\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'\r\nContent-Type: application/octet-stream\r\nContent-Length: 2046\r\nDate: Mon, 14 Dec 2026 19:18:42 GMT\r\nConnection: close\r\n\r\n",
       "requestHeader": "GET http://app:8080/openapi/openapi.yaml HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nAccept: application/json\r\nX-S12-Case: S12-002\r\nConnection: close\r\n\r\n",
       "id": "3",
       "type": "1",
-      "timestamp": "1797272551259",
+      "timestamp": "1797275922155",
       "tags": []
     },
     {
@@ -56,15 +56,15 @@
     },
     {
       "note": "",
-      "rtt": "4",
-      "responseBody": "<!doctype html>\r\n<html lang=\"ru\">\r\n<head>\r\n  <meta charset=\"utf-8\">\r\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n  <title>Стафф — Swagger UI</title>\r\n  <link rel=\"stylesheet\" href=\"../webjars/swagger-ui/5.36.0/swagger-ui.css\">\r\n  <style>\r\n    body { margin: 0; background: #fafafa; }\r\n    .staff-help { max-width: 1460px; margin: 0 auto; padding: 18px 20px 0; font: 15px/1.5 sans-serif; color: #3b4151; }\r\n    .staff-help p { margin: 0 0 8px; }\r\n  </style>\r\n</head>\r\n<body>\r\n  <div class=\"staff-help\">\r\n    <p><strong>Стафф API</strong></p>\r\n    <p>Для начала выполните вход в разделе Auth: POST /api/v1/auth/login.\r\n      Сессия сохраняется в браузере, CSRF для изменяющих запросов подставляется автоматически.</p>\r\n    <p>Лимит входа: пять попыток за 60 секунд для одного логина, включая успешные.\r\n      При ответе 429 дождитесь времени, указанного в Retry-After.</p>\r\n  </div>\r\n  <div id=\"swagger-ui\"></div>\r\n  <script src=\"../webjars/swagger-ui/5.36.0/swagger-ui-bundle.js\"></script>\r\n  <script src=\"../webjars/swagger-ui/5.36.0/swagger-ui-standalone-preset.js\"></script>\r\n  <script src=\"./swagger-initializer.js\"></script>\r\n</body>\r\n</html>\r\n",
+      "rtt": "3",
+      "responseBody": "<!doctype html>\r\n<html lang=\"ru\">\r\n<head>\r\n  <meta charset=\"utf-8\">\r\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n  <title>Стафф — Swagger UI</title>\r\n  <link rel=\"stylesheet\" href=\"../webjars/swagger-ui/5.36.0/swagger-ui.css\">\r\n  <link rel=\"stylesheet\" href=\"./staff.css\">\r\n</head>\r\n<body>\r\n  <div class=\"staff-help\">\r\n    <p><strong>Стафф API</strong></p>\r\n    <p>Для начала выполните вход в разделе Auth: POST /api/v1/auth/login.\r\n      Сессия сохраняется в браузере, CSRF для изменяющих запросов подставляется автоматически.</p>\r\n    <p>Лимит входа: пять попыток за 60 секунд для одного логина, включая успешные.\r\n      При ответе 429 дождитесь времени, указанного в Retry-After.</p>\r\n  </div>\r\n  <div id=\"swagger-ui\"></div>\r\n  <script src=\"../webjars/swagger-ui/5.36.0/swagger-ui-bundle.js\"></script>\r\n  <script src=\"../webjars/swagger-ui/5.36.0/swagger-ui-standalone-preset.js\"></script>\r\n  <script src=\"./swagger-initializer.js\"></script>\r\n</body>\r\n</html>\r\n",
       "cookieParams": "",
       "requestBody": "",
-      "responseHeader": "HTTP/1.1 200\r\nLast-Modified: Mon, 14 Dec 2026 18:07:19 GMT\r\nAccept-Ranges: bytes\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: text/html\r\nContent-Length: 1386\r\nDate: Mon, 14 Dec 2026 18:22:31 GMT\r\nConnection: close\r\n\r\n",
+      "responseHeader": "HTTP/1.1 200\r\nLast-Modified: Mon, 14 Dec 2026 19:18:15 GMT\r\nAccept-Ranges: bytes\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'\r\nContent-Type: text/html\r\nContent-Length: 1202\r\nDate: Mon, 14 Dec 2026 19:18:42 GMT\r\nConnection: close\r\n\r\n",
       "requestHeader": "GET http://app:8080/swagger-ui/index.html HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nAccept: application/json\r\nX-S12-Case: S12-003\r\nConnection: close\r\n\r\n",
       "id": "5",
       "type": "1",
-      "timestamp": "1797272551279",
+      "timestamp": "1797275922174",
       "tags": [
         "Script"
       ]
@@ -84,15 +84,15 @@
     },
     {
       "note": "",
-      "rtt": "22",
+      "rtt": "20",
       "responseBody": "{\"token\":\"<redacted>\",\"headerName\":\"X-CSRF-TOKEN\"}",
       "cookieParams": "JSESSIONID=<redacted>; Path=/; HttpOnly; SameSite=Lax",
       "requestBody": "",
-      "responseHeader": "HTTP/1.1 200\r\nSet-Cookie: JSESSIONID=<redacted>; Path=/; HttpOnly; SameSite=Lax\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 18:22:31 GMT\r\nConnection: close\r\ncontent-length: 136\r\n\r\n",
+      "responseHeader": "HTTP/1.1 200\r\nSet-Cookie: JSESSIONID=<redacted>; Path=/; HttpOnly; SameSite=Lax\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'\r\nContent-Type: application/json\r\nDate: Mon, 14 Dec 2026 19:18:42 GMT\r\nConnection: close\r\ncontent-length: 136\r\n\r\n",
       "requestHeader": "GET http://app:8080/api/v1/auth/csrf HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nAccept: application/json\r\nX-S12-Case: S12-004\r\nConnection: close\r\n\r\n",
       "id": "7",
       "type": "1",
-      "timestamp": "1797272551290",
+      "timestamp": "1797275922183",
       "tags": [
         "JSON",
         "SetCookie"
@@ -139,30 +139,30 @@
     },
     {
       "note": "",
-      "rtt": "13",
+      "rtt": "14",
       "responseBody": "{\"code\":\"UNAUTHORIZED\",\"message\":\"Требуется вход\"}",
       "cookieParams": "JSESSIONID=<redacted>",
       "requestBody": "",
-      "responseHeader": "HTTP/1.1 401\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 63\r\nDate: Mon, 14 Dec 2026 18:22:31 GMT\r\nConnection: close\r\n\r\n",
+      "responseHeader": "HTTP/1.1 401\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 63\r\nDate: Mon, 14 Dec 2026 19:18:42 GMT\r\nConnection: close\r\n\r\n",
       "requestHeader": "GET http://app:8080/api/v1/auth/me HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-005\r\nConnection: close\r\n\r\n",
       "id": "11",
       "type": "1",
-      "timestamp": "1797272551324",
+      "timestamp": "1797275922217",
       "tags": [
         "JSON"
       ]
     },
     {
       "note": "",
-      "rtt": "3",
+      "rtt": "2",
       "responseBody": "{\"code\":\"UNAUTHORIZED\",\"message\":\"Требуется вход\"}",
       "cookieParams": "JSESSIONID=<redacted>",
       "requestBody": "",
-      "responseHeader": "HTTP/1.1 401\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 63\r\nDate: Mon, 14 Dec 2026 18:22:31 GMT\r\nConnection: close\r\n\r\n",
+      "responseHeader": "HTTP/1.1 401\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 63\r\nDate: Mon, 14 Dec 2026 19:18:42 GMT\r\nConnection: close\r\n\r\n",
       "requestHeader": "GET http://app:8080/api/v1/items HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-006\r\nConnection: close\r\n\r\n",
       "id": "12",
       "type": "1",
-      "timestamp": "1797272551346",
+      "timestamp": "1797275922237",
       "tags": [
         "JSON"
       ]
@@ -173,11 +173,11 @@
       "responseBody": "{\"code\":\"UNAUTHORIZED\",\"message\":\"Требуется вход\"}",
       "cookieParams": "JSESSIONID=<redacted>",
       "requestBody": "",
-      "responseHeader": "HTTP/1.1 401\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 63\r\nDate: Mon, 14 Dec 2026 18:22:31 GMT\r\nConnection: close\r\n\r\n",
-      "requestHeader": "GET http://app:8080/api/v1/items/03ce7e8a-d821-404f-8485-f6afff2e4795 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-007\r\nConnection: close\r\n\r\n",
+      "responseHeader": "HTTP/1.1 401\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 63\r\nDate: Mon, 14 Dec 2026 19:18:42 GMT\r\nConnection: close\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/items/d7d1e437-38e1-4b78-9c9d-33f47c32d63f HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-007\r\nConnection: close\r\n\r\n",
       "id": "13",
       "type": "1",
-      "timestamp": "1797272551356",
+      "timestamp": "1797275922244",
       "tags": [
         "JSON"
       ]
@@ -201,26 +201,26 @@
       "responseBody": "{\"code\":\"UNAUTHORIZED\",\"message\":\"Требуется вход\"}",
       "cookieParams": "JSESSIONID=<redacted>",
       "requestBody": "",
-      "responseHeader": "HTTP/1.1 401\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 63\r\nDate: Mon, 14 Dec 2026 18:22:31 GMT\r\nConnection: close\r\n\r\n",
+      "responseHeader": "HTTP/1.1 401\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 63\r\nDate: Mon, 14 Dec 2026 19:18:42 GMT\r\nConnection: close\r\n\r\n",
       "requestHeader": "GET http://app:8080/api/v1/loans HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-008\r\nConnection: close\r\n\r\n",
       "id": "15",
       "type": "1",
-      "timestamp": "1797272551364",
+      "timestamp": "1797275922251",
       "tags": [
         "JSON"
       ]
     },
     {
       "note": "",
-      "rtt": "3",
+      "rtt": "2",
       "responseBody": "{\"code\":\"UNAUTHORIZED\",\"message\":\"Требуется вход\"}",
       "cookieParams": "JSESSIONID=<redacted>",
       "requestBody": "",
-      "responseHeader": "HTTP/1.1 401\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 63\r\nDate: Mon, 14 Dec 2026 18:22:31 GMT\r\nConnection: close\r\n\r\n",
-      "requestHeader": "GET http://app:8080/api/v1/loans/03ce7e8a-d821-404f-8485-f6afff2e4795 HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-009\r\nConnection: close\r\n\r\n",
+      "responseHeader": "HTTP/1.1 401\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 63\r\nDate: Mon, 14 Dec 2026 19:18:42 GMT\r\nConnection: close\r\n\r\n",
+      "requestHeader": "GET http://app:8080/api/v1/loans/d7d1e437-38e1-4b78-9c9d-33f47c32d63f HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-009\r\nConnection: close\r\n\r\n",
       "id": "16",
       "type": "1",
-      "timestamp": "1797272551370",
+      "timestamp": "1797275922257",
       "tags": [
         "JSON"
       ]
@@ -240,30 +240,30 @@
     },
     {
       "note": "",
-      "rtt": "3",
+      "rtt": "2",
       "responseBody": "{\"code\":\"UNAUTHORIZED\",\"message\":\"Требуется вход\"}",
       "cookieParams": "JSESSIONID=<redacted>",
       "requestBody": "",
-      "responseHeader": "HTTP/1.1 401\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 63\r\nDate: Mon, 14 Dec 2026 18:22:31 GMT\r\nConnection: close\r\n\r\n",
+      "responseHeader": "HTTP/1.1 401\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 63\r\nDate: Mon, 14 Dec 2026 19:18:42 GMT\r\nConnection: close\r\n\r\n",
       "requestHeader": "GET http://app:8080/api/v1/students HTTP/1.1\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-010\r\nConnection: close\r\n\r\n",
       "id": "18",
       "type": "1",
-      "timestamp": "1797272551378",
+      "timestamp": "1797275922263",
       "tags": [
         "JSON"
       ]
     },
     {
       "note": "",
-      "rtt": "3",
+      "rtt": "2",
       "responseBody": "{\"code\":\"UNAUTHORIZED\",\"message\":\"Требуется вход\"}",
       "cookieParams": "JSESSIONID=<redacted>",
       "requestBody": "{\"inventoryNumber\": \"S12-ANON\", \"name\": \"S12 test inventory\", \"conditionDescription\": \"S12 inspected condition\", \"issueAllowed\": true}",
-      "responseHeader": "HTTP/1.1 401\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 63\r\nDate: Mon, 14 Dec 2026 18:22:31 GMT\r\nConnection: close\r\n\r\n",
+      "responseHeader": "HTTP/1.1 401\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 63\r\nDate: Mon, 14 Dec 2026 19:18:42 GMT\r\nConnection: close\r\n\r\n",
       "requestHeader": "POST http://app:8080/api/v1/items HTTP/1.1\r\nContent-Length: 134\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-011\r\nContent-Type: application/json\r\nX-Csrf-Token: <redacted>\r\nConnection: close\r\n\r\n",
       "id": "19",
       "type": "1",
-      "timestamp": "1797272551385",
+      "timestamp": "1797275922269",
       "tags": [
         "JSON"
       ]
@@ -274,11 +274,11 @@
       "responseBody": "{\"code\":\"FORBIDDEN\",\"message\":\"Доступ запрещен\"}",
       "cookieParams": "JSESSIONID=<redacted>",
       "requestBody": "{\"login\": \"s12-user-a\", \"password\": \"<redacted>\"}",
-      "responseHeader": "HTTP/1.1 403\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 62\r\nDate: Mon, 14 Dec 2026 18:22:31 GMT\r\nConnection: close\r\n\r\n",
+      "responseHeader": "HTTP/1.1 403\r\nX-Content-Type-Options: nosniff\r\nX-XSS-Protection: 0\r\nCache-Control: no-cache, no-store, max-age=0, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nX-Frame-Options: DENY\r\nContent-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'\r\nContent-Type: application/json;charset=UTF-8\r\nContent-Length: 62\r\nDate: Mon, 14 Dec 2026 19:18:42 GMT\r\nConnection: close\r\n\r\n",
       "requestHeader": "POST http://app:8080/api/v1/auth/login HTTP/1.1\r\nContent-Length: 103\r\nHost: app:8080\r\nUser-Agent: Python-urllib/3.11\r\nCookie: JSESSIONID=<redacted>\r\nAccept: application/json\r\nX-S12-Case: S12-012\r\nContent-Type: application/json\r\nConnection: close\r\n\r\n",
       "id": "20",
       "type": "1",
-      "timestamp": "1797272551393",
+      "timestamp": "1797275922275",
       "tags": [
         "JSON"
       ]

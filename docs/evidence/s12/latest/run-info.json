@@ -1,49 +1,13 @@
 {
-  "startedUtc": "2026-12-14T18:22:13.8790261Z",
+  "startedUtc": "2026-12-14T19:17:46.8457559Z",
   "completed": true,
-  "gitCommit": "6aec29c78ebf8dd326f7dc92a758c3074ef60209",
-  "gitStatusBefore": [
-    "AM .gitattributes",
-    "M  AI_USAGE.md",
-    "M  CONTRIBUTIONS.md",
-    "M  README.md",
-    "A  docs/dast.md",
-    "A  docs/evidence/s12/20261214t181527-0b6322/actors.json",
-    "A  docs/evidence/s12/20261214t181527-0b6322/anon-alerts.json",
-    "A  docs/evidence/s12/20261214t181527-0b6322/anon-config.json",
-    "A  docs/evidence/s12/20261214t181527-0b6322/anon-messages.json",
-    "A  docs/evidence/s12/20261214t181527-0b6322/anon-queue.json",
-    "A  docs/evidence/s12/20261214t181527-0b6322/assertions.json",
-    "A  docs/evidence/s12/20261214t181527-0b6322/auth-alerts.json",
-    "A  docs/evidence/s12/20261214t181527-0b6322/auth-config.json",
-    "A  docs/evidence/s12/20261214t181527-0b6322/auth-messages.json",
-    "A  docs/evidence/s12/20261214t181527-0b6322/auth-queue.json",
-    "A  docs/evidence/s12/20261214t181527-0b6322/build.txt",
-    "A  docs/evidence/s12/20261214t181527-0b6322/cleanup.txt",
-    "A  docs/evidence/s12/20261214t181527-0b6322/confirm-swagger-headers.txt",
-    "A  docs/evidence/s12/20261214t181527-0b6322/driver.txt",
-    "A  docs/evidence/s12/20261214t181527-0b6322/fixtures.json",
-    "A  docs/evidence/s12/20261214t181527-0b6322/http-cases.json",
-    "A  docs/evidence/s12/20261214t181527-0b6322/result.json",
-    "A  docs/evidence/s12/20261214t181527-0b6322/run-info.json",
-    "A  docs/evidence/s12/20261214t181527-0b6322/seed.txt",
-    "A  docs/evidence/s12/20261214t181527-0b6322/sha256.json",
-    "A  docs/evidence/s12/20261214t181527-0b6322/source-manifest.json",
-    "A  docs/evidence/s12/20261214t181527-0b6322/start-zap.txt",
-    "A  docs/evidence/s12/20261214t181527-0b6322/start.txt",
-    "A  docs/evidence/s12/20261214t181527-0b6322/zap-info.json",
-    "A  docs/evidence/s12/app-image-build.txt",
-    "M  docs/findings-register.md",
-    "A  staff/dast/SeedAccounts.java",
-    "A  staff/dast/compose.yaml",
-    "A  staff/dast/run.ps1",
-    "AM staff/dast/scan.py"
-  ],
-  "project": "staff-s12-20261214t182213-13731f",
+  "gitCommit": "53b4ab40e3d460cf5cb5a515a3aaa3b95f0395dd",
+  "gitStatusBefore": [],
+  "project": "staff-s12-20261214t191746-5dc91a",
   "target": "http://app:8080",
   "stand": "fresh isolated internal network and disposable PostgreSQL volume; no host ports published",
   "mode": "ZAP safe mode; controlled HTTP requests and passive analysis; no active scan, spider or fuzzing",
-  "sourceImageProvided": true,
+  "sourceImageProvided": false,
   "dockerVersion": {
     "Client": {
       "Version": "29.7.2",
@@ -112,13 +76,12 @@
     }
   },
   "composeVersion": "5.3.1",
-  "requestedImageId": "sha256:9b8ac988f980fd98863b0062c1ab7f36a91ba846c611742006436418ad67ed89",
   "containers": {
     "app": {
-      "imageReference": "staff-s12:6aec29c78ebf-20261214t181412-cc74c8",
-      "imageId": "sha256:9b8ac988f980fd98863b0062c1ab7f36a91ba846c611742006436418ad67ed89",
+      "imageReference": "staff-s12:53b4ab40e3d4-20261214t191746-5dc91a",
+      "imageId": "sha256:b940bb160a7cdf23d8eea5c4c031c6409c071bd6eadc195fded59e55f3d7a70a",
       "repoDigests": [
-        "staff-s12@sha256:9b8ac988f980fd98863b0062c1ab7f36a91ba846c611742006436418ad67ed89"
+        "staff-s12@sha256:b940bb160a7cdf23d8eea5c4c031c6409c071bd6eadc195fded59e55f3d7a70a"
       ],
       "platform": "linux/amd64",
       "ports": {
@@ -150,26 +113,27 @@
     }
   },
   "network": {
-    "name": "staff-s12-20261214t182213-13731f_dast",
+    "name": "staff-s12-20261214t191746-5dc91a_dast",
     "internal": true
   },
   "sourceUnchangedAtEnd": true,
-  "finishedUtc": "2026-12-14T18:22:46.1881072Z",
+  "finishedUtc": "2026-12-14T19:19:25.9218969Z",
   "steps": [
     {
       "step": "build",
       "arguments": [
         "compose",
         "--project-name",
-        "staff-s12-20261214t182213-13731f",
+        "staff-s12-20261214t191746-5dc91a",
         "--project-directory",
         "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast",
         "-f",
         "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast\\compose.yaml",
         "build",
+        "app",
         "seed"
       ],
-      "startedUtc": "2026-12-14T18:22:14.1961718Z",
+      "startedUtc": "2026-12-14T19:17:47.1115049Z",
       "exitCode": 0
     },
     {
@@ -177,7 +141,7 @@
       "arguments": [
         "compose",
         "--project-name",
-        "staff-s12-20261214t182213-13731f",
+        "staff-s12-20261214t191746-5dc91a",
         "--project-directory",
         "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast",
         "-f",
@@ -188,7 +152,7 @@
         "--no-build",
         "app"
       ],
-      "startedUtc": "2026-12-14T18:22:15.9436883Z",
+      "startedUtc": "2026-12-14T19:18:24.6465186Z",
       "exitCode": 0
     },
     {
@@ -196,7 +160,7 @@
       "arguments": [
         "compose",
         "--project-name",
-        "staff-s12-20261214t182213-13731f",
+        "staff-s12-20261214t191746-5dc91a",
         "--project-directory",
         "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast",
         "-f",
@@ -206,7 +170,7 @@
         "--no-deps",
         "seed"
       ],
-      "startedUtc": "2026-12-14T18:22:23.4874070Z",
+      "startedUtc": "2026-12-14T19:18:34.2585482Z",
       "exitCode": 0
     },
     {
@@ -214,7 +178,7 @@
       "arguments": [
         "compose",
         "--project-name",
-        "staff-s12-20261214t182213-13731f",
+        "staff-s12-20261214t191746-5dc91a",
         "--project-directory",
         "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast",
         "-f",
@@ -224,7 +188,7 @@
         "--quiet-pull",
         "zap"
       ],
-      "startedUtc": "2026-12-14T18:22:24.9866256Z",
+      "startedUtc": "2026-12-14T19:18:35.9083314Z",
       "exitCode": 0
     },
     {
@@ -232,7 +196,7 @@
       "arguments": [
         "compose",
         "--project-name",
-        "staff-s12-20261214t182213-13731f",
+        "staff-s12-20261214t191746-5dc91a",
         "--project-directory",
         "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast",
         "-f",
@@ -242,7 +206,25 @@
         "--no-deps",
         "driver"
       ],
-      "startedUtc": "2026-12-14T18:22:26.2416308Z",
+      "startedUtc": "2026-12-14T19:18:37.1475696Z",
+      "exitCode": 0
+    },
+    {
+      "step": "browser",
+      "arguments": [
+        "compose",
+        "--project-name",
+        "staff-s12-20261214t191746-5dc91a",
+        "--project-directory",
+        "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast",
+        "-f",
+        "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast\\compose.yaml",
+        "run",
+        "--rm",
+        "--no-deps",
+        "browser"
+      ],
+      "startedUtc": "2026-12-14T19:18:56.2123643Z",
       "exitCode": 0
     },
     {
@@ -250,7 +232,7 @@
       "arguments": [
         "compose",
         "--project-name",
-        "staff-s12-20261214t182213-13731f",
+        "staff-s12-20261214t191746-5dc91a",
         "--project-directory",
         "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast",
         "-f",
@@ -268,7 +250,7 @@
         "/dev/null",
         "http://127.0.0.1:8080/swagger-ui/index.html"
       ],
-      "startedUtc": "2026-12-14T18:22:45.0815323Z",
+      "startedUtc": "2026-12-14T19:19:24.7987599Z",
       "exitCode": 0
     },
     {
@@ -276,7 +258,7 @@
       "arguments": [
         "compose",
         "--project-name",
-        "staff-s12-20261214t182213-13731f",
+        "staff-s12-20261214t191746-5dc91a",
         "--project-directory",
         "D:\\University\\RBPO\\OOO-Shmyandeks\\staff\\dast",
         "-f",
@@ -286,7 +268,7 @@
         "--timeout",
         "10"
       ],
-      "startedUtc": "2026-12-14T18:22:45.2807098Z",
+      "startedUtc": "2026-12-14T19:19:25.0055296Z",
       "exitCode": 0
     }
   ]

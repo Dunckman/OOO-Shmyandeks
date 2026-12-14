@@ -39,12 +39,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:31 GMT"
+        "Mon, 14 Dec 2026 19:18:42 GMT"
       ],
       [
         "Connection",
@@ -76,7 +80,7 @@
     "responseHeaders": [
       [
         "Last-Modified",
-        "Mon, 14 Dec 2026 18:07:19 GMT"
+        "Mon, 14 Dec 2026 19:18:15 GMT"
       ],
       [
         "Accept-Ranges",
@@ -107,6 +111,10 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/octet-stream"
       ],
@@ -116,7 +124,7 @@
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:31 GMT"
+        "Mon, 14 Dec 2026 19:18:42 GMT"
       ],
       [
         "Connection",
@@ -142,7 +150,7 @@
     "responseHeaders": [
       [
         "Last-Modified",
-        "Mon, 14 Dec 2026 18:07:19 GMT"
+        "Mon, 14 Dec 2026 19:18:15 GMT"
       ],
       [
         "Accept-Ranges",
@@ -173,23 +181,27 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "text/html"
       ],
       [
         "Content-Length",
-        "1386"
+        "1202"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:31 GMT"
+        "Mon, 14 Dec 2026 19:18:42 GMT"
       ],
       [
         "Connection",
         "close"
       ]
     ],
-    "responseBody": "<!doctype html>\r\n<html lang=\"ru\">\r\n<head>\r\n  <meta charset=\"utf-8\">\r\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n  <title>Стафф — Swagger UI</title>\r\n  <link rel=\"stylesheet\" href=\"../webjars/swagger-ui/5.36.0/swagger-ui.css\">\r\n  <style>\r\n    body { margin: 0; background: #fafafa; }\r\n    .staff-help { max-width: 1460px; margin: 0 auto; padding: 18px 20px 0; font: 15px/1.5 sans-serif; color: #3b4151; }\r\n    .staff-help p { margin: 0 0 8px; }\r\n  </style>\r\n</head>\r\n<body>\r\n  <div class=\"staff-help\">\r\n    <p><strong>Стафф API</strong></p>\r\n    <p>Для начала выполните вход в разделе Auth: POST /api/v1/auth/login.\r\n      Сессия сохраняется в браузере, CSRF для изменяющих запросов подставляется автоматически.</p>\r\n    <p>Лимит входа: пять попыток за 60 секунд для одного логина, включая успешные.\r\n      При ответе 429 дождитесь времени, указанного в Retry-After.</p>\r\n  </div>\r\n  <div id=\"swagger-ui\"></div>\r\n  <script src=\"../webjars/swagger-ui/5.36.0/swagger-ui-bundle.js\"></script>\r\n  <script src=\"../webjars/swagger-ui/5.36.0/swagger-ui-standalone-preset.js\"></script>\r\n  <script src=\"./swagger-initializer.js\"></script>\r\n</body>\r\n</html>\r\n"
+    "responseBody": "<!doctype html>\r\n<html lang=\"ru\">\r\n<head>\r\n  <meta charset=\"utf-8\">\r\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n  <title>Стафф — Swagger UI</title>\r\n  <link rel=\"stylesheet\" href=\"../webjars/swagger-ui/5.36.0/swagger-ui.css\">\r\n  <link rel=\"stylesheet\" href=\"./staff.css\">\r\n</head>\r\n<body>\r\n  <div class=\"staff-help\">\r\n    <p><strong>Стафф API</strong></p>\r\n    <p>Для начала выполните вход в разделе Auth: POST /api/v1/auth/login.\r\n      Сессия сохраняется в браузере, CSRF для изменяющих запросов подставляется автоматически.</p>\r\n    <p>Лимит входа: пять попыток за 60 секунд для одного логина, включая успешные.\r\n      При ответе 429 дождитесь времени, указанного в Retry-After.</p>\r\n  </div>\r\n  <div id=\"swagger-ui\"></div>\r\n  <script src=\"../webjars/swagger-ui/5.36.0/swagger-ui-bundle.js\"></script>\r\n  <script src=\"../webjars/swagger-ui/5.36.0/swagger-ui-standalone-preset.js\"></script>\r\n  <script src=\"./swagger-initializer.js\"></script>\r\n</body>\r\n</html>\r\n"
   },
   {
     "id": "S12-004",
@@ -235,12 +247,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:31 GMT"
+        "Mon, 14 Dec 2026 19:18:42 GMT"
       ],
       [
         "Connection",
@@ -296,6 +312,10 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json;charset=UTF-8"
       ],
@@ -305,7 +325,7 @@
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:31 GMT"
+        "Mon, 14 Dec 2026 19:18:42 GMT"
       ],
       [
         "Connection",
@@ -357,6 +377,10 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json;charset=UTF-8"
       ],
@@ -366,7 +390,7 @@
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:31 GMT"
+        "Mon, 14 Dec 2026 19:18:42 GMT"
       ],
       [
         "Connection",
@@ -384,7 +408,7 @@
     "actor": "anonymous",
     "purpose": "Anonymous access denied",
     "method": "GET",
-    "url": "http://app:8080/api/v1/items/03ce7e8a-d821-404f-8485-f6afff2e4795",
+    "url": "http://app:8080/api/v1/items/d7d1e437-38e1-4b78-9c9d-33f47c32d63f",
     "expectedStatus": 401,
     "actualStatus": 401,
     "requestHeaders": {
@@ -418,6 +442,10 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json;charset=UTF-8"
       ],
@@ -427,7 +455,7 @@
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:31 GMT"
+        "Mon, 14 Dec 2026 19:18:42 GMT"
       ],
       [
         "Connection",
@@ -479,6 +507,10 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json;charset=UTF-8"
       ],
@@ -488,7 +520,7 @@
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:31 GMT"
+        "Mon, 14 Dec 2026 19:18:42 GMT"
       ],
       [
         "Connection",
@@ -506,7 +538,7 @@
     "actor": "anonymous",
     "purpose": "Anonymous access denied",
     "method": "GET",
-    "url": "http://app:8080/api/v1/loans/03ce7e8a-d821-404f-8485-f6afff2e4795",
+    "url": "http://app:8080/api/v1/loans/d7d1e437-38e1-4b78-9c9d-33f47c32d63f",
     "expectedStatus": 401,
     "actualStatus": 401,
     "requestHeaders": {
@@ -540,6 +572,10 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json;charset=UTF-8"
       ],
@@ -549,7 +585,7 @@
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:31 GMT"
+        "Mon, 14 Dec 2026 19:18:42 GMT"
       ],
       [
         "Connection",
@@ -601,6 +637,10 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json;charset=UTF-8"
       ],
@@ -610,7 +650,7 @@
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:31 GMT"
+        "Mon, 14 Dec 2026 19:18:42 GMT"
       ],
       [
         "Connection",
@@ -669,6 +709,10 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json;charset=UTF-8"
       ],
@@ -678,7 +722,7 @@
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:31 GMT"
+        "Mon, 14 Dec 2026 19:18:42 GMT"
       ],
       [
         "Connection",
@@ -734,6 +778,10 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json;charset=UTF-8"
       ],
@@ -743,7 +791,7 @@
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:31 GMT"
+        "Mon, 14 Dec 2026 19:18:42 GMT"
       ],
       [
         "Connection",
@@ -799,12 +847,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:37 GMT"
+        "Mon, 14 Dec 2026 19:18:48 GMT"
       ],
       [
         "Connection",
@@ -869,12 +921,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:37 GMT"
+        "Mon, 14 Dec 2026 19:18:48 GMT"
       ],
       [
         "Connection",
@@ -886,7 +942,7 @@
       ]
     ],
     "responseBody": {
-      "id": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
+      "id": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
       "login": "s12-staff",
       "role": "STAFF"
     }
@@ -931,12 +987,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:37 GMT"
+        "Mon, 14 Dec 2026 19:18:48 GMT"
       ],
       [
         "Connection",
@@ -992,12 +1052,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:37 GMT"
+        "Mon, 14 Dec 2026 19:18:48 GMT"
       ],
       [
         "Connection",
@@ -1009,7 +1073,7 @@
       ]
     ],
     "responseBody": {
-      "id": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
+      "id": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
       "login": "s12-staff",
       "role": "STAFF"
     }
@@ -1058,12 +1122,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:37 GMT"
+        "Mon, 14 Dec 2026 19:18:48 GMT"
       ],
       [
         "Connection",
@@ -1128,12 +1196,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:37 GMT"
+        "Mon, 14 Dec 2026 19:18:48 GMT"
       ],
       [
         "Connection",
@@ -1145,7 +1217,7 @@
       ]
     ],
     "responseBody": {
-      "id": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
+      "id": "ae703923-2bfa-4e39-8d83-1a0a6e688623",
       "login": "s12-user-a",
       "role": "USER"
     }
@@ -1190,12 +1262,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:37 GMT"
+        "Mon, 14 Dec 2026 19:18:48 GMT"
       ],
       [
         "Connection",
@@ -1251,12 +1327,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:37 GMT"
+        "Mon, 14 Dec 2026 19:18:48 GMT"
       ],
       [
         "Connection",
@@ -1268,7 +1348,7 @@
       ]
     ],
     "responseBody": {
-      "id": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
+      "id": "ae703923-2bfa-4e39-8d83-1a0a6e688623",
       "login": "s12-user-a",
       "role": "USER"
     }
@@ -1317,12 +1397,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:37 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -1387,12 +1471,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -1404,7 +1492,7 @@
       ]
     ],
     "responseBody": {
-      "id": "7cf205ba-c7c9-4229-9efb-1618be378b3a",
+      "id": "6f266ec2-4cdb-426a-b1fe-5efeb885df26",
       "login": "s12-user-b",
       "role": "USER"
     }
@@ -1449,12 +1537,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -1510,12 +1602,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -1527,7 +1623,7 @@
       ]
     ],
     "responseBody": {
-      "id": "7cf205ba-c7c9-4229-9efb-1618be378b3a",
+      "id": "6f266ec2-4cdb-426a-b1fe-5efeb885df26",
       "login": "s12-user-b",
       "role": "USER"
     }
@@ -1572,12 +1668,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -1591,11 +1691,11 @@
     "responseBody": {
       "content": [
         {
-          "id": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
+          "id": "ae703923-2bfa-4e39-8d83-1a0a6e688623",
           "login": "s12-user-a"
         },
         {
-          "id": "7cf205ba-c7c9-4229-9efb-1618be378b3a",
+          "id": "6f266ec2-4cdb-426a-b1fe-5efeb885df26",
           "login": "s12-user-b"
         }
       ],
@@ -1650,6 +1750,10 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json;charset=UTF-8"
       ],
@@ -1659,7 +1763,7 @@
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -1718,6 +1822,10 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json;charset=UTF-8"
       ],
@@ -1727,7 +1835,7 @@
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -1786,6 +1894,10 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json;charset=UTF-8"
       ],
@@ -1795,7 +1907,7 @@
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -1854,6 +1966,10 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json;charset=UTF-8"
       ],
@@ -1863,7 +1979,7 @@
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -1922,12 +2038,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -1939,7 +2059,7 @@
       ]
     ],
     "responseBody": {
-      "id": "64216042-e1e0-44a4-8471-03be203bb91f",
+      "id": "3a7230b7-a07d-4954-b45a-28ebcbef1161",
       "inventoryNumber": "S12-CSRF-CONTROL",
       "name": "S12 test inventory",
       "conditionDescription": "S12 inspected condition",
@@ -1995,12 +2115,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -2012,7 +2136,7 @@
       ]
     ],
     "responseBody": {
-      "id": "0a5ed3ba-49e0-4969-b8aa-c775c8050c98",
+      "id": "d7242b9c-f618-47ff-a26b-f93be74114cb",
       "inventoryNumber": "S12-A-ACTIVE",
       "name": "S12 test inventory",
       "conditionDescription": "S12 inspected condition",
@@ -2037,9 +2161,9 @@
       "X-CSRF-TOKEN": "<redacted>"
     },
     "requestBody": {
-      "itemId": "0a5ed3ba-49e0-4969-b8aa-c775c8050c98",
-      "borrowerId": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
-      "dueAt": "2026-12-15T18:22:38.160209+00:00",
+      "itemId": "d7242b9c-f618-47ff-a26b-f93be74114cb",
+      "borrowerId": "ae703923-2bfa-4e39-8d83-1a0a6e688623",
+      "dueAt": "2026-12-15T19:18:49.210801+00:00",
       "issuedCondition": "S12 issued snapshot"
     },
     "responseHeaders": [
@@ -2068,12 +2192,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -2085,12 +2213,12 @@
       ]
     ],
     "responseBody": {
-      "id": "9e71daf7-e2eb-4db5-a110-e997f3a2bff3",
-      "itemId": "0a5ed3ba-49e0-4969-b8aa-c775c8050c98",
-      "borrowerId": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
-      "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-      "issuedAt": "2026-12-14T21:22:38.197735+03:00",
-      "dueAt": "2026-12-15T21:22:38.160209+03:00",
+      "id": "60d34a20-cf1e-4981-a93e-4d52420d740b",
+      "itemId": "d7242b9c-f618-47ff-a26b-f93be74114cb",
+      "borrowerId": "ae703923-2bfa-4e39-8d83-1a0a6e688623",
+      "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+      "issuedAt": "2026-12-14T22:18:49.250525+03:00",
+      "dueAt": "2026-12-15T22:18:49.210801+03:00",
       "issuedCondition": "S12 issued snapshot",
       "status": "ACTIVE"
     }
@@ -2142,12 +2270,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -2159,7 +2291,7 @@
       ]
     ],
     "responseBody": {
-      "id": "d5a62ea1-754c-4a9b-b0d8-7bc119df2f0c",
+      "id": "ef918553-2408-4446-913d-4cc61eef63c0",
       "inventoryNumber": "S12-A-RETURNED",
       "name": "S12 test inventory",
       "conditionDescription": "S12 inspected condition",
@@ -2184,9 +2316,9 @@
       "X-CSRF-TOKEN": "<redacted>"
     },
     "requestBody": {
-      "itemId": "d5a62ea1-754c-4a9b-b0d8-7bc119df2f0c",
-      "borrowerId": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
-      "dueAt": "2026-12-15T18:22:38.222979+00:00",
+      "itemId": "ef918553-2408-4446-913d-4cc61eef63c0",
+      "borrowerId": "ae703923-2bfa-4e39-8d83-1a0a6e688623",
+      "dueAt": "2026-12-15T19:18:49.276783+00:00",
       "issuedCondition": "S12 issued snapshot"
     },
     "responseHeaders": [
@@ -2215,12 +2347,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -2232,12 +2368,12 @@
       ]
     ],
     "responseBody": {
-      "id": "fb75371d-6aec-4096-a4e2-411a6958cd07",
-      "itemId": "d5a62ea1-754c-4a9b-b0d8-7bc119df2f0c",
-      "borrowerId": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
-      "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-      "issuedAt": "2026-12-14T21:22:38.229802+03:00",
-      "dueAt": "2026-12-15T21:22:38.222979+03:00",
+      "id": "90febcba-6b13-4b11-a6e2-1038431901f3",
+      "itemId": "ef918553-2408-4446-913d-4cc61eef63c0",
+      "borrowerId": "ae703923-2bfa-4e39-8d83-1a0a6e688623",
+      "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+      "issuedAt": "2026-12-14T22:18:49.285498+03:00",
+      "dueAt": "2026-12-15T22:18:49.276783+03:00",
       "issuedCondition": "S12 issued snapshot",
       "status": "ACTIVE"
     }
@@ -2248,7 +2384,7 @@
     "actor": "STAFF",
     "purpose": "Prepare returned loan fixture",
     "method": "POST",
-    "url": "http://app:8080/api/v1/loans/fb75371d-6aec-4096-a4e2-411a6958cd07/return",
+    "url": "http://app:8080/api/v1/loans/90febcba-6b13-4b11-a6e2-1038431901f3/return",
     "expectedStatus": 200,
     "actualStatus": 200,
     "requestHeaders": {
@@ -2287,12 +2423,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -2304,16 +2444,16 @@
       ]
     ],
     "responseBody": {
-      "id": "fb75371d-6aec-4096-a4e2-411a6958cd07",
-      "itemId": "d5a62ea1-754c-4a9b-b0d8-7bc119df2f0c",
-      "borrowerId": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
-      "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-      "issuedAt": "2026-12-14T21:22:38.229802+03:00",
-      "dueAt": "2026-12-15T21:22:38.222979+03:00",
+      "id": "90febcba-6b13-4b11-a6e2-1038431901f3",
+      "itemId": "ef918553-2408-4446-913d-4cc61eef63c0",
+      "borrowerId": "ae703923-2bfa-4e39-8d83-1a0a6e688623",
+      "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+      "issuedAt": "2026-12-14T22:18:49.285498+03:00",
+      "dueAt": "2026-12-15T22:18:49.276783+03:00",
       "issuedCondition": "S12 issued snapshot",
       "status": "RETURNED",
-      "returnedAt": "2026-12-14T21:22:38.255853+03:00",
-      "returnedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
+      "returnedAt": "2026-12-14T22:18:49.314331+03:00",
+      "returnedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
       "returnedCondition": "S12 returned snapshot"
     }
   },
@@ -2364,12 +2504,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -2381,7 +2525,7 @@
       ]
     ],
     "responseBody": {
-      "id": "55233b02-0bb1-4547-a490-6a9884af41c1",
+      "id": "b2b887cf-be9f-42b0-9092-3ea592a7f35f",
       "inventoryNumber": "S12-B-ACTIVE",
       "name": "S12 test inventory",
       "conditionDescription": "S12 inspected condition",
@@ -2406,9 +2550,9 @@
       "X-CSRF-TOKEN": "<redacted>"
     },
     "requestBody": {
-      "itemId": "55233b02-0bb1-4547-a490-6a9884af41c1",
-      "borrowerId": "7cf205ba-c7c9-4229-9efb-1618be378b3a",
-      "dueAt": "2026-12-15T18:22:38.272803+00:00",
+      "itemId": "b2b887cf-be9f-42b0-9092-3ea592a7f35f",
+      "borrowerId": "6f266ec2-4cdb-426a-b1fe-5efeb885df26",
+      "dueAt": "2026-12-15T19:18:49.331114+00:00",
       "issuedCondition": "S12 issued snapshot"
     },
     "responseHeaders": [
@@ -2437,12 +2581,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -2454,12 +2602,12 @@
       ]
     ],
     "responseBody": {
-      "id": "7651da07-de70-4b20-9caf-afd05af2b8a3",
-      "itemId": "55233b02-0bb1-4547-a490-6a9884af41c1",
-      "borrowerId": "7cf205ba-c7c9-4229-9efb-1618be378b3a",
-      "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-      "issuedAt": "2026-12-14T21:22:38.280292+03:00",
-      "dueAt": "2026-12-15T21:22:38.272803+03:00",
+      "id": "f04e7125-afe3-4dec-9783-492eb5aa215f",
+      "itemId": "b2b887cf-be9f-42b0-9092-3ea592a7f35f",
+      "borrowerId": "6f266ec2-4cdb-426a-b1fe-5efeb885df26",
+      "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+      "issuedAt": "2026-12-14T22:18:49.340586+03:00",
+      "dueAt": "2026-12-15T22:18:49.331114+03:00",
       "issuedCondition": "S12 issued snapshot",
       "status": "ACTIVE"
     }
@@ -2511,12 +2659,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -2528,7 +2680,7 @@
       ]
     ],
     "responseBody": {
-      "id": "b590675c-acf3-4a4e-8eea-f38f4a041541",
+      "id": "57f00c40-042a-4123-b9d2-0d2a9f148677",
       "inventoryNumber": "S12-B-RETURNED",
       "name": "S12 test inventory",
       "conditionDescription": "S12 inspected condition",
@@ -2553,9 +2705,9 @@
       "X-CSRF-TOKEN": "<redacted>"
     },
     "requestBody": {
-      "itemId": "b590675c-acf3-4a4e-8eea-f38f4a041541",
-      "borrowerId": "7cf205ba-c7c9-4229-9efb-1618be378b3a",
-      "dueAt": "2026-12-15T18:22:38.292989+00:00",
+      "itemId": "57f00c40-042a-4123-b9d2-0d2a9f148677",
+      "borrowerId": "6f266ec2-4cdb-426a-b1fe-5efeb885df26",
+      "dueAt": "2026-12-15T19:18:49.355402+00:00",
       "issuedCondition": "S12 issued snapshot"
     },
     "responseHeaders": [
@@ -2584,12 +2736,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -2601,12 +2757,12 @@
       ]
     ],
     "responseBody": {
-      "id": "393de663-e9fd-4845-836b-2866b557ed22",
-      "itemId": "b590675c-acf3-4a4e-8eea-f38f4a041541",
-      "borrowerId": "7cf205ba-c7c9-4229-9efb-1618be378b3a",
-      "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-      "issuedAt": "2026-12-14T21:22:38.300714+03:00",
-      "dueAt": "2026-12-15T21:22:38.292989+03:00",
+      "id": "fb7954d7-a905-44d5-a2b8-7b05241d99bf",
+      "itemId": "57f00c40-042a-4123-b9d2-0d2a9f148677",
+      "borrowerId": "6f266ec2-4cdb-426a-b1fe-5efeb885df26",
+      "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+      "issuedAt": "2026-12-14T22:18:49.364761+03:00",
+      "dueAt": "2026-12-15T22:18:49.355402+03:00",
       "issuedCondition": "S12 issued snapshot",
       "status": "ACTIVE"
     }
@@ -2617,7 +2773,7 @@
     "actor": "STAFF",
     "purpose": "Prepare returned loan fixture",
     "method": "POST",
-    "url": "http://app:8080/api/v1/loans/393de663-e9fd-4845-836b-2866b557ed22/return",
+    "url": "http://app:8080/api/v1/loans/fb7954d7-a905-44d5-a2b8-7b05241d99bf/return",
     "expectedStatus": 200,
     "actualStatus": 200,
     "requestHeaders": {
@@ -2656,12 +2812,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -2673,16 +2833,16 @@
       ]
     ],
     "responseBody": {
-      "id": "393de663-e9fd-4845-836b-2866b557ed22",
-      "itemId": "b590675c-acf3-4a4e-8eea-f38f4a041541",
-      "borrowerId": "7cf205ba-c7c9-4229-9efb-1618be378b3a",
-      "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-      "issuedAt": "2026-12-14T21:22:38.300714+03:00",
-      "dueAt": "2026-12-15T21:22:38.292989+03:00",
+      "id": "fb7954d7-a905-44d5-a2b8-7b05241d99bf",
+      "itemId": "57f00c40-042a-4123-b9d2-0d2a9f148677",
+      "borrowerId": "6f266ec2-4cdb-426a-b1fe-5efeb885df26",
+      "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+      "issuedAt": "2026-12-14T22:18:49.364761+03:00",
+      "dueAt": "2026-12-15T22:18:49.355402+03:00",
       "issuedCondition": "S12 issued snapshot",
       "status": "RETURNED",
-      "returnedAt": "2026-12-14T21:22:38.312218+03:00",
-      "returnedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
+      "returnedAt": "2026-12-14T22:18:49.378469+03:00",
+      "returnedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
       "returnedCondition": "S12 returned snapshot"
     }
   },
@@ -2733,12 +2893,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -2750,7 +2914,7 @@
       ]
     ],
     "responseBody": {
-      "id": "941b925c-69ab-4a6a-b416-777645b719f4",
+      "id": "40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
       "inventoryNumber": "S12-WORK",
       "name": "S12 test inventory",
       "conditionDescription": "S12 inspected condition",
@@ -2799,12 +2963,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -2818,7 +2986,7 @@
     "responseBody": {
       "content": [
         {
-          "id": "0a5ed3ba-49e0-4969-b8aa-c775c8050c98",
+          "id": "d7242b9c-f618-47ff-a26b-f93be74114cb",
           "inventoryNumber": "S12-A-ACTIVE",
           "name": "S12 test inventory",
           "conditionDescription": "S12 inspected condition",
@@ -2827,7 +2995,7 @@
           "available": false
         },
         {
-          "id": "d5a62ea1-754c-4a9b-b0d8-7bc119df2f0c",
+          "id": "ef918553-2408-4446-913d-4cc61eef63c0",
           "inventoryNumber": "S12-A-RETURNED",
           "name": "S12 test inventory",
           "conditionDescription": "S12 returned snapshot",
@@ -2836,7 +3004,7 @@
           "available": true
         },
         {
-          "id": "55233b02-0bb1-4547-a490-6a9884af41c1",
+          "id": "b2b887cf-be9f-42b0-9092-3ea592a7f35f",
           "inventoryNumber": "S12-B-ACTIVE",
           "name": "S12 test inventory",
           "conditionDescription": "S12 inspected condition",
@@ -2845,7 +3013,7 @@
           "available": false
         },
         {
-          "id": "b590675c-acf3-4a4e-8eea-f38f4a041541",
+          "id": "57f00c40-042a-4123-b9d2-0d2a9f148677",
           "inventoryNumber": "S12-B-RETURNED",
           "name": "S12 test inventory",
           "conditionDescription": "S12 returned snapshot",
@@ -2854,7 +3022,7 @@
           "available": true
         },
         {
-          "id": "64216042-e1e0-44a4-8471-03be203bb91f",
+          "id": "3a7230b7-a07d-4954-b45a-28ebcbef1161",
           "inventoryNumber": "S12-CSRF-CONTROL",
           "name": "S12 test inventory",
           "conditionDescription": "S12 inspected condition",
@@ -2863,7 +3031,7 @@
           "available": true
         },
         {
-          "id": "941b925c-69ab-4a6a-b416-777645b719f4",
+          "id": "40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
           "inventoryNumber": "S12-WORK",
           "name": "S12 test inventory",
           "conditionDescription": "S12 inspected condition",
@@ -2883,7 +3051,7 @@
     "actor": "USER A",
     "purpose": "Authenticated item detail",
     "method": "GET",
-    "url": "http://app:8080/api/v1/items/941b925c-69ab-4a6a-b416-777645b719f4",
+    "url": "http://app:8080/api/v1/items/40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
     "expectedStatus": 200,
     "actualStatus": 200,
     "requestHeaders": {
@@ -2917,12 +3085,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -2934,7 +3106,7 @@
       ]
     ],
     "responseBody": {
-      "id": "941b925c-69ab-4a6a-b416-777645b719f4",
+      "id": "40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
       "inventoryNumber": "S12-WORK",
       "name": "S12 test inventory",
       "conditionDescription": "S12 inspected condition",
@@ -2949,7 +3121,7 @@
     "actor": "USER A",
     "purpose": "Own loan detail",
     "method": "GET",
-    "url": "http://app:8080/api/v1/loans/9e71daf7-e2eb-4db5-a110-e997f3a2bff3",
+    "url": "http://app:8080/api/v1/loans/60d34a20-cf1e-4981-a93e-4d52420d740b",
     "expectedStatus": 200,
     "actualStatus": 200,
     "requestHeaders": {
@@ -2983,12 +3155,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -3000,12 +3176,12 @@
       ]
     ],
     "responseBody": {
-      "id": "9e71daf7-e2eb-4db5-a110-e997f3a2bff3",
-      "itemId": "0a5ed3ba-49e0-4969-b8aa-c775c8050c98",
-      "borrowerId": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
-      "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-      "issuedAt": "2026-12-14T21:22:38.197735+03:00",
-      "dueAt": "2026-12-15T21:22:38.160209+03:00",
+      "id": "60d34a20-cf1e-4981-a93e-4d52420d740b",
+      "itemId": "d7242b9c-f618-47ff-a26b-f93be74114cb",
+      "borrowerId": "ae703923-2bfa-4e39-8d83-1a0a6e688623",
+      "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+      "issuedAt": "2026-12-14T22:18:49.250525+03:00",
+      "dueAt": "2026-12-15T22:18:49.210801+03:00",
       "issuedCondition": "S12 issued snapshot",
       "status": "ACTIVE"
     }
@@ -3016,7 +3192,7 @@
     "actor": "USER A",
     "purpose": "Own loan detail",
     "method": "GET",
-    "url": "http://app:8080/api/v1/loans/fb75371d-6aec-4096-a4e2-411a6958cd07",
+    "url": "http://app:8080/api/v1/loans/90febcba-6b13-4b11-a6e2-1038431901f3",
     "expectedStatus": 200,
     "actualStatus": 200,
     "requestHeaders": {
@@ -3050,12 +3226,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -3067,16 +3247,16 @@
       ]
     ],
     "responseBody": {
-      "id": "fb75371d-6aec-4096-a4e2-411a6958cd07",
-      "itemId": "d5a62ea1-754c-4a9b-b0d8-7bc119df2f0c",
-      "borrowerId": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
-      "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-      "issuedAt": "2026-12-14T21:22:38.229802+03:00",
-      "dueAt": "2026-12-15T21:22:38.222979+03:00",
+      "id": "90febcba-6b13-4b11-a6e2-1038431901f3",
+      "itemId": "ef918553-2408-4446-913d-4cc61eef63c0",
+      "borrowerId": "ae703923-2bfa-4e39-8d83-1a0a6e688623",
+      "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+      "issuedAt": "2026-12-14T22:18:49.285498+03:00",
+      "dueAt": "2026-12-15T22:18:49.276783+03:00",
       "issuedCondition": "S12 issued snapshot",
       "status": "RETURNED",
-      "returnedAt": "2026-12-14T21:22:38.255853+03:00",
-      "returnedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
+      "returnedAt": "2026-12-14T22:18:49.314331+03:00",
+      "returnedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
       "returnedCondition": "S12 returned snapshot"
     }
   },
@@ -3120,12 +3300,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -3139,7 +3323,7 @@
     "responseBody": {
       "content": [
         {
-          "id": "0a5ed3ba-49e0-4969-b8aa-c775c8050c98",
+          "id": "d7242b9c-f618-47ff-a26b-f93be74114cb",
           "inventoryNumber": "S12-A-ACTIVE",
           "name": "S12 test inventory",
           "conditionDescription": "S12 inspected condition",
@@ -3148,7 +3332,7 @@
           "available": false
         },
         {
-          "id": "d5a62ea1-754c-4a9b-b0d8-7bc119df2f0c",
+          "id": "ef918553-2408-4446-913d-4cc61eef63c0",
           "inventoryNumber": "S12-A-RETURNED",
           "name": "S12 test inventory",
           "conditionDescription": "S12 returned snapshot",
@@ -3157,7 +3341,7 @@
           "available": true
         },
         {
-          "id": "55233b02-0bb1-4547-a490-6a9884af41c1",
+          "id": "b2b887cf-be9f-42b0-9092-3ea592a7f35f",
           "inventoryNumber": "S12-B-ACTIVE",
           "name": "S12 test inventory",
           "conditionDescription": "S12 inspected condition",
@@ -3166,7 +3350,7 @@
           "available": false
         },
         {
-          "id": "b590675c-acf3-4a4e-8eea-f38f4a041541",
+          "id": "57f00c40-042a-4123-b9d2-0d2a9f148677",
           "inventoryNumber": "S12-B-RETURNED",
           "name": "S12 test inventory",
           "conditionDescription": "S12 returned snapshot",
@@ -3175,7 +3359,7 @@
           "available": true
         },
         {
-          "id": "64216042-e1e0-44a4-8471-03be203bb91f",
+          "id": "3a7230b7-a07d-4954-b45a-28ebcbef1161",
           "inventoryNumber": "S12-CSRF-CONTROL",
           "name": "S12 test inventory",
           "conditionDescription": "S12 inspected condition",
@@ -3184,7 +3368,7 @@
           "available": true
         },
         {
-          "id": "941b925c-69ab-4a6a-b416-777645b719f4",
+          "id": "40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
           "inventoryNumber": "S12-WORK",
           "name": "S12 test inventory",
           "conditionDescription": "S12 inspected condition",
@@ -3204,7 +3388,7 @@
     "actor": "USER B",
     "purpose": "Authenticated item detail",
     "method": "GET",
-    "url": "http://app:8080/api/v1/items/941b925c-69ab-4a6a-b416-777645b719f4",
+    "url": "http://app:8080/api/v1/items/40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
     "expectedStatus": 200,
     "actualStatus": 200,
     "requestHeaders": {
@@ -3238,12 +3422,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -3255,7 +3443,7 @@
       ]
     ],
     "responseBody": {
-      "id": "941b925c-69ab-4a6a-b416-777645b719f4",
+      "id": "40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
       "inventoryNumber": "S12-WORK",
       "name": "S12 test inventory",
       "conditionDescription": "S12 inspected condition",
@@ -3270,7 +3458,7 @@
     "actor": "USER B",
     "purpose": "Own loan detail",
     "method": "GET",
-    "url": "http://app:8080/api/v1/loans/7651da07-de70-4b20-9caf-afd05af2b8a3",
+    "url": "http://app:8080/api/v1/loans/f04e7125-afe3-4dec-9783-492eb5aa215f",
     "expectedStatus": 200,
     "actualStatus": 200,
     "requestHeaders": {
@@ -3304,12 +3492,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -3321,12 +3513,12 @@
       ]
     ],
     "responseBody": {
-      "id": "7651da07-de70-4b20-9caf-afd05af2b8a3",
-      "itemId": "55233b02-0bb1-4547-a490-6a9884af41c1",
-      "borrowerId": "7cf205ba-c7c9-4229-9efb-1618be378b3a",
-      "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-      "issuedAt": "2026-12-14T21:22:38.280292+03:00",
-      "dueAt": "2026-12-15T21:22:38.272803+03:00",
+      "id": "f04e7125-afe3-4dec-9783-492eb5aa215f",
+      "itemId": "b2b887cf-be9f-42b0-9092-3ea592a7f35f",
+      "borrowerId": "6f266ec2-4cdb-426a-b1fe-5efeb885df26",
+      "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+      "issuedAt": "2026-12-14T22:18:49.340586+03:00",
+      "dueAt": "2026-12-15T22:18:49.331114+03:00",
       "issuedCondition": "S12 issued snapshot",
       "status": "ACTIVE"
     }
@@ -3337,7 +3529,7 @@
     "actor": "USER B",
     "purpose": "Own loan detail",
     "method": "GET",
-    "url": "http://app:8080/api/v1/loans/393de663-e9fd-4845-836b-2866b557ed22",
+    "url": "http://app:8080/api/v1/loans/fb7954d7-a905-44d5-a2b8-7b05241d99bf",
     "expectedStatus": 200,
     "actualStatus": 200,
     "requestHeaders": {
@@ -3371,12 +3563,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -3388,16 +3584,16 @@
       ]
     ],
     "responseBody": {
-      "id": "393de663-e9fd-4845-836b-2866b557ed22",
-      "itemId": "b590675c-acf3-4a4e-8eea-f38f4a041541",
-      "borrowerId": "7cf205ba-c7c9-4229-9efb-1618be378b3a",
-      "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-      "issuedAt": "2026-12-14T21:22:38.300714+03:00",
-      "dueAt": "2026-12-15T21:22:38.292989+03:00",
+      "id": "fb7954d7-a905-44d5-a2b8-7b05241d99bf",
+      "itemId": "57f00c40-042a-4123-b9d2-0d2a9f148677",
+      "borrowerId": "6f266ec2-4cdb-426a-b1fe-5efeb885df26",
+      "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+      "issuedAt": "2026-12-14T22:18:49.364761+03:00",
+      "dueAt": "2026-12-15T22:18:49.355402+03:00",
       "issuedCondition": "S12 issued snapshot",
       "status": "RETURNED",
-      "returnedAt": "2026-12-14T21:22:38.312218+03:00",
-      "returnedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
+      "returnedAt": "2026-12-14T22:18:49.378469+03:00",
+      "returnedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
       "returnedCondition": "S12 returned snapshot"
     }
   },
@@ -3407,7 +3603,7 @@
     "actor": "USER B",
     "purpose": "Foreign active loan hidden",
     "method": "GET",
-    "url": "http://app:8080/api/v1/loans/9e71daf7-e2eb-4db5-a110-e997f3a2bff3",
+    "url": "http://app:8080/api/v1/loans/60d34a20-cf1e-4981-a93e-4d52420d740b",
     "expectedStatus": 404,
     "actualStatus": 404,
     "requestHeaders": {
@@ -3441,12 +3637,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -3468,7 +3668,7 @@
     "actor": "USER B",
     "purpose": "Foreign returned loan hidden",
     "method": "GET",
-    "url": "http://app:8080/api/v1/loans/fb75371d-6aec-4096-a4e2-411a6958cd07",
+    "url": "http://app:8080/api/v1/loans/90febcba-6b13-4b11-a6e2-1038431901f3",
     "expectedStatus": 404,
     "actualStatus": 404,
     "requestHeaders": {
@@ -3502,12 +3702,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -3529,7 +3733,7 @@
     "actor": "USER B",
     "purpose": "Missing loan response equals foreign loan response",
     "method": "GET",
-    "url": "http://app:8080/api/v1/loans/03ce7e8a-d821-404f-8485-f6afff2e4795",
+    "url": "http://app:8080/api/v1/loans/d7d1e437-38e1-4b78-9c9d-33f47c32d63f",
     "expectedStatus": 404,
     "actualStatus": 404,
     "requestHeaders": {
@@ -3563,12 +3767,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -3624,12 +3832,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -3643,16 +3855,16 @@
     "responseBody": {
       "content": [
         {
-          "id": "393de663-e9fd-4845-836b-2866b557ed22",
-          "itemId": "b590675c-acf3-4a4e-8eea-f38f4a041541",
-          "borrowerId": "7cf205ba-c7c9-4229-9efb-1618be378b3a",
-          "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-          "issuedAt": "2026-12-14T21:22:38.300714+03:00",
-          "dueAt": "2026-12-15T21:22:38.292989+03:00",
+          "id": "fb7954d7-a905-44d5-a2b8-7b05241d99bf",
+          "itemId": "57f00c40-042a-4123-b9d2-0d2a9f148677",
+          "borrowerId": "6f266ec2-4cdb-426a-b1fe-5efeb885df26",
+          "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+          "issuedAt": "2026-12-14T22:18:49.364761+03:00",
+          "dueAt": "2026-12-15T22:18:49.355402+03:00",
           "issuedCondition": "S12 issued snapshot",
           "status": "RETURNED",
-          "returnedAt": "2026-12-14T21:22:38.312218+03:00",
-          "returnedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
+          "returnedAt": "2026-12-14T22:18:49.378469+03:00",
+          "returnedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
           "returnedCondition": "S12 returned snapshot"
         }
       ],
@@ -3701,12 +3913,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -3720,12 +3936,12 @@
     "responseBody": {
       "content": [
         {
-          "id": "7651da07-de70-4b20-9caf-afd05af2b8a3",
-          "itemId": "55233b02-0bb1-4547-a490-6a9884af41c1",
-          "borrowerId": "7cf205ba-c7c9-4229-9efb-1618be378b3a",
-          "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-          "issuedAt": "2026-12-14T21:22:38.280292+03:00",
-          "dueAt": "2026-12-15T21:22:38.272803+03:00",
+          "id": "f04e7125-afe3-4dec-9783-492eb5aa215f",
+          "itemId": "b2b887cf-be9f-42b0-9092-3ea592a7f35f",
+          "borrowerId": "6f266ec2-4cdb-426a-b1fe-5efeb885df26",
+          "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+          "issuedAt": "2026-12-14T22:18:49.340586+03:00",
+          "dueAt": "2026-12-15T22:18:49.331114+03:00",
           "issuedCondition": "S12 issued snapshot",
           "status": "ACTIVE"
         }
@@ -3775,12 +3991,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -3838,12 +4058,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -3857,12 +4081,12 @@
     "responseBody": {
       "content": [
         {
-          "id": "7651da07-de70-4b20-9caf-afd05af2b8a3",
-          "itemId": "55233b02-0bb1-4547-a490-6a9884af41c1",
-          "borrowerId": "7cf205ba-c7c9-4229-9efb-1618be378b3a",
-          "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-          "issuedAt": "2026-12-14T21:22:38.280292+03:00",
-          "dueAt": "2026-12-15T21:22:38.272803+03:00",
+          "id": "f04e7125-afe3-4dec-9783-492eb5aa215f",
+          "itemId": "b2b887cf-be9f-42b0-9092-3ea592a7f35f",
+          "borrowerId": "6f266ec2-4cdb-426a-b1fe-5efeb885df26",
+          "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+          "issuedAt": "2026-12-14T22:18:49.340586+03:00",
+          "dueAt": "2026-12-15T22:18:49.331114+03:00",
           "issuedCondition": "S12 issued snapshot",
           "status": "ACTIVE"
         }
@@ -3912,12 +4136,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -3931,16 +4159,16 @@
     "responseBody": {
       "content": [
         {
-          "id": "393de663-e9fd-4845-836b-2866b557ed22",
-          "itemId": "b590675c-acf3-4a4e-8eea-f38f4a041541",
-          "borrowerId": "7cf205ba-c7c9-4229-9efb-1618be378b3a",
-          "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-          "issuedAt": "2026-12-14T21:22:38.300714+03:00",
-          "dueAt": "2026-12-15T21:22:38.292989+03:00",
+          "id": "fb7954d7-a905-44d5-a2b8-7b05241d99bf",
+          "itemId": "57f00c40-042a-4123-b9d2-0d2a9f148677",
+          "borrowerId": "6f266ec2-4cdb-426a-b1fe-5efeb885df26",
+          "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+          "issuedAt": "2026-12-14T22:18:49.364761+03:00",
+          "dueAt": "2026-12-15T22:18:49.355402+03:00",
           "issuedCondition": "S12 issued snapshot",
           "status": "RETURNED",
-          "returnedAt": "2026-12-14T21:22:38.312218+03:00",
-          "returnedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
+          "returnedAt": "2026-12-14T22:18:49.378469+03:00",
+          "returnedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
           "returnedCondition": "S12 returned snapshot"
         }
       ],
@@ -3955,7 +4183,7 @@
     "actor": "USER B",
     "purpose": "Client query cannot override principal ownership",
     "method": "GET",
-    "url": "http://app:8080/api/v1/loans?borrowerId=7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
+    "url": "http://app:8080/api/v1/loans?borrowerId=ae703923-2bfa-4e39-8d83-1a0a6e688623",
     "expectedStatus": 200,
     "actualStatus": 200,
     "requestHeaders": {
@@ -3989,12 +4217,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -4008,25 +4240,25 @@
     "responseBody": {
       "content": [
         {
-          "id": "393de663-e9fd-4845-836b-2866b557ed22",
-          "itemId": "b590675c-acf3-4a4e-8eea-f38f4a041541",
-          "borrowerId": "7cf205ba-c7c9-4229-9efb-1618be378b3a",
-          "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-          "issuedAt": "2026-12-14T21:22:38.300714+03:00",
-          "dueAt": "2026-12-15T21:22:38.292989+03:00",
+          "id": "fb7954d7-a905-44d5-a2b8-7b05241d99bf",
+          "itemId": "57f00c40-042a-4123-b9d2-0d2a9f148677",
+          "borrowerId": "6f266ec2-4cdb-426a-b1fe-5efeb885df26",
+          "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+          "issuedAt": "2026-12-14T22:18:49.364761+03:00",
+          "dueAt": "2026-12-15T22:18:49.355402+03:00",
           "issuedCondition": "S12 issued snapshot",
           "status": "RETURNED",
-          "returnedAt": "2026-12-14T21:22:38.312218+03:00",
-          "returnedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
+          "returnedAt": "2026-12-14T22:18:49.378469+03:00",
+          "returnedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
           "returnedCondition": "S12 returned snapshot"
         },
         {
-          "id": "7651da07-de70-4b20-9caf-afd05af2b8a3",
-          "itemId": "55233b02-0bb1-4547-a490-6a9884af41c1",
-          "borrowerId": "7cf205ba-c7c9-4229-9efb-1618be378b3a",
-          "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-          "issuedAt": "2026-12-14T21:22:38.280292+03:00",
-          "dueAt": "2026-12-15T21:22:38.272803+03:00",
+          "id": "f04e7125-afe3-4dec-9783-492eb5aa215f",
+          "itemId": "b2b887cf-be9f-42b0-9092-3ea592a7f35f",
+          "borrowerId": "6f266ec2-4cdb-426a-b1fe-5efeb885df26",
+          "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+          "issuedAt": "2026-12-14T22:18:49.340586+03:00",
+          "dueAt": "2026-12-15T22:18:49.331114+03:00",
           "issuedCondition": "S12 issued snapshot",
           "status": "ACTIVE"
         }
@@ -4076,12 +4308,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -4095,48 +4331,48 @@
     "responseBody": {
       "content": [
         {
-          "id": "393de663-e9fd-4845-836b-2866b557ed22",
-          "itemId": "b590675c-acf3-4a4e-8eea-f38f4a041541",
-          "borrowerId": "7cf205ba-c7c9-4229-9efb-1618be378b3a",
-          "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-          "issuedAt": "2026-12-14T21:22:38.300714+03:00",
-          "dueAt": "2026-12-15T21:22:38.292989+03:00",
+          "id": "fb7954d7-a905-44d5-a2b8-7b05241d99bf",
+          "itemId": "57f00c40-042a-4123-b9d2-0d2a9f148677",
+          "borrowerId": "6f266ec2-4cdb-426a-b1fe-5efeb885df26",
+          "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+          "issuedAt": "2026-12-14T22:18:49.364761+03:00",
+          "dueAt": "2026-12-15T22:18:49.355402+03:00",
           "issuedCondition": "S12 issued snapshot",
           "status": "RETURNED",
-          "returnedAt": "2026-12-14T21:22:38.312218+03:00",
-          "returnedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
+          "returnedAt": "2026-12-14T22:18:49.378469+03:00",
+          "returnedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
           "returnedCondition": "S12 returned snapshot"
         },
         {
-          "id": "7651da07-de70-4b20-9caf-afd05af2b8a3",
-          "itemId": "55233b02-0bb1-4547-a490-6a9884af41c1",
-          "borrowerId": "7cf205ba-c7c9-4229-9efb-1618be378b3a",
-          "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-          "issuedAt": "2026-12-14T21:22:38.280292+03:00",
-          "dueAt": "2026-12-15T21:22:38.272803+03:00",
+          "id": "f04e7125-afe3-4dec-9783-492eb5aa215f",
+          "itemId": "b2b887cf-be9f-42b0-9092-3ea592a7f35f",
+          "borrowerId": "6f266ec2-4cdb-426a-b1fe-5efeb885df26",
+          "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+          "issuedAt": "2026-12-14T22:18:49.340586+03:00",
+          "dueAt": "2026-12-15T22:18:49.331114+03:00",
           "issuedCondition": "S12 issued snapshot",
           "status": "ACTIVE"
         },
         {
-          "id": "fb75371d-6aec-4096-a4e2-411a6958cd07",
-          "itemId": "d5a62ea1-754c-4a9b-b0d8-7bc119df2f0c",
-          "borrowerId": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
-          "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-          "issuedAt": "2026-12-14T21:22:38.229802+03:00",
-          "dueAt": "2026-12-15T21:22:38.222979+03:00",
+          "id": "90febcba-6b13-4b11-a6e2-1038431901f3",
+          "itemId": "ef918553-2408-4446-913d-4cc61eef63c0",
+          "borrowerId": "ae703923-2bfa-4e39-8d83-1a0a6e688623",
+          "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+          "issuedAt": "2026-12-14T22:18:49.285498+03:00",
+          "dueAt": "2026-12-15T22:18:49.276783+03:00",
           "issuedCondition": "S12 issued snapshot",
           "status": "RETURNED",
-          "returnedAt": "2026-12-14T21:22:38.255853+03:00",
-          "returnedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
+          "returnedAt": "2026-12-14T22:18:49.314331+03:00",
+          "returnedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
           "returnedCondition": "S12 returned snapshot"
         },
         {
-          "id": "9e71daf7-e2eb-4db5-a110-e997f3a2bff3",
-          "itemId": "0a5ed3ba-49e0-4969-b8aa-c775c8050c98",
-          "borrowerId": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
-          "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-          "issuedAt": "2026-12-14T21:22:38.197735+03:00",
-          "dueAt": "2026-12-15T21:22:38.160209+03:00",
+          "id": "60d34a20-cf1e-4981-a93e-4d52420d740b",
+          "itemId": "d7242b9c-f618-47ff-a26b-f93be74114cb",
+          "borrowerId": "ae703923-2bfa-4e39-8d83-1a0a6e688623",
+          "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+          "issuedAt": "2026-12-14T22:18:49.250525+03:00",
+          "dueAt": "2026-12-15T22:18:49.210801+03:00",
           "issuedCondition": "S12 issued snapshot",
           "status": "ACTIVE"
         }
@@ -4152,7 +4388,7 @@
     "actor": "STAFF",
     "purpose": "STAFF reads another user's loan",
     "method": "GET",
-    "url": "http://app:8080/api/v1/loans/7651da07-de70-4b20-9caf-afd05af2b8a3",
+    "url": "http://app:8080/api/v1/loans/f04e7125-afe3-4dec-9783-492eb5aa215f",
     "expectedStatus": 200,
     "actualStatus": 200,
     "requestHeaders": {
@@ -4186,12 +4422,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -4203,12 +4443,12 @@
       ]
     ],
     "responseBody": {
-      "id": "7651da07-de70-4b20-9caf-afd05af2b8a3",
-      "itemId": "55233b02-0bb1-4547-a490-6a9884af41c1",
-      "borrowerId": "7cf205ba-c7c9-4229-9efb-1618be378b3a",
-      "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-      "issuedAt": "2026-12-14T21:22:38.280292+03:00",
-      "dueAt": "2026-12-15T21:22:38.272803+03:00",
+      "id": "f04e7125-afe3-4dec-9783-492eb5aa215f",
+      "itemId": "b2b887cf-be9f-42b0-9092-3ea592a7f35f",
+      "borrowerId": "6f266ec2-4cdb-426a-b1fe-5efeb885df26",
+      "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+      "issuedAt": "2026-12-14T22:18:49.340586+03:00",
+      "dueAt": "2026-12-15T22:18:49.331114+03:00",
       "issuedCondition": "S12 issued snapshot",
       "status": "ACTIVE"
     }
@@ -4253,6 +4493,10 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json;charset=UTF-8"
       ],
@@ -4262,7 +4506,7 @@
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -4321,6 +4565,10 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json;charset=UTF-8"
       ],
@@ -4330,7 +4578,7 @@
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -4348,7 +4596,7 @@
     "actor": "USER A",
     "purpose": "USER denied STAFF operation with valid CSRF/body",
     "method": "PUT",
-    "url": "http://app:8080/api/v1/items/941b925c-69ab-4a6a-b416-777645b719f4",
+    "url": "http://app:8080/api/v1/items/40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
     "expectedStatus": 403,
     "actualStatus": 403,
     "requestHeaders": {
@@ -4388,6 +4636,10 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json;charset=UTF-8"
       ],
@@ -4397,7 +4649,7 @@
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -4425,9 +4677,9 @@
       "X-CSRF-TOKEN": "<redacted>"
     },
     "requestBody": {
-      "itemId": "941b925c-69ab-4a6a-b416-777645b719f4",
-      "borrowerId": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
-      "dueAt": "2026-12-15T18:22:38.558281+00:00",
+      "itemId": "40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
+      "borrowerId": "ae703923-2bfa-4e39-8d83-1a0a6e688623",
+      "dueAt": "2026-12-15T19:18:49.635254+00:00",
       "issuedCondition": "S12 issued snapshot"
     },
     "responseHeaders": [
@@ -4456,6 +4708,10 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json;charset=UTF-8"
       ],
@@ -4465,7 +4721,7 @@
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -4483,7 +4739,7 @@
     "actor": "USER A",
     "purpose": "USER denied STAFF operation with valid CSRF/body",
     "method": "POST",
-    "url": "http://app:8080/api/v1/loans/9e71daf7-e2eb-4db5-a110-e997f3a2bff3/return",
+    "url": "http://app:8080/api/v1/loans/60d34a20-cf1e-4981-a93e-4d52420d740b/return",
     "expectedStatus": 403,
     "actualStatus": 403,
     "requestHeaders": {
@@ -4522,6 +4778,10 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json;charset=UTF-8"
       ],
@@ -4531,7 +4791,7 @@
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -4590,12 +4850,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -4607,7 +4871,7 @@
       ]
     ],
     "responseBody": {
-      "id": "660d28f0-3ae0-4e79-b762-10bd79cbd378",
+      "id": "c4f0898b-b0c7-4088-adc1-a352e7a152a0",
       "inventoryNumber": "S12-ROLE-CONTROL",
       "name": "S12 test inventory",
       "conditionDescription": "S12 inspected condition",
@@ -4622,7 +4886,7 @@
     "actor": "STAFF",
     "purpose": "Denied USER update/issue left WORK available",
     "method": "GET",
-    "url": "http://app:8080/api/v1/items/941b925c-69ab-4a6a-b416-777645b719f4",
+    "url": "http://app:8080/api/v1/items/40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
     "expectedStatus": 200,
     "actualStatus": 200,
     "requestHeaders": {
@@ -4656,12 +4920,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -4673,7 +4941,7 @@
       ]
     ],
     "responseBody": {
-      "id": "941b925c-69ab-4a6a-b416-777645b719f4",
+      "id": "40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
       "inventoryNumber": "S12-WORK",
       "name": "S12 test inventory",
       "conditionDescription": "S12 inspected condition",
@@ -4688,7 +4956,7 @@
     "actor": "USER A",
     "purpose": "Denied USER return left loan active",
     "method": "GET",
-    "url": "http://app:8080/api/v1/loans/9e71daf7-e2eb-4db5-a110-e997f3a2bff3",
+    "url": "http://app:8080/api/v1/loans/60d34a20-cf1e-4981-a93e-4d52420d740b",
     "expectedStatus": 200,
     "actualStatus": 200,
     "requestHeaders": {
@@ -4722,12 +4990,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -4739,12 +5011,12 @@
       ]
     ],
     "responseBody": {
-      "id": "9e71daf7-e2eb-4db5-a110-e997f3a2bff3",
-      "itemId": "0a5ed3ba-49e0-4969-b8aa-c775c8050c98",
-      "borrowerId": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
-      "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-      "issuedAt": "2026-12-14T21:22:38.197735+03:00",
-      "dueAt": "2026-12-15T21:22:38.160209+03:00",
+      "id": "60d34a20-cf1e-4981-a93e-4d52420d740b",
+      "itemId": "d7242b9c-f618-47ff-a26b-f93be74114cb",
+      "borrowerId": "ae703923-2bfa-4e39-8d83-1a0a6e688623",
+      "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+      "issuedAt": "2026-12-14T22:18:49.250525+03:00",
+      "dueAt": "2026-12-15T22:18:49.210801+03:00",
       "issuedCondition": "S12 issued snapshot",
       "status": "ACTIVE"
     }
@@ -4755,7 +5027,7 @@
     "actor": "STAFF",
     "purpose": "Remove issue admission",
     "method": "PUT",
-    "url": "http://app:8080/api/v1/items/941b925c-69ab-4a6a-b416-777645b719f4",
+    "url": "http://app:8080/api/v1/items/40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
     "expectedStatus": 200,
     "actualStatus": 200,
     "requestHeaders": {
@@ -4795,12 +5067,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -4812,7 +5088,7 @@
       ]
     ],
     "responseBody": {
-      "id": "941b925c-69ab-4a6a-b416-777645b719f4",
+      "id": "40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
       "inventoryNumber": "S12-WORK",
       "name": "S12 test inventory",
       "conditionDescription": "S12 inspected condition",
@@ -4837,9 +5113,9 @@
       "X-CSRF-TOKEN": "<redacted>"
     },
     "requestBody": {
-      "itemId": "941b925c-69ab-4a6a-b416-777645b719f4",
-      "borrowerId": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
-      "dueAt": "2026-12-15T18:22:38.628093+00:00",
+      "itemId": "40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
+      "borrowerId": "ae703923-2bfa-4e39-8d83-1a0a6e688623",
+      "dueAt": "2026-12-15T19:18:49.698121+00:00",
       "issuedCondition": "S12 issued snapshot"
     },
     "responseHeaders": [
@@ -4868,12 +5144,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -4898,7 +5178,7 @@
     "actor": "STAFF",
     "purpose": "Restore admission",
     "method": "PUT",
-    "url": "http://app:8080/api/v1/items/941b925c-69ab-4a6a-b416-777645b719f4",
+    "url": "http://app:8080/api/v1/items/40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
     "expectedStatus": 200,
     "actualStatus": 200,
     "requestHeaders": {
@@ -4938,12 +5218,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -4955,7 +5239,7 @@
       ]
     ],
     "responseBody": {
-      "id": "941b925c-69ab-4a6a-b416-777645b719f4",
+      "id": "40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
       "inventoryNumber": "S12-WORK",
       "name": "S12 test inventory",
       "conditionDescription": "S12 inspected condition",
@@ -4970,7 +5254,7 @@
     "actor": "STAFF",
     "purpose": "Inventory number immutable",
     "method": "PUT",
-    "url": "http://app:8080/api/v1/items/941b925c-69ab-4a6a-b416-777645b719f4",
+    "url": "http://app:8080/api/v1/items/40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
     "expectedStatus": 409,
     "actualStatus": 409,
     "requestHeaders": {
@@ -5011,12 +5295,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -5051,9 +5339,9 @@
       "X-CSRF-TOKEN": "<redacted>"
     },
     "requestBody": {
-      "itemId": "941b925c-69ab-4a6a-b416-777645b719f4",
-      "borrowerId": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-      "dueAt": "2026-12-15T18:22:38.659676+00:00",
+      "itemId": "40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
+      "borrowerId": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+      "dueAt": "2026-12-15T19:18:49.730843+00:00",
       "issuedCondition": "S12 issued snapshot"
     },
     "responseHeaders": [
@@ -5082,12 +5370,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -5122,11 +5414,11 @@
       "X-CSRF-TOKEN": "<redacted>"
     },
     "requestBody": {
-      "itemId": "941b925c-69ab-4a6a-b416-777645b719f4",
-      "borrowerId": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
-      "dueAt": "2026-12-15T18:22:38.659690+00:00",
+      "itemId": "40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
+      "borrowerId": "ae703923-2bfa-4e39-8d83-1a0a6e688623",
+      "dueAt": "2026-12-15T19:18:49.730863+00:00",
       "issuedCondition": "S12 issued snapshot",
-      "issuedById": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4"
+      "issuedById": "ae703923-2bfa-4e39-8d83-1a0a6e688623"
     },
     "responseHeaders": [
       [
@@ -5154,12 +5446,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -5194,8 +5490,8 @@
       "X-CSRF-TOKEN": "<redacted>"
     },
     "requestBody": {
-      "itemId": "941b925c-69ab-4a6a-b416-777645b719f4",
-      "borrowerId": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
+      "itemId": "40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
+      "borrowerId": "ae703923-2bfa-4e39-8d83-1a0a6e688623",
       "dueAt": "2000-01-01T00:00:00Z",
       "issuedCondition": "S12 issued snapshot"
     },
@@ -5225,12 +5521,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -5265,9 +5565,9 @@
       "X-CSRF-TOKEN": "<redacted>"
     },
     "requestBody": {
-      "itemId": "941b925c-69ab-4a6a-b416-777645b719f4",
-      "borrowerId": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
-      "dueAt": "2026-12-15T18:22:38.686577+00:00",
+      "itemId": "40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
+      "borrowerId": "ae703923-2bfa-4e39-8d83-1a0a6e688623",
+      "dueAt": "2026-12-15T19:18:49.758646+00:00",
       "issuedCondition": "S12 issued snapshot"
     },
     "responseHeaders": [
@@ -5296,12 +5596,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -5313,12 +5617,12 @@
       ]
     ],
     "responseBody": {
-      "id": "5a22424a-5a73-416b-922a-332fdf374019",
-      "itemId": "941b925c-69ab-4a6a-b416-777645b719f4",
-      "borrowerId": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
-      "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-      "issuedAt": "2026-12-14T21:22:38.693082+03:00",
-      "dueAt": "2026-12-15T21:22:38.686577+03:00",
+      "id": "197e8a28-913a-42ae-992c-2a12aee6a9f5",
+      "itemId": "40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
+      "borrowerId": "ae703923-2bfa-4e39-8d83-1a0a6e688623",
+      "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+      "issuedAt": "2026-12-14T22:18:49.767305+03:00",
+      "dueAt": "2026-12-15T22:18:49.758646+03:00",
       "issuedCondition": "S12 issued snapshot",
       "status": "ACTIVE"
     }
@@ -5329,7 +5633,7 @@
     "actor": "STAFF",
     "purpose": "Read permitted resource",
     "method": "GET",
-    "url": "http://app:8080/api/v1/items/941b925c-69ab-4a6a-b416-777645b719f4",
+    "url": "http://app:8080/api/v1/items/40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
     "expectedStatus": 200,
     "actualStatus": 200,
     "requestHeaders": {
@@ -5363,12 +5667,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -5380,7 +5688,7 @@
       ]
     ],
     "responseBody": {
-      "id": "941b925c-69ab-4a6a-b416-777645b719f4",
+      "id": "40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
       "inventoryNumber": "S12-WORK",
       "name": "S12 test inventory",
       "conditionDescription": "S12 inspected condition",
@@ -5405,9 +5713,9 @@
       "X-CSRF-TOKEN": "<redacted>"
     },
     "requestBody": {
-      "itemId": "941b925c-69ab-4a6a-b416-777645b719f4",
-      "borrowerId": "7cf205ba-c7c9-4229-9efb-1618be378b3a",
-      "dueAt": "2026-12-15T18:22:38.707420+00:00",
+      "itemId": "40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
+      "borrowerId": "6f266ec2-4cdb-426a-b1fe-5efeb885df26",
+      "dueAt": "2026-12-15T19:18:49.779981+00:00",
       "issuedCondition": "S12 issued snapshot"
     },
     "responseHeaders": [
@@ -5436,12 +5744,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -5466,7 +5778,7 @@
     "actor": "STAFF",
     "purpose": "Return cannot assign server-owned actor",
     "method": "POST",
-    "url": "http://app:8080/api/v1/loans/5a22424a-5a73-416b-922a-332fdf374019/return",
+    "url": "http://app:8080/api/v1/loans/197e8a28-913a-42ae-992c-2a12aee6a9f5/return",
     "expectedStatus": 400,
     "actualStatus": 400,
     "requestHeaders": {
@@ -5478,7 +5790,7 @@
     "requestBody": {
       "returnedCondition": "S12 returned snapshot",
       "issueAllowed": true,
-      "returnedById": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4"
+      "returnedById": "ae703923-2bfa-4e39-8d83-1a0a6e688623"
     },
     "responseHeaders": [
       [
@@ -5506,12 +5818,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -5536,7 +5852,7 @@
     "actor": "USER A",
     "purpose": "Read permitted resource",
     "method": "GET",
-    "url": "http://app:8080/api/v1/loans/5a22424a-5a73-416b-922a-332fdf374019",
+    "url": "http://app:8080/api/v1/loans/197e8a28-913a-42ae-992c-2a12aee6a9f5",
     "expectedStatus": 200,
     "actualStatus": 200,
     "requestHeaders": {
@@ -5570,12 +5886,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -5587,12 +5907,12 @@
       ]
     ],
     "responseBody": {
-      "id": "5a22424a-5a73-416b-922a-332fdf374019",
-      "itemId": "941b925c-69ab-4a6a-b416-777645b719f4",
-      "borrowerId": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
-      "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-      "issuedAt": "2026-12-14T21:22:38.693082+03:00",
-      "dueAt": "2026-12-15T21:22:38.686577+03:00",
+      "id": "197e8a28-913a-42ae-992c-2a12aee6a9f5",
+      "itemId": "40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
+      "borrowerId": "ae703923-2bfa-4e39-8d83-1a0a6e688623",
+      "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+      "issuedAt": "2026-12-14T22:18:49.767305+03:00",
+      "dueAt": "2026-12-15T22:18:49.758646+03:00",
       "issuedCondition": "S12 issued snapshot",
       "status": "ACTIVE"
     }
@@ -5603,7 +5923,7 @@
     "actor": "STAFF",
     "purpose": "Controlled successful return with admission removed",
     "method": "POST",
-    "url": "http://app:8080/api/v1/loans/5a22424a-5a73-416b-922a-332fdf374019/return",
+    "url": "http://app:8080/api/v1/loans/197e8a28-913a-42ae-992c-2a12aee6a9f5/return",
     "expectedStatus": 200,
     "actualStatus": 200,
     "requestHeaders": {
@@ -5642,12 +5962,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -5659,16 +5983,16 @@
       ]
     ],
     "responseBody": {
-      "id": "5a22424a-5a73-416b-922a-332fdf374019",
-      "itemId": "941b925c-69ab-4a6a-b416-777645b719f4",
-      "borrowerId": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
-      "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-      "issuedAt": "2026-12-14T21:22:38.693082+03:00",
-      "dueAt": "2026-12-15T21:22:38.686577+03:00",
+      "id": "197e8a28-913a-42ae-992c-2a12aee6a9f5",
+      "itemId": "40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
+      "borrowerId": "ae703923-2bfa-4e39-8d83-1a0a6e688623",
+      "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+      "issuedAt": "2026-12-14T22:18:49.767305+03:00",
+      "dueAt": "2026-12-15T22:18:49.758646+03:00",
       "issuedCondition": "S12 issued snapshot",
       "status": "RETURNED",
-      "returnedAt": "2026-12-14T21:22:38.738326+03:00",
-      "returnedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
+      "returnedAt": "2026-12-14T22:18:49.811616+03:00",
+      "returnedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
       "returnedCondition": "S12 returned snapshot"
     }
   },
@@ -5678,7 +6002,7 @@
     "actor": "STAFF",
     "purpose": "Repeated return rejected",
     "method": "POST",
-    "url": "http://app:8080/api/v1/loans/5a22424a-5a73-416b-922a-332fdf374019/return",
+    "url": "http://app:8080/api/v1/loans/197e8a28-913a-42ae-992c-2a12aee6a9f5/return",
     "expectedStatus": 409,
     "actualStatus": 409,
     "requestHeaders": {
@@ -5717,12 +6041,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -5744,7 +6072,7 @@
     "actor": "STAFF",
     "purpose": "Read permitted resource",
     "method": "GET",
-    "url": "http://app:8080/api/v1/loans/5a22424a-5a73-416b-922a-332fdf374019",
+    "url": "http://app:8080/api/v1/loans/197e8a28-913a-42ae-992c-2a12aee6a9f5",
     "expectedStatus": 200,
     "actualStatus": 200,
     "requestHeaders": {
@@ -5778,12 +6106,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -5795,16 +6127,16 @@
       ]
     ],
     "responseBody": {
-      "id": "5a22424a-5a73-416b-922a-332fdf374019",
-      "itemId": "941b925c-69ab-4a6a-b416-777645b719f4",
-      "borrowerId": "7321334d-8cd1-4d2d-b500-43b3e4c6acf4",
-      "issuedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
-      "issuedAt": "2026-12-14T21:22:38.693082+03:00",
-      "dueAt": "2026-12-15T21:22:38.686577+03:00",
+      "id": "197e8a28-913a-42ae-992c-2a12aee6a9f5",
+      "itemId": "40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
+      "borrowerId": "ae703923-2bfa-4e39-8d83-1a0a6e688623",
+      "issuedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
+      "issuedAt": "2026-12-14T22:18:49.767305+03:00",
+      "dueAt": "2026-12-15T22:18:49.758646+03:00",
       "issuedCondition": "S12 issued snapshot",
       "status": "RETURNED",
-      "returnedAt": "2026-12-14T21:22:38.738326+03:00",
-      "returnedById": "bc84685c-0ce3-4777-abf2-878fcbf664b1",
+      "returnedAt": "2026-12-14T22:18:49.811616+03:00",
+      "returnedById": "219f4bad-0303-4bfa-929f-c48cf3f1e138",
       "returnedCondition": "S12 returned snapshot"
     }
   },
@@ -5814,7 +6146,7 @@
     "actor": "STAFF",
     "purpose": "Read permitted resource",
     "method": "GET",
-    "url": "http://app:8080/api/v1/items/941b925c-69ab-4a6a-b416-777645b719f4",
+    "url": "http://app:8080/api/v1/items/40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
     "expectedStatus": 200,
     "actualStatus": 200,
     "requestHeaders": {
@@ -5848,12 +6180,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -5865,7 +6201,7 @@
       ]
     ],
     "responseBody": {
-      "id": "941b925c-69ab-4a6a-b416-777645b719f4",
+      "id": "40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
       "inventoryNumber": "S12-WORK",
       "name": "S12 test inventory",
       "conditionDescription": "S12 returned snapshot",
@@ -5890,9 +6226,9 @@
       "X-CSRF-TOKEN": "<redacted>"
     },
     "requestBody": {
-      "itemId": "941b925c-69ab-4a6a-b416-777645b719f4",
-      "borrowerId": "7cf205ba-c7c9-4229-9efb-1618be378b3a",
-      "dueAt": "2026-12-15T18:22:38.766464+00:00",
+      "itemId": "40b7c4c6-3cbf-46f0-b17c-bca95e5d65a0",
+      "borrowerId": "6f266ec2-4cdb-426a-b1fe-5efeb885df26",
+      "dueAt": "2026-12-15T19:18:49.842792+00:00",
       "issuedCondition": "S12 issued snapshot"
     },
     "responseHeaders": [
@@ -5921,12 +6257,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -5985,12 +6325,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -6049,12 +6393,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -6113,12 +6461,16 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json"
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -6182,8 +6534,12 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -6232,6 +6588,10 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json;charset=UTF-8"
       ],
@@ -6241,7 +6601,7 @@
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -6294,6 +6654,10 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Content-Type",
         "application/json;charset=UTF-8"
       ],
@@ -6303,7 +6667,7 @@
       ],
       [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -6360,8 +6724,12 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",
@@ -6415,8 +6783,12 @@
         "DENY"
       ],
       [
+        "Content-Security-Policy",
+        "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+      ],
+      [
         "Date",
-        "Mon, 14 Dec 2026 18:22:38 GMT"
+        "Mon, 14 Dec 2026 19:18:49 GMT"
       ],
       [
         "Connection",

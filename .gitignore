@@ -10,3 +10,7 @@
 .vscode/
 target/
 out/
+
+# Keep only the reviewed current DAST evidence in Git.
+/docs/evidence/s12/*/
+!/docs/evidence/s12/latest/

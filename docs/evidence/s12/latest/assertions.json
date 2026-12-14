@@ -25,6 +25,31 @@
     "passed": true
   },
   {
+    "case": "S12-003",
+    "check": "Swagger has enforcing CSP header",
+    "passed": true
+  },
+  {
+    "case": "S12-003",
+    "check": "CSP denies unspecified sources and limits scripts to this origin",
+    "passed": true
+  },
+  {
+    "case": "S12-003",
+    "check": "CSP limits styles to self plus one fixed hash and API connections to self",
+    "passed": true
+  },
+  {
+    "case": "S12-003",
+    "check": "CSP blocks objects, base URI replacement and embedding",
+    "passed": true
+  },
+  {
+    "case": "S12-003",
+    "check": "CSP has no inline/eval/wildcard exceptions",
+    "passed": true
+  },
+  {
     "case": "S12-004",
     "check": "Expected HTTP status",
     "passed": true

@@ -4,16 +4,20 @@
     "sha256": "1f3cf0a7111d2b54736d1f89d7e93f1f143f8b3d5a58a5bb46e3b60b3eebd931"
   },
   {
+    "path": "staff/dast/browser.py",
+    "sha256": "b3e73de8f043bc7a8e6d1266338095aa43794314e9f29e392d0d537c53110c43"
+  },
+  {
     "path": "staff/dast/compose.yaml",
-    "sha256": "268c5dd4bf8a0336a694baf57908fb3a21cba7678b2409e6b8c4a549efe12acc"
+    "sha256": "22e39c80c81ee1242ac4837bbeaaeaee85174bc0ea212d0792da528a64448882"
   },
   {
     "path": "staff/dast/run.ps1",
-    "sha256": "3f677d185a7423f34c914c8de90723982b430307775b5376f985a33d567ae185"
+    "sha256": "adbe7f119ae24d9a0116c000ed302a7c198234fcc1364fcb785d3dc1758d54fd"
   },
   {
     "path": "staff/dast/scan.py",
-    "sha256": "8135675a175b05cbf50f30f0a771f34aec9bbcc4e842553b9bba6fe28d348a6b"
+    "sha256": "2a1aaac2dbb90bcde7559077bd2b341cfa3c3519c0a60b42652d86c4a14b34df"
   },
   {
     "path": "staff/dast/SeedAccounts.java",
@@ -21,7 +25,7 @@
   },
   {
     "path": "staff/Dockerfile",
-    "sha256": "2b06feadda0e7cd9a8b3a3cf21f7a09ba0d684f7cbff8a7a8c1b130e274cbc34"
+    "sha256": "3918e2a351ac36524988ad731318d819d04748212385e7f43c358232d484b562"
   },
   {
     "path": "staff/mvnw",
@@ -29,7 +33,7 @@
   },
   {
     "path": "staff/pom.xml",
-    "sha256": "31bda0d6a569ed61b0efd2fd75fb6c85aea88ff011476cd374d56a879e096cbc"
+    "sha256": "c8be61334ec22ae89b8ea46a1388a8a8c559addff27f48987e7741190e8e0fad"
   },
   {
     "path": "staff/scripts/db.changelog-compose.yaml",
@@ -38,6 +42,14 @@
   {
     "path": "staff/scripts/demo-data.sql",
     "sha256": "bec7d4a8419a7c7eb8ec724cf78e63c63d66d081448f46564cc2a1e82d1ee0d2"
+  },
+  {
+    "path": "staff/scripts/scan-image.sh",
+    "sha256": "df357bae44a6d23e9846c99d1dff7496bec45c00605069b48f0b748461dd4cfe"
+  },
+  {
+    "path": "staff/scripts/scan-jar.sh",
+    "sha256": "20cee95aedceb39a860853249e054b267c020efe39cca80d3ff5d127f782a6c6"
   },
   {
     "path": "staff/src/main/kotlin/org/shmyandeks/staff/api/controller/AuthController.kt",
@@ -117,7 +129,7 @@
   },
   {
     "path": "staff/src/main/kotlin/org/shmyandeks/staff/security/SecurityConfig.kt",
-    "sha256": "ff15ad1b1223f3ab2acba3b625f8ea887a6f8e0b10bdbaf17e292e98b3820282"
+    "sha256": "c9fcf3d1b550bccddb8537061173d979f05977c10b87a168d9e54118472b92a0"
   },
   {
     "path": "staff/src/main/kotlin/org/shmyandeks/staff/security/SessionUser.kt",
@@ -237,7 +249,11 @@
   },
   {
     "path": "staff/src/main/resources/static/swagger-ui/index.html",
-    "sha256": "443a7f35059c974d3660e315e394821f6f866018c8e2400eea597c3634d5f90f"
+    "sha256": "ea7a27784d17b60608ec128a6a816084eed8af2339294b77c2b01cbbd554aa6e"
+  },
+  {
+    "path": "staff/src/main/resources/static/swagger-ui/staff.css",
+    "sha256": "11884ec641b11d5b0e3ada00964a86239546e33b46d7a33797ef86f183bf92ad"
   },
   {
     "path": "staff/src/main/resources/static/swagger-ui/swagger-initializer.js",

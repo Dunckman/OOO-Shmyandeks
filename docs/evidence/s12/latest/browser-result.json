@@ -1,0 +1,563 @@
+{
+  "completed": true,
+  "target": "http://staff.test:8080",
+  "CspEnforcementDisabled": false,
+  "driverVersion": "geckodriver 0.37.1 (300705c65d1b 2026-07-17 09:25 +0000)",
+  "driverSha256": "f831b7e61454804e8a307edd951bf8a5f373efe3f718e75454a6485a51f6e39f",
+  "observerSourceSha256": {
+    "manifest.json": "e30a6bb08c868837a6028a702fb53c2f7a6ad25a060b67a62903b6028e1a4644",
+    "background.js": "cfd18e34086d6f0c115e5119b2f246353b6918ce9f38c96f032e8328b859f357",
+    "content.js": "c0e075c71eca7631c4a4457f8cc06a042d3847ddd994a58c3efe84719c5f8583"
+  },
+  "browserVersion": "153.8.0",
+  "operations": [
+    {
+      "method": "POST",
+      "path": "/api/v1/auth/login"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/auth/logout"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/auth/me"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/auth/csrf"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/items"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/items"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/items/{itemId}"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/items/{itemId}"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/students"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/loans"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/loans"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/loans/{loanId}"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/loans/{loanId}/return"
+    },
+    {
+      "method": "GET",
+      "path": "/health"
+    }
+  ],
+  "appCss": {
+    "background": "rgb(250, 250, 250)",
+    "helpPadding": "18px",
+    "margin": "0px"
+  },
+  "normalUseAudit": {
+    "ready": true,
+    "violations": [],
+    "errors": []
+  },
+  "styleElements": [
+    ".logo_small_svg__cls-2{fill:#fff}.logo_small_svg__cls-3{fill:#85ea2d}"
+  ],
+  "network": [
+    {
+      "id": "5",
+      "url": "http://staff.test:8080/swagger-ui/index.html",
+      "method": "GET",
+      "time": 1797275938106,
+      "hasCsrfHeader": false,
+      "hasSessionCookie": false,
+      "status": 200,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "7",
+      "url": "http://staff.test:8080/webjars/swagger-ui/5.36.0/swagger-ui.css",
+      "method": "GET",
+      "time": 1797275938164,
+      "hasCsrfHeader": false,
+      "hasSessionCookie": false,
+      "status": 200,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "8",
+      "url": "http://staff.test:8080/swagger-ui/staff.css",
+      "method": "GET",
+      "time": 1797275938164,
+      "hasCsrfHeader": false,
+      "hasSessionCookie": false,
+      "status": 200,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "9",
+      "url": "http://staff.test:8080/webjars/swagger-ui/5.36.0/swagger-ui-bundle.js",
+      "method": "GET",
+      "time": 1797275938165,
+      "hasCsrfHeader": false,
+      "hasSessionCookie": false,
+      "status": 200,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "10",
+      "url": "http://staff.test:8080/webjars/swagger-ui/5.36.0/swagger-ui-standalone-preset.js",
+      "method": "GET",
+      "time": 1797275938165,
+      "hasCsrfHeader": false,
+      "hasSessionCookie": false,
+      "status": 200,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "11",
+      "url": "http://staff.test:8080/swagger-ui/swagger-initializer.js",
+      "method": "GET",
+      "time": 1797275938166,
+      "hasCsrfHeader": false,
+      "hasSessionCookie": false,
+      "status": 200,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "13",
+      "url": "http://staff.test:8080/favicon.ico",
+      "method": "GET",
+      "time": 1797275938317,
+      "hasCsrfHeader": false,
+      "hasSessionCookie": false,
+      "status": 401,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "14",
+      "url": "http://staff.test:8080/openapi/openapi.yaml",
+      "method": "GET",
+      "time": 1797275938330,
+      "hasCsrfHeader": false,
+      "hasSessionCookie": false,
+      "status": 200,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "15",
+      "url": "http://staff.test:8080/openapi/common.yaml",
+      "method": "GET",
+      "time": 1797275938392,
+      "hasCsrfHeader": false,
+      "hasSessionCookie": false,
+      "status": 200,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "16",
+      "url": "http://staff.test:8080/openapi/auth.yaml",
+      "method": "GET",
+      "time": 1797275938399,
+      "hasCsrfHeader": false,
+      "hasSessionCookie": false,
+      "status": 200,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "17",
+      "url": "http://staff.test:8080/openapi/items.yaml",
+      "method": "GET",
+      "time": 1797275938413,
+      "hasCsrfHeader": false,
+      "hasSessionCookie": false,
+      "status": 200,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "18",
+      "url": "http://staff.test:8080/openapi/students.yaml",
+      "method": "GET",
+      "time": 1797275938423,
+      "hasCsrfHeader": false,
+      "hasSessionCookie": false,
+      "status": 200,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "19",
+      "url": "http://staff.test:8080/openapi/loans.yaml",
+      "method": "GET",
+      "time": 1797275938430,
+      "hasCsrfHeader": false,
+      "hasSessionCookie": false,
+      "status": 200,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "20",
+      "url": "http://staff.test:8080/api/v1/auth/csrf",
+      "method": "GET",
+      "time": 1797275940027,
+      "hasCsrfHeader": false,
+      "hasSessionCookie": false,
+      "status": 200,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "21",
+      "url": "http://staff.test:8080/api/v1/auth/login",
+      "method": "POST",
+      "time": 1797275940057,
+      "hasCsrfHeader": true,
+      "hasSessionCookie": true,
+      "status": 200,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "22",
+      "url": "http://staff.test:8080/api/v1/auth/me",
+      "method": "GET",
+      "time": 1797275940330,
+      "hasCsrfHeader": false,
+      "hasSessionCookie": true,
+      "status": 200,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "23",
+      "url": "http://staff.test:8080/api/v1/items?page=0&size=20",
+      "method": "GET",
+      "time": 1797275940639,
+      "hasCsrfHeader": false,
+      "hasSessionCookie": true,
+      "status": 200,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "24",
+      "url": "http://staff.test:8080/api/v1/students?page=0&size=20",
+      "method": "GET",
+      "time": 1797275941000,
+      "hasCsrfHeader": false,
+      "hasSessionCookie": true,
+      "status": 200,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "27",
+      "url": "http://staff.test:8080/api/v1/auth/csrf",
+      "method": "GET",
+      "time": 1797275947262,
+      "hasCsrfHeader": false,
+      "hasSessionCookie": true,
+      "status": 200,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "28",
+      "url": "http://staff.test:8080/api/v1/items",
+      "method": "POST",
+      "time": 1797275947340,
+      "hasCsrfHeader": true,
+      "hasSessionCookie": true,
+      "status": 201,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "29",
+      "url": "http://staff.test:8080/api/v1/auth/csrf",
+      "method": "GET",
+      "time": 1797275956616,
+      "hasCsrfHeader": false,
+      "hasSessionCookie": true,
+      "status": 200,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "30",
+      "url": "http://staff.test:8080/api/v1/loans",
+      "method": "POST",
+      "time": 1797275956750,
+      "hasCsrfHeader": true,
+      "hasSessionCookie": true,
+      "status": 201,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "31",
+      "url": "http://staff.test:8080/api/v1/auth/csrf",
+      "method": "GET",
+      "time": 1797275962541,
+      "hasCsrfHeader": false,
+      "hasSessionCookie": true,
+      "status": 200,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "32",
+      "url": "http://staff.test:8080/api/v1/loans/bb920018-8d51-481b-b9d3-1e8967db6cb9/return",
+      "method": "POST",
+      "time": 1797275962713,
+      "hasCsrfHeader": true,
+      "hasSessionCookie": true,
+      "status": 200,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "33",
+      "url": "http://staff.test:8080/api/v1/auth/csrf",
+      "method": "GET",
+      "time": 1797275963226,
+      "hasCsrfHeader": false,
+      "hasSessionCookie": true,
+      "status": 200,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "34",
+      "url": "http://staff.test:8080/api/v1/auth/logout",
+      "method": "POST",
+      "time": 1797275963405,
+      "hasCsrfHeader": true,
+      "hasSessionCookie": true,
+      "status": 204,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    },
+    {
+      "id": "35",
+      "url": "http://staff.test:8080/api/v1/auth/me",
+      "method": "GET",
+      "time": 1797275964060,
+      "hasCsrfHeader": false,
+      "hasSessionCookie": false,
+      "status": 401,
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w='; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+    }
+  ],
+  "observedStyleHashes": [
+    "sha256-RL3ie0nH+Lzz2YNqQN83mnU0J1ot4QL7b99vMdIX99w="
+  ],
+  "intentionalProbeViolations": [
+    {
+      "effectiveDirective": "script-src-elem",
+      "blockedURI": "inline",
+      "disposition": "enforce",
+      "isTrusted": true,
+      "sourceFile": "http://staff.test:8080/swagger-ui/index.html",
+      "lineNumber": 2
+    },
+    {
+      "effectiveDirective": "script-src-elem",
+      "blockedURI": "http://s12-csp-probe.invalid/blocked.js",
+      "disposition": "enforce",
+      "isTrusted": true,
+      "sourceFile": "http://staff.test:8080/swagger-ui/index.html",
+      "lineNumber": 2
+    },
+    {
+      "effectiveDirective": "style-src-elem",
+      "blockedURI": "inline",
+      "disposition": "enforce",
+      "isTrusted": true,
+      "sourceFile": "http://staff.test:8080/swagger-ui/index.html",
+      "lineNumber": 2
+    }
+  ],
+  "checks": [
+    {
+      "check": "All 14 OpenAPI operations rendered",
+      "passed": true
+    },
+    {
+      "check": "External application stylesheet applied",
+      "passed": true
+    },
+    {
+      "check": "Swagger login: HTTP 200",
+      "passed": true
+    },
+    {
+      "check": "Swagger getCurrentUser: HTTP 200",
+      "passed": true
+    },
+    {
+      "check": "Browser has real STAFF session",
+      "passed": true
+    },
+    {
+      "check": "Swagger listItems: HTTP 200",
+      "passed": true
+    },
+    {
+      "check": "Swagger listStudents: HTTP 200",
+      "passed": true
+    },
+    {
+      "check": "Swagger createItem: HTTP 201",
+      "passed": true
+    },
+    {
+      "check": "Swagger createLoan: HTTP 201",
+      "passed": true
+    },
+    {
+      "check": "Browser issue uses real server actor",
+      "passed": true
+    },
+    {
+      "check": "Swagger returnLoan: HTTP 200",
+      "passed": true
+    },
+    {
+      "check": "Swagger return completed",
+      "passed": true
+    },
+    {
+      "check": "Swagger logout: HTTP 204",
+      "passed": true
+    },
+    {
+      "check": "Swagger getCurrentUser: HTTP 401",
+      "passed": true
+    },
+    {
+      "check": "Document-start CSP observer is present",
+      "passed": true
+    },
+    {
+      "check": "Normal Swagger use has no observed CSP or JavaScript errors",
+      "passed": true
+    },
+    {
+      "check": "All five UI mutations sent session cookie and CSRF header",
+      "passed": true
+    },
+    {
+      "check": "Original interceptor refreshed CSRF before auth/login",
+      "passed": true
+    },
+    {
+      "check": "Original interceptor refreshed CSRF before items",
+      "passed": true
+    },
+    {
+      "check": "Original interceptor refreshed CSRF before loans",
+      "passed": true
+    },
+    {
+      "check": "Original interceptor refreshed CSRF before loans/bb920018-8d51-481b-b9d3-1e8967db6cb9/return",
+      "passed": true
+    },
+    {
+      "check": "Original interceptor refreshed CSRF before auth/logout",
+      "passed": true
+    },
+    {
+      "check": "Browser received enforcing CSP on Swagger document",
+      "passed": true
+    },
+    {
+      "check": "Only the measured Swagger logo CSS hash is allowed",
+      "passed": true
+    },
+    {
+      "check": "Document-start CSP observer is present",
+      "passed": true
+    },
+    {
+      "check": "Three intentional probes blocked by browser enforcement",
+      "passed": true
+    },
+    {
+      "check": "Inline style element was blocked",
+      "passed": true
+    },
+    {
+      "check": "Inline and foreign script elements were blocked",
+      "passed": true
+    },
+    {
+      "check": "Foreign script source was blocked",
+      "passed": true
+    },
+    {
+      "check": "Blocked script/style probes had no effect",
+      "passed": true
+    }
+  ],
+  "steps": [
+    {
+      "operationId": "login",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "input": "Swagger Try it out / Execute"
+    },
+    {
+      "operationId": "getCurrentUser",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "input": "Swagger Try it out / Execute"
+    },
+    {
+      "operationId": "listItems",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "input": "Swagger Try it out / Execute"
+    },
+    {
+      "operationId": "listStudents",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "input": "Swagger Try it out / Execute"
+    },
+    {
+      "operationId": "createItem",
+      "expectedStatus": 201,
+      "actualStatus": 201,
+      "input": "Swagger Try it out / Execute"
+    },
+    {
+      "operationId": "createLoan",
+      "expectedStatus": 201,
+      "actualStatus": 201,
+      "input": "Swagger Try it out / Execute"
+    },
+    {
+      "operationId": "returnLoan",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "input": "Swagger Try it out / Execute"
+    },
+    {
+      "operationId": "logout",
+      "expectedStatus": 204,
+      "actualStatus": 204,
+      "input": "Swagger Try it out / Execute"
+    },
+    {
+      "operationId": "getCurrentUser",
+      "expectedStatus": 401,
+      "actualStatus": 401,
+      "input": "Swagger Try it out / Execute"
+    }
+  ]
+}
