@@ -1,0 +1,14 @@
+title = "Staff: default Gitleaks rules with verified evidence-checksum exception"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "generic-api-key"
+
+[[rules.allowlists]]
+description = "Строка с именем файла и его контрольной суммой SHA-256"
+condition = "AND"
+regexTarget = "line"
+paths = ['''^docs/evidence/(?:[A-Za-z0-9._-]+/)+sha256\.json$''']
+regexes = ['''^\s*"[A-Za-z0-9][A-Za-z0-9._/-]*\.(?:json|txt|png|ya?ml|sarif|xml|csv|html|log)"\s*:\s*"[0-9a-fA-F]{64}"\s*,?\s*$''']

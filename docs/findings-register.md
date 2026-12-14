@@ -53,6 +53,9 @@ docker run --rm -v "$PWD:/repo:ro" zricethezav/gitleaks:v8.30.1 \
 срабатывания `p/kotlin` приводят к ошибке, а вызовы `permitAll()` попадают
 в `semgrep-public-access.json`
 
+### F-07. Gitleaks и контрольные суммы
+
+Gitleaks дал 14 срабатываний на контрольные суммы отчетов в истории Git, поэтому добавили в белый лист sha-256 и тд
 ## S11. Зависимости и образ
 
 Исходный коммит - [`6aec29c`](https://github.com/Dunckman/OOO-Shmyandeks/commit/6aec29c78ebf8dd326f7dc92a758c3074ef60209)
@@ -90,3 +93,18 @@ bash staff/scripts/scan-jar.sh
 ```
 
 Локальные отчеты лежат в `staff/target/s11/`, в CI - в архиве `components-<хеш коммита>`
+
+## S12. Динамическая проверка
+
+[Запуск, область и результаты ZAP](dast.md). Прогоны без входа и с ролями
+`USER` и `STAFF` подтвердили ожидаемые права на этих маршрутах
+
+**F-05. CSP Swagger.** В [исходном отчете ZAP](evidence/s12/swagger-before.json)
+для страницы Swagger есть предупреждение об отсутствии хедера CSP.
+Добавили CSP и перенесли стили Swagger в отдельный CSS-файл, чтобы они продолжили работать.
+
+В [повторной проверке](evidence/s12/checks.json) Swagger вернул `200` с CSP,
+а предупреждение исчезло из [отчета ZAP](evidence/s12/anon-alerts.json)
+
+**F-06. Наблюдения ZAP.** В двух отчетах 6 записей INFO о Swagger,
+входе и сессиях - как раз то что мы и проверяли, значит ZAP 

@@ -1,0 +1,35 @@
+{
+  "alerts": [
+    {
+      "nodeName": "http://app:8080/swagger-ui/index.html",
+      "sourceid": "3",
+      "other": "No links have been found while there are scripts, which is an indication that this is a modern web application.",
+      "method": "GET",
+      "evidence": "<script src=\"../webjars/swagger-ui/5.36.0/swagger-ui-bundle.js\"></script>",
+      "pluginId": "10109",
+      "cweid": "-1",
+      "confidence": "Medium",
+      "sourceMessageId": 6,
+      "wascid": "-1",
+      "description": "The application appears to be a modern web application. If you need to explore it automatically then the Client Spider may well be more effective than the standard one.",
+      "messageId": "6",
+      "inputVector": "",
+      "url": "http://app:8080/swagger-ui/index.html",
+      "tags": {
+        "POLICY_QA_STD": "",
+        "POLICY_PENTEST": "",
+        "SYSTEMIC": "https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic",
+        "POLICY_DEV_STD": ""
+      },
+      "reference": "",
+      "solution": "This is an informational alert and so no changes are required.",
+      "alert": "Modern Web Application",
+      "param": "",
+      "attack": "",
+      "name": "Modern Web Application",
+      "risk": "Informational",
+      "id": "0",
+      "alertRef": "10109"
+    }
+  ]
+}
