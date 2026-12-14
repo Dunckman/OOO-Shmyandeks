@@ -27,6 +27,20 @@ jobs:
 
       - run: docker build -q -t staff:${{ github.sha }} staff
 
+      - name: Image scan and SBOM
+        id: components
+        run: bash staff/scripts/scan-image.sh "staff:$GITHUB_SHA"
+
+      - name: SCA (Maven JAR)
+        run: bash staff/scripts/scan-jar.sh
+
+      - uses: actions/upload-artifact@v7
+        if: always() && steps.components.outcome != 'skipped'
+        with:
+          name: components-${{ github.sha }}
+          path: staff/target/s11/
+          if-no-files-found: error
+
       - uses: actions/upload-artifact@v7
         if: always()
         with:
