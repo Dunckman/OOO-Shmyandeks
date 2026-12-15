@@ -30,11 +30,18 @@ Semgrep проверил 38 файлов из `staff/src/main/kotlin` и пра�
 Все три найденных вызова `permitAll()` оставили без изменений,
 так как они не нарушают требование SR-01
 
+На коммите `45c2d28` Semgrep снова отметил три вызова `permitAll()`,
+а тесты доступа прошли
+([отчёты CI](https://github.com/Dunckman/OOO-Shmyandeks/actions/runs/49411315724))
+
 ### Поиск секретов в Git
 
 Gitleaks проверил 24 коммита включая три коммита слияния и не нашел секретов
 
 В рамках [SR-08](security-requirements.md) проверили только историю Git
+
+На коммите `45c2d28` Gitleaks также не нашёл секретов в проверенной истории Git
+([отчёт CI](https://github.com/Dunckman/OOO-Shmyandeks/actions/runs/49411315724))
 
 ### Как запустить проверку
 
@@ -94,6 +101,9 @@ bash staff/scripts/scan-jar.sh
 
 Локальные отчеты лежат в `staff/target/s11/`, в CI - в архиве `components-<хеш коммита>`
 
+На коммите `45c2d28` в CI прошли SCA и скан образа без находок, в SBOM 225 компонентов
+([отчёты S11](https://github.com/Dunckman/OOO-Shmyandeks/actions/runs/49411315724/artifacts/16817917494))
+
 ## S12. Динамическая проверка
 
 [Запуск, область и результаты ZAP](dast.md). Прогоны без входа и с ролями
@@ -106,5 +116,7 @@ bash staff/scripts/scan-jar.sh
 В [повторной проверке](evidence/s12/checks.json) Swagger вернул `200` с CSP,
 а предупреждение исчезло из [отчета ZAP](evidence/s12/anon-alerts.json)
 
-**F-06. Наблюдения ZAP.** В двух отчетах 6 записей INFO о Swagger,
-входе и сессиях - как раз то что мы и проверяли, значит ZAP 
+**F-06. Наблюдения ZAP.** В двух отчётах шесть записей `INFO` о Swagger,
+входе и сессиях. Они относятся к ожидаемому поведению проверенных маршрутов,
+в этом прогоне замечаний других уровней не было
+([без входа](evidence/s12/anon-alerts.json), [после входа](evidence/s12/auth-alerts.json))
