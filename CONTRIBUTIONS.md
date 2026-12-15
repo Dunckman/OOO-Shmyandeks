@@ -18,6 +18,7 @@
 | Согласование документов безопасности | Уточнил критерии SR, связал требования, угрозы и решения. Добавил D-04–D-06, согласовал правила каталога, возврата и хранения истории с паспортом, отделил реализованное от запланированного | [SR](docs/security-requirements.md), [T](docs/threat-model.md), [D](docs/design-decisions.md), [коммит 79c65f3](https://github.com/Dunckman/OOO-Shmyandeks/commit/79c65f35d4a8b2601836467acca56c62c6b5f079) |
 | Чтение каталога из БД | Интегрировал подготовленный патч: чтение каталога с пагинацией, занятостью и доступностью предметов. Согласовал сигнатуру сервиса с интерфейсом и удалил заменённую заглушку | [Репозиторий](staff/src/main/kotlin/org/shmyandeks/staff/repository/ItemRepository.kt), [сервис](staff/src/main/kotlin/org/shmyandeks/staff/service/DefaultItemService.kt), [коммит df41eef](https://github.com/Dunckman/OOO-Shmyandeks/commit/df41eef7004dc1043101ec70519c0dca9c0abb6f) |
 | Интеграционные тесты безопасности S07 | Интеграция 20 тестов и сопоставление проверяемых сценариев с требованиями безопасности, моделью угроз и проектными решениями | [Сценарии и результаты](docs/security-tests.md), [PR №3](https://github.com/Dunckman/OOO-Shmyandeks/pull/3) |
+| Комплект к EK3 (S13) | Подготовка индекса свидетельств и решения о выпуске для проверенной версии приложения | [Индекс свидетельств](docs/evidence-index.md), [решение о выпуске](docs/release-decision.md) |
 
 ## M3
 

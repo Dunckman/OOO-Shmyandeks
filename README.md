@@ -74,3 +74,5 @@ ci падает с ошибкой, кроме проверки на permitAll, �
 - [docs/threat-model.md](docs/threat-model.md) — модель угроз
 - [docs/design-decisions.md](docs/design-decisions.md) — проектные решения безопасности и критерии проверок
 - [docs/security-tests.md](docs/security-tests.md) — сценарии и результаты интеграционных тестов безопасности
+- [docs/evidence-index.md](docs/evidence-index.md) — проверенная версия и отчёты
+- [docs/release-decision.md](docs/release-decision.md) — условия допуска и решение о выпуске

@@ -55,7 +55,11 @@ docker run --rm -v "$PWD:/repo:ro" zricethezav/gitleaks:v8.30.1 \
 
 ### F-07. Gitleaks и контрольные суммы
 
-Gitleaks дал 14 срабатываний на контрольные суммы отчетов в истории Git, поэтому добавили в белый лист sha-256 и тд
+Gitleaks дал 14 срабатываний на контрольные суммы отчетов. Для правила
+`generic-api-key` исключили только строки с именем файла и суммой SHA-256
+в `docs/evidence/**/sha256.json`
+([настройка Gitleaks](../.gitleaks.toml))
+
 ## S11. Зависимости и образ
 
 Исходный коммит - [`6aec29c`](https://github.com/Dunckman/OOO-Shmyandeks/commit/6aec29c78ebf8dd326f7dc92a758c3074ef60209)
@@ -101,10 +105,10 @@ bash staff/scripts/scan-jar.sh
 
 **F-05. CSP Swagger.** В [исходном отчете ZAP](evidence/s12/swagger-before.json)
 для страницы Swagger есть предупреждение об отсутствии хедера CSP.
-Добавили CSP и перенесли стили Swagger в отдельный CSS-файл, чтобы они продолжили работать.
+[Добавили CSP и перенесли стили Swagger в отдельный CSS-файл](https://github.com/Dunckman/OOO-Shmyandeks/commit/91cd3773263681a68ccc91289ed8b19436f9f49e), чтобы они продолжили работать.
 
 В [повторной проверке](evidence/s12/checks.json) Swagger вернул `200` с CSP,
 а предупреждение исчезло из [отчета ZAP](evidence/s12/anon-alerts.json)
 
 **F-06. Наблюдения ZAP.** В двух отчетах 6 записей INFO о Swagger,
-входе и сессиях - как раз то что мы и проверяли, значит ZAP 
+входе и сессиях — это ожидаемое поведение проверенных маршрутов
