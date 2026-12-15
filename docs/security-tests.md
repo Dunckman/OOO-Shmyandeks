@@ -41,7 +41,7 @@
 
 ## Результаты проверок
 
-На коммите [`e4bc7a1`](https://github.com/Dunckman/OOO-Shmyandeks/commit/e4bc7a12385973e2d7b53a5257ed33c66e6a5a1b) пройдены все 20 интеграционных тестов безопасности и 8 интеграционных тестов базы данных ([отчёт CI](https://github.com/Dunckman/OOO-Shmyandeks/actions/runs/49093323545))
+На коммите [`45c2d28`](https://github.com/Dunckman/OOO-Shmyandeks/commit/45c2d281af1399437fa170e1bf449bc7d74cb78a) пройдены все 20 интеграционных тестов безопасности и 8 интеграционных тестов базы данных ([отчёт CI](https://github.com/Dunckman/OOO-Shmyandeks/actions/runs/49411315724))
 
 ## Запуск
 
